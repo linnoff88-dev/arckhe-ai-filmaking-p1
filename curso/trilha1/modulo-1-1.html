@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="papel">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===================================================================
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
+          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+          data-theme + color-scheme + --measure/--leading/--fontscale +
+          data-font/--font-disp/--font-body ANTES do primeiro paint.
+          try/catch total => default papel no erro (preserva a marca INEMA).
+          (REL = "../.." — caminho ate a pasta com assets/.)
+       =================================================================== -->
+  <script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66, leading: 1.66 };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+
+      var THEMES = {
+        'papel':  { attr: 'papel',  cs: 'light' },
+        'sepia':  { attr: 'sepia',  cs: 'light' },
+        'escuro': { attr: 'escuro', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+
+      var s = html.style;
+
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+
+      var lh = (+p.leading || 1.66);
+      s.setProperty('--leading', lh.toString());
+      html.setAttribute('data-leading', lh <= 1.66 ? 'compacto' : 'confortavel');
+
+      var DISP = {
+        serif: '"Spectral", Georgia, "Times New Roman", serif',
+        sans: 'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif',
+        hyperlegible: '"Atkinson Hyperlegible", system-ui, -apple-system, sans-serif'
+      };
+      var BODY = {
+        serif: '"Source Serif 4", Georgia, "Times New Roman", serif',
+        sans: 'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif',
+        hyperlegible: '"Atkinson Hyperlegible", system-ui, -apple-system, sans-serif'
+      };
+      s.setProperty('--font-disp', DISP[font] || DISP.serif);
+      s.setProperty('--font-body', BODY[font] || BODY.serif);
+    } catch (err) {
+      try {
+        document.documentElement.setAttribute('data-theme', 'papel');
+        document.documentElement.style.colorScheme = 'light';
+      } catch (e) {}
+    }
+  })();
+  </script>
+
+  <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
+  <meta name="inema-course" content="ai-filmaking-p1" />
+  <script type="application/json" data-inema-manifest>
+  {
+    "course": "ai-filmaking-p1",
+    "tracks": [
+      { "n": "1", "title": "Fundamentos (Luz)", "modules": [
+        { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
+        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
+        { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
+      ] },
+      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+        { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
+        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
+        { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
+      ] },
+      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+        { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
+        { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
+        { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
+        { "id": "3-4", "title": "Controle de Camera no Kling", "topics": 5, "href": "curso/trilha3/modulo-3-4.html" },
+        { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
+      ] },
+      { "n": "4", "title": "Linguagem de Camera", "modules": [
+        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
+        { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
+        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+      ] },
+      { "n": "5", "title": "VFX e Acao", "modules": [
+        { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
+        { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
+      ] },
+      { "n": "6", "title": "Personagem e Atuacao", "modules": [
+        { "id": "6-1", "title": "Dialogo e Atuacao", "topics": 4, "href": "curso/trilha6/modulo-6-1.html" },
+        { "id": "6-2", "title": "Atuacao de Personagem com IA", "topics": 5, "href": "curso/trilha6/modulo-6-2.html" },
+        { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
+        { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
+      ] },
+      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+        { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
+        { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
+        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+      ] }
+    ]
+  }
+  </script>
+
+  <title>Modulo 1.1 — O Framework do Diretor | AI Filmmaking</title>
+
+  <!-- 3) Fontes (DEPOIS do anti-FOUC) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&family=IBM+Plex+Mono:wght@400;500&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
+  <link rel="stylesheet" href="../../assets/learn.css" />
+</head>
+
+<body>
+
+  <!-- SKIP LINK (primeiro focavel) -->
+  <a class="skip" href="#reading">Pular para o conteudo</a>
+
+  <!-- ===================== READER BAR — controles minimos ===================== -->
+  <div class="reader-bar">
+    <div class="reader-inner">
+      <a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
+      <div class="reader-controls" data-inema-appearance>
+        <span class="rc-read"><span data-inema-meter="modulo:1-1"><span data-inema-meter-frac><strong>0</strong> de 4</span></span> lidas</span>
+        <div class="rc-group" role="group" aria-label="Tema de leitura">
+          <button type="button" class="rc-btn" data-inema-set-theme="papel" aria-pressed="true">Papel</button>
+          <button type="button" class="rc-btn" data-inema-set-theme="sepia" aria-pressed="false">Sepia</button>
+          <button type="button" class="rc-btn" data-inema-set-theme="escuro" aria-pressed="false">Escuro</button>
+        </div>
+        <div class="rc-group" role="group" aria-label="Fonte de leitura">
+          <button type="button" class="rc-btn" data-inema-set-font="serif" aria-pressed="true">Serif</button>
+          <button type="button" class="rc-btn" data-inema-set-font="sans" aria-pressed="false">Sans</button>
+          <button type="button" class="rc-btn" data-inema-set-font="hyperlegible" aria-pressed="false" title="Atkinson Hyperlegible — legibilidade maxima">Aa&#8633;</button>
+        </div>
+        <div class="rc-group" role="group" aria-label="Tamanho do texto">
+          <button type="button" class="rc-btn" data-inema-set-fontscale="100" aria-pressed="true">A</button>
+          <button type="button" class="rc-btn" data-inema-set-fontscale="112" aria-pressed="false">A+</button>
+          <button type="button" class="rc-btn" data-inema-set-fontscale="125" aria-pressed="false">A++</button>
+        </div>
+        <div class="rc-group" role="group" aria-label="Largura da linha">
+          <button type="button" class="rc-btn" data-inema-set-linewidth="62" aria-pressed="false">Estreito</button>
+          <button type="button" class="rc-btn" data-inema-set-linewidth="66" aria-pressed="true">Medio</button>
+          <button type="button" class="rc-btn" data-inema-set-linewidth="70" aria-pressed="false">Largo</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MASTHEAD + WAYFINDING ===================== -->
+  <header class="masthead">
+    <nav class="wayfind" aria-label="Onde voce esta">
+      <span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
+      <span class="sep">&middot;</span>
+      <span>Trilha <b>1</b> Fundamentos (Luz)</span>
+      <span class="sep">&middot;</span>
+      <span>Modulo <b>1.1</b> / 4</span>
+      <span class="sep">&middot;</span>
+      <span data-inema-section-counter>Secao 1 de 4</span>
+      <span class="sep">&middot;</span>
+      <button type="button" data-inema-journey-open>
+        Minha jornada <span class="inema-journey-badge" data-inema-journey-badge data-count="0">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===================== SPREAD: coluna de leitura + trilho de margem ===================== -->
+  <main class="spread">
+    <div class="leaf">
+
+      <!-- ============================= COLUNA DE LEITURA ============================= -->
+      <article class="reading" id="reading">
+
+        <!-- abertura do modulo -->
+        <p class="kicker">Modulo 1.1 &middot; Trilha 1 &middot; Fundamentos (Luz)</p>
+        <h1 class="module">O Framework do <em>Diretor</em></h1>
+        <p class="deck">A tecnologia ja remove a barreira tecnica &mdash; o que decide a cena agora nao e o
+          orcamento, e o controle da percepcao. Antes de gerar qualquer imagem, instale a mentalidade que torna
+          o impacto um sistema, nao um acaso.</p>
+        <p class="read-meta">
+          <span class="here">Lendo agora</span>
+          <span>~15 min &middot; modulo inteiro</span>
+          <span>4 secoes</span>
+        </p>
+
+        <!-- objetivos: o que voce vai entender -->
+        <section class="aims" aria-label="O que voce vai entender">
+          <h2>O que voce vai entender</h2>
+          <ul>
+            <li>Por que o <b>&ldquo;uau&rdquo; nao e o efeito</b> &mdash; e o que acontece com o cerebro quando ele perde a capacidade de prever o que vem a seguir.</li>
+            <li>Os <b>tres niveis</b> em que toda cena forte opera: o sensorial (o corpo), a estrutura (o significado) e a forma (a escolha profissional).</li>
+            <li>O <b>algoritmo</b> de quase todo momento poderoso &mdash; estabilidade, ruptura, escalada, aceleracao, camera lenta no pico, impacto.</li>
+            <li>Por que uma cena <b>parece cara ou barata</b>, e como tratar o cinema como arquitetura de atencao em vez de coleção de efeitos.</li>
+          </ul>
+        </section>
+
+        <!-- SUMARIO -->
+        <nav class="toc" aria-label="Sumario do modulo" data-inema-toc>
+          <p class="toc-head">Sumario &mdash; quatro movimentos</p>
+          <ol>
+            <li class="current"><span class="dot-now"></span><span class="n">1</span>
+              <a href="#topico-1"><span class="t">O &ldquo;uau&rdquo; e controle da percepcao</span></a></li>
+            <li><span class="n">2</span><a href="#topico-2"><span class="t">Os tres niveis de impacto visual</span></a><span class="leader"></span></li>
+            <li><span class="n">3</span><a href="#topico-3"><span class="t">O algoritmo de toda cena forte</span></a><span class="leader"></span></li>
+            <li><span class="n">4</span><a href="#topico-4"><span class="t">Cinema como arquitetura de atencao</span></a><span class="leader"></span></li>
+          </ol>
+        </nav>
+
+        <!-- ============================= SECAO 1 ============================= -->
+        <section id="topico-1"
+                 data-inema-topic="modulo-1-1#topico-1"
+                 data-inema-module="1-1"
+                 data-inema-track="1">
+          <div class="section-mark">
+            <span class="where">Secao 1 de 4</span><span>&middot;</span><span>Percepcao</span>
+          </div>
+          <h2 class="head"><span class="num">1.</span>O &ldquo;uau&rdquo; e controle da percepcao</h2>
+
+          <div class="prose">
+            <p class="lede dropcap" data-inema-block="m1-1-t1-p1">Hoje, para criar cenas que antes custariam
+              milhoes, voce precisa de um laptop e de uma compreensao clara de <span class="sidenote-ref">1</span>forma
+              visual. Isso nao e exagero de propaganda: a cada mes os geradores de imagem e video ficam mais
+              cinematograficos, mais realistas, mais prontos para producao. O que parecia experimento ha um ano
+              ja parece producao de verdade. A barreira tecnica caiu. A pergunta deixou de ser <em>quanto voce
+              consegue gastar</em> e passou a ser <em>o quao bem voce pensa a imagem</em>.</p>
+
+            <p data-inema-block="m1-1-t1-p2">A maioria das pessoas erra aqui. Acredita que o impacto &mdash; o
+              &ldquo;uau&rdquo; &mdash; vem do efeito: a explosao, a onda gigante, a nave que desaba, a destruicao
+              de ficcao cientifica. Mas o &ldquo;uau&rdquo; <em>nao</em> e o efeito. O &ldquo;uau&rdquo; e o
+              controle da percepcao. Se voce nao entende esse principio, a IA vai te entregar imagens bonitas
+              &mdash; e nada mais. Nao cenas, nao emocao, nao impacto cinematografico, nao um anuncio que
+              convence.</p>
+
+            <h3 class="sub">O cerebro reage quando nao consegue prever</h3>
+
+            <p data-inema-block="m1-1-t1-p3">Do ponto de vista da percepcao, o &ldquo;uau&rdquo; acontece num
+              instante muito especifico: quando o cerebro <em>perde a capacidade de prever o que vem a
+              seguir</em>. Ele e disparado por escala crescente, aceleracao, instabilidade, contraste entre luz e
+              sombra, sensacao de perigo, profundidade e altura. Isso e biologia, nao gosto. O cerebro humano
+              esta evolutivamente programado para reagir a objetos que se aproximam, a movimento rapido, a
+              brilhos subitos, a perda de equilibrio.<span class="sidenote-ref">2</span> Quando voce entende
+              isso, deixa de torcer pelo resultado e passa a controlar a resposta fisica de quem assiste &mdash;
+              e essa e, ao mesmo tempo, a base do cinema e a base de um anuncio poderoso.</p>
+          </div>
+
+          <!-- recall ativo: pare e preveja -->
+          <div class="predict">
+            <p class="lbl">Pare e preveja</p>
+            <p>Duas tomadas mostram a mesma onda gigante. Numa, a onda aparece ja formada, ocupando a tela. Na
+              outra, a camera parte de um mar calmo e a onda <em>cresce</em> ao longo de tres segundos. Qual
+              provoca mais &ldquo;uau&rdquo; &mdash; e por que?</p>
+            <details>
+              <summary>Ver uma resposta possivel</summary>
+              <p class="answer">A segunda. O impacto nao mora no tamanho da onda, mas na <strong>quebra da
+                previsao</strong>: a calma estabelece uma expectativa, e a escala crescente a rompe. A primeira
+                tomada ja entrega o auge, entao nao ha previsao para quebrar &mdash; o cerebro registra
+                &ldquo;imagem grande&rdquo;, nao &ldquo;perigo&rdquo;.</p>
+            </details>
+          </div>
+
+          <!-- figura 1: o uau e a quebra da previsao -->
+          <figure class="figure">
+            <figcaption><span class="fig-n">Fig. 1</span> &middot; O &ldquo;uau&rdquo; mora na <b>quebra da previsao</b>, nao no pico</figcaption>
+            <svg class="diagram" viewBox="0 0 720 210" role="img"
+                 aria-label="Diagrama: uma linha de previsao do cerebro segue estavel e depois e rompida por um pico inesperado; o ponto de ruptura e onde nasce o uau.">
+              <defs>
+                <pattern id="hatch-1-1" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+                  <line x1="0" y1="0" x2="0" y2="6" class="accent-stroke" stroke-width="2.4" opacity="0.16"/>
+                </pattern>
+              </defs>
+              <line x1="20" y1="170" x2="700" y2="170" class="rule-stroke" stroke-width="1"/>
+              <text x="30" y="190" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="1.2" class="faint">TEMPO &rarr;</text>
+              <text x="14" y="60" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="1" class="faint" transform="rotate(-90 14 60)">INTENSIDADE</text>
+              <!-- linha estavel (previsivel) -->
+              <path d="M40 150 L160 150 L300 148 L420 150" fill="none" class="rule-stroke" stroke-width="1.6"/>
+              <text x="180" y="138" text-anchor="middle" font-family="Source Serif 4, serif" font-size="11.5" class="ink-soft">estabilidade &mdash; o cerebro preve</text>
+              <!-- continuacao esperada (tracejada) -->
+              <path d="M420 150 L660 150" fill="none" class="rule-stroke" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.7"/>
+              <text x="560" y="142" text-anchor="middle" font-family="Source Serif 4, serif" font-size="10.5" class="faint">previsao</text>
+              <!-- ruptura: escalada acelerada -->
+              <path d="M420 150 C 470 150, 500 70, 560 40" fill="none" class="accent-stroke" stroke-width="2.4"/>
+              <circle cx="420" cy="150" r="4.5" class="accent"/>
+              <text x="416" y="168" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="9" class="accent">RUPTURA</text>
+              <rect x="500" y="20" width="150" height="30" fill="url(#hatch-1-1)" class="accent-stroke" stroke-width="1.2" rx="3"/>
+              <text x="575" y="40" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="14" class="ink">o &ldquo;uau&rdquo;</text>
+              <path d="M560 40 L575 50" fill="none" class="mark-stroke" stroke-width="1.2"/>
+            </svg>
+          </figure>
+
+          <details class="go-deeper">
+            <summary><span class="chev">&#9656;</span> Indo mais fundo: por que isso vale para anuncio e clipe, nao so para filme
+              <span class="opt">opcional</span></summary>
+            <div class="inner">
+              <p>O caminho-feliz acima ja basta. Esta camada amplia o alcance &mdash; e pode ser pulada.</p>
+              <p>O mesmo mecanismo perceptivo opera fora do cinema narrativo. Num <strong>anuncio</strong>, o
+                &ldquo;uau&rdquo; e o instante em que o produto ganha peso visual e a transformacao se revela
+                (antes/depois, problema/solucao). Num <strong>videoclipe</strong>, e o climax emocional sustentado
+                pelo ritmo. Em <strong>moda e marca</strong>, e o contraste de luz que faz a textura parecer
+                tatil. A biologia nao muda de formato: escala, movimento, contraste e perigo continuam sendo o que
+                o corpo registra primeiro, antes de qualquer historia.</p>
+              <p>Por isso a tese do curso atravessa todos esses generos. Voce nao esta aprendendo &ldquo;efeitos de
+                filme&rdquo;; esta aprendendo a dirigir a atencao de um cerebro &mdash; e isso se aplica a qualquer
+                imagem em movimento que precise convencer.</p>
+            </div>
+          </details>
+        </section>
+
+        <!-- ============================= SECAO 2 ============================= -->
+        <section id="topico-2"
+                 data-inema-topic="modulo-1-1#topico-2"
+                 data-inema-module="1-1"
+                 data-inema-track="1">
+          <div class="section-mark">
+            <span class="where">Secao 2 de 4</span><span>&middot;</span><span>Tres niveis</span>
+          </div>
+          <h2 class="head"><span class="num">2.</span>Os tres niveis de impacto visual</h2>
+
+          <div class="prose">
+            <p class="lede" data-inema-block="m1-1-t2-p1">Toda cena forte &mdash; seja um filme de duas horas ou
+              um comercial de quinze segundos &mdash; opera em <em>tres niveis</em> ao mesmo tempo. Eles nao sao
+              etapas: sao camadas que coexistem em cada quadro. Quando uma falha, a cena desanda de um jeito que
+              o publico sente mas nem sempre sabe nomear. Conhece-los e o que separa quem dirige de quem so gera
+              imagem.</p>
+
+            <h3 class="sub">Nivel 1 &mdash; o sensorial: o nivel do corpo</h3>
+
+            <p data-inema-block="m1-1-t2-p2">Vem <em>antes</em> da logica e antes da historia. E feito de escala,
+              movimento, velocidade, profundidade, luz e contraste. Se este nivel falha, a cena <em>parece
+              barata</em> &mdash; nao porque a ideia seja ruim, mas porque o cerebro nao registra peso, perigo
+              nem significado. Em anuncio isso e decisivo: se um produto nao tem peso visual, ele nao parece
+              premium; se a luz nao molda forma, nao parece caro; se falta profundidade, o quadro parece
+              falso.<span class="sidenote-ref">3</span> A IA gera textura; so quem entende forma cria
+              <em>presenca fisica</em>.</p>
+
+            <h3 class="sub">Nivel 2 &mdash; a estrutura: onde mora o significado</h3>
+
+            <p data-inema-block="m1-1-t2-p3">Aqui aparecem as perguntas que dao sentido ao quadro: quem e o
+              centro? o que se deseja? o que esta em jogo? No filme, o centro e o personagem; no anuncio, e o
+              produto, a ideia ou a transformacao; no videoclipe, e o ritmo e a escalada emocional. Mesmo um
+              anuncio de dez segundos precisa de conflito &mdash; antes e depois, problema e solucao, limitacao e
+              liberdade, caos e controle. <strong>Sem tensao, nao ha impacto.</strong></p>
+
+            <h3 class="sub">Nivel 3 &mdash; a forma: a camada profissional</h3>
+
+            <p data-inema-block="m1-1-t2-p4">E onde voce justifica cada escolha. Por que <em>este</em> angulo? por
+              que a camera lenta <em>aqui</em>? por que o close-up <em>agora</em>? por que cores frias? A emocao
+              nao e acidental &mdash; ela e construida. E este e o ponto critico de todo o curso: a IA nao cria
+              emocao, ela cria <em>material</em>. Voce cria a emocao pela escolha. Se uma decisao de camera, luz
+              ou ritmo nao pode ser justificada, ela enfraquece a cena.</p>
+          </div>
+
+          <!-- figura 2: tres niveis empilhados -->
+          <figure class="figure">
+            <figcaption><span class="fig-n">Fig. 2</span> &middot; As <b>tres camadas</b> que toda cena forte sustenta ao mesmo tempo</figcaption>
+            <svg class="diagram" viewBox="0 0 720 232" role="img"
+                 aria-label="Diagrama em tres faixas empilhadas: na base o nivel sensorial (corpo), no meio a estrutura (significado) e no topo a forma (escolha profissional).">
+              <!-- base: sensorial -->
+              <rect x="60" y="150" width="600" height="54" fill="url(#hatch-1-1)" class="accent-stroke" stroke-width="1.3" rx="3"/>
+              <text x="80" y="172" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.2" class="faint">01</text>
+              <text x="120" y="174" font-family="Spectral, serif" font-style="italic" font-size="17" class="ink">Sensorial</text>
+              <text x="300" y="174" font-family="Source Serif 4, serif" font-size="12" class="ink-soft">escala &middot; movimento &middot; profundidade &middot; luz &mdash; o corpo</text>
+              <!-- meio: estrutura -->
+              <rect x="120" y="86" width="480" height="54" class="wash accent-stroke" stroke-width="1.3" rx="3"/>
+              <text x="140" y="108" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.2" class="faint">02</text>
+              <text x="180" y="110" font-family="Spectral, serif" font-style="italic" font-size="17" class="ink">Estrutura</text>
+              <text x="360" y="110" font-family="Source Serif 4, serif" font-size="12" class="ink-soft">quem e o centro? qual o conflito? &mdash; o significado</text>
+              <!-- topo: forma -->
+              <rect x="180" y="22" width="360" height="54" class="wash accent-stroke" stroke-width="1.3" rx="3"/>
+              <text x="200" y="44" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.2" class="faint">03</text>
+              <text x="240" y="46" font-family="Spectral, serif" font-style="italic" font-size="17" class="ink">Forma</text>
+              <text x="400" y="46" font-family="Source Serif 4, serif" font-size="12" class="ink-soft">por que este angulo? &mdash; a escolha</text>
+              <!-- eixo de justificativa -->
+              <line x1="40" y1="22" x2="40" y2="204" class="rule-stroke" stroke-width="1" stroke-dasharray="3 4"/>
+              <text x="30" y="118" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1" class="mark-fill" transform="rotate(-90 30 118)">DO CORPO A ESCOLHA</text>
+            </svg>
+          </figure>
+
+          <div class="prose">
+            <p data-inema-block="m1-1-t2-p5">Repare na piramide invertida: o nivel sensorial e a base larga &mdash;
+              sem peso fisico, nada acima se sustenta. A estrutura assenta sobre ele, e a forma e a camada mais
+              fina e mais consciente, a do diretor. Cenas que falham costumam ter forma bonita e base vazia: muito
+              enquadramento elegante, nenhum peso. O caminho contrario &mdash; garantir o corpo primeiro &mdash; e
+              o que faz uma imagem simples parecer cara.</p>
+          </div>
+
+          <details class="go-deeper">
+            <summary><span class="chev">&#9656;</span> Indo mais fundo: diagnosticar em qual nivel a cena quebrou
+              <span class="opt">opcional</span></summary>
+            <div class="inner">
+              <p>Camada opcional, util para revisar uma geracao que &ldquo;nao funcionou&rdquo; sem saber por que.</p>
+              <p>Use os tres niveis como um checklist de diagnostico, de baixo para cima. <strong>Sensorial:</strong>
+                a imagem tem peso, profundidade e uma fonte de luz que molda forma? Se nao, conserte isso antes de
+                tudo &mdash; nenhum enquadramento salva um quadro chapado. <strong>Estrutura:</strong> da para
+                dizer, em um segundo, quem e o centro e qual e o conflito? Se a resposta e &ldquo;tem coisas
+                bonitas, mas nao sei o que olhar&rdquo;, falta hierarquia. <strong>Forma:</strong> cada escolha de
+                angulo, lente e ritmo tem uma razao? Se voce nao consegue justificar, provavelmente foi a IA quem
+                escolheu &mdash; e o resultado e generico. O nivel onde voce trava primeiro e o que voce conserta
+                primeiro.</p>
+            </div>
+          </details>
+        </section>
+
+        <!-- ============================= SECAO 3 ============================= -->
+        <section id="topico-3"
+                 data-inema-topic="modulo-1-1#topico-3"
+                 data-inema-module="1-1"
+                 data-inema-track="1">
+          <div class="section-mark">
+            <span class="where">Secao 3 de 4</span><span>&middot;</span><span>O algoritmo</span>
+          </div>
+          <h2 class="head"><span class="num">3.</span>O algoritmo de toda cena forte</h2>
+
+          <div class="prose">
+            <p class="lede" data-inema-block="m1-1-t3-p1">Quase todo momento cinematografico poderoso segue a
+              mesma estrutura temporal. Nao e uma camisa de forca &mdash; e um padrao que se repete porque casa
+              com a forma como o cerebro processa a tensao: <strong>estabilidade &rarr; ruptura &rarr; escalada
+              &rarr; aceleracao &rarr; camera lenta no pico &rarr; impacto.</strong> Cada peca prepara a
+              seguinte, e tirar uma delas costuma esvaziar a cena inteira.</p>
+
+            <p data-inema-block="m1-1-t3-p2">A logica e simples quando voce a le na ordem. <em>Sem estabilidade</em>,
+              nao ha nada a quebrar &mdash; a ruptura precisa de um chao calmo para contrastar. <em>Sem
+              escalada</em>, a tensao nao cresce e o pico chega sem peso. E a <strong>camera lenta no pico</strong>
+              nao e enfeite: ela diz ao cerebro &ldquo;<em>este</em> momento importa&rdquo;, esticando o instante
+              em que a previsao foi quebrada. Mas atencao &mdash; camera lenta <em>sem</em> aceleracao antes nao
+              funciona; ela so impacta como contraste do que vinha rapido.<span class="sidenote-ref">4</span></p>
+
+            <h3 class="sub">O mesmo esqueleto, generos diferentes</h3>
+
+            <p data-inema-block="m1-1-t3-p3">No filme, o pico costuma ser vida ou morte. No anuncio, e o contato
+              com o produto &mdash; o momento em que ele preenche o quadro. No videoclipe, e o climax emocional.
+              O conteudo muda; o esqueleto, nao. Quando uma cena de acao, um lancamento de produto ou um refrao
+              te arrepiam, quase sempre e este algoritmo operando por baixo &mdash; mesmo que ninguem na sala
+              consiga nomea-lo.</p>
+          </div>
+
+          <!-- figura 3: a curva do algoritmo -->
+          <figure class="figure">
+            <figcaption><span class="fig-n">Fig. 3</span> &middot; A curva da tensao &mdash; <b>seis tempos</b> de quase toda cena forte</figcaption>
+            <svg class="diagram" viewBox="0 0 720 220" role="img"
+                 aria-label="Diagrama de curva: a tensao parte da estabilidade, sofre ruptura, escala, acelera, congela em camera lenta no pico e desemboca no impacto.">
+              <line x1="20" y1="180" x2="700" y2="180" class="rule-stroke" stroke-width="1"/>
+              <!-- a curva -->
+              <path d="M40 165 L150 165 L210 140 C 280 110, 320 70, 430 50 L470 50 C 540 70, 600 150, 680 168"
+                    fill="none" class="accent-stroke" stroke-width="2.4"/>
+              <!-- marcas dos seis tempos -->
+              <g class="accent"><circle cx="95" cy="165" r="3"/><circle cx="210" cy="140" r="3"/><circle cx="320" cy="86" r="3"/><circle cx="430" cy="50" r="3.5"/><circle cx="470" cy="50" r="3.5"/><circle cx="600" cy="150" r="3"/></g>
+              <!-- patamar do pico (slow motion) -->
+              <line x1="430" y1="50" x2="470" y2="50" class="mark-stroke" stroke-width="3"/>
+              <text x="450" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" letter-spacing="0.8" class="mark-fill">SLOW-MO</text>
+              <!-- rotulos -->
+              <g font-family="Source Serif 4, serif" font-size="10.5" class="ink-soft" text-anchor="middle">
+                <text x="95" y="198">estabilidade</text>
+                <text x="210" y="160">ruptura</text>
+                <text x="320" y="76">escalada</text>
+                <text x="400" y="44" class="faint">aceleracao</text>
+                <text x="600" y="170">impacto</text>
+              </g>
+            </svg>
+          </figure>
+
+          <div class="prose">
+            <p data-inema-block="m1-1-t3-p4">Voce nao precisa de um gerador de video para ensaiar isto. Quando for
+              escrever o prompt de uma cena ou de uma sequencia, descreva os tempos &mdash; o gerador entende
+              instrucoes de progressao. O prompt abaixo e um exemplo de <em>receita de direcao</em>: ele nao pede
+              um efeito, pede a <em>curva</em>.</p>
+
+            <div class="codeblock"><span class="c"># Receita de direcao — a curva da tensao em um unico plano</span>
+<span class="c"># (use em Seedance / Kling / Runway / Luma para gerar a sequencia de uma cena)</span>
+<span class="k">Subject:</span> a lone runner sprinting across a flooded street at night.
+<span class="k">Beat 1 (stability):</span> open on stillness — calm wet asphalt, steady wide framing.
+<span class="k">Beat 2 (disruption):</span> headlights cut in from the left, the runner reacts.
+<span class="k">Beat 3 (escalation):</span> camera tracks alongside, pace and water spray build.
+<span class="k">Beat 4 (acceleration):</span> fast dolly-in as the gap closes, motion blur rises.
+<span class="k">Beat 5 (slow motion at peak):</span> hard slow-mo on the moment of impact, water frozen mid-air.
+<span class="k">Beat 6 (impact):</span> return to real speed, hold on the aftermath.
+<span class="k">Style:</span> cinematic lighting, shallow depth, rain, high contrast.</div>
+          </div>
+
+          <div class="predict">
+            <p class="lbl">Pare e preveja</p>
+            <p>Uma cena de acao tem explosoes lindas do inicio ao fim, todas no mesmo ritmo frenetico, mas o
+              espectador sai entediado. Olhando para os seis tempos: qual peca provavelmente esta faltando?</p>
+            <details>
+              <summary>Ver uma resposta possivel</summary>
+              <p class="answer">A <strong>estabilidade</strong> (e, com ela, a ruptura). Sem um chao calmo para
+                contrastar, o cerebro <em>se habitua</em> ao caos constante e para de reagir &mdash; tudo vira o
+                novo normal. Sem variacao de ritmo, nao ha pico: e barulho parelho, nao escalada. Frenesi
+                ininterrupto cansa; tensao precisa de respiro antes do golpe.</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- ============================= SECAO 4 ============================= -->
+        <section id="topico-4"
+                 data-inema-topic="modulo-1-1#topico-4"
+                 data-inema-module="1-1"
+                 data-inema-track="1">
+          <div class="section-mark">
+            <span class="where">Secao 4 de 4</span><span>&middot;</span><span>Arquitetura</span>
+          </div>
+          <h2 class="head"><span class="num">4.</span>Cinema como arquitetura de atencao</h2>
+
+          <div class="prose">
+            <p class="lede" data-inema-block="m1-1-t4-p1">Por que Hollywood parece cara? As cenas de alto orcamento
+              compartilham um conjunto de tracos: <em>geografia espacial clara</em>, composicao legivel,
+              profundidade, escala de cor coerente, luz controlada e ritmo gerenciado. Cenas baratas sao o oposto
+              &mdash; caos sem hierarquia. E a regra a guardar e curta: <strong>escala sem clareza e barulho;
+              clareza com escala e epico.</strong></p>
+
+            <p data-inema-block="m1-1-t4-p2">Dai a definicao que reorganiza tudo: cinema nao e contar historia, e
+              <em>organizar a percepcao</em>. Voce decide o que o espectador ve, quando ve, de que distancia, em
+              que ritmo. A historia diz <em>o que acontece</em>; a forma controla <em>como se sente</em>. Pense no
+              quadro como uma <span class="dfn"><details class="dfn"><summary>arquitetura de atencao</summary><span class="body"><b>Arquitetura de atencao</b> e a ideia de que cada quadro e projetado para conduzir o olhar: um ponto focal dominante, apoios que o sustentam e vazios que o destacam &mdash; como um arquiteto guia o corpo por um espaco.</span></details></span>:
+              cada elemento esta ali para conduzir o olho, nao para enfeitar.</p>
+
+            <h3 class="sub">Cara ou barata: o que muda no quadro</h3>
+
+            <p data-inema-block="m1-1-t4-p3">Na pratica, alguns controles decidem a sensacao de custo. <strong>Geografia
+              espacial:</strong> da para saber onde tudo esta em relacao a tudo. <strong>Hierarquia:</strong> ha um
+              centro de gravidade visual claro. <strong>Profundidade:</strong> primeiro plano, meio e fundo
+              trabalhando juntos. <strong>Luz:</strong> motivada, moldando forma e nao so iluminando. <strong>Ritmo:</strong>
+              a duracao de cada plano e a transicao entre eles, gerenciados. Aplicado a anuncio, isso vira uma
+              disciplina concreta: saiba onde o espectador olha nos primeiros 0,3 segundo, o que domina o quadro,
+              onde esta o ponto focal, onde ocorre a virada e onde fica o impacto final.<span class="sidenote-ref">5</span>
+              Anuncio bom nao mostra um produto &mdash; constroi um centro de gravidade visual.</p>
+
+            <p data-inema-block="m1-1-t4-p4">Por isso comecamos pela teoria: a IA <em>amplia o que ja existe</em>.
+              Se a estrutura existe, ela amplia a estrutura; se o caos existe, ela amplia o caos. Voce nao precisa
+              mais de um orcamento de um milhao &mdash; precisa de uma mentalidade de diretor: construir tensao,
+              criar escala, controlar a luz, montar profundidade, desenvolver ritmo, entender a psicologia da
+              camera lenta. Sem isso, o &ldquo;uau&rdquo; e aleatorio. Com isso, vira sistema. As proximas aulas
+              constroem esse sistema, peca por peca &mdash; e a forma vem antes do efeito, sempre, porque o epico
+              nao e uma explosao: e um calculo visual preciso.</p>
+          </div>
+
+          <!-- figura 4: clareza x escala -->
+          <figure class="figure">
+            <figcaption><span class="fig-n">Fig. 4</span> &middot; <b>Escala sem clareza</b> e barulho; clareza com escala e epico</figcaption>
+            <svg class="diagram" viewBox="0 0 720 210" role="img"
+                 aria-label="Diagrama comparando dois quadros: a esquerda, muitos elementos do mesmo tamanho sem hierarquia (barulho); a direita, um ponto focal dominante com apoios e profundidade (epico).">
+              <!-- quadro esquerdo: caos -->
+              <text x="180" y="30" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.2" class="faint">ESCALA SEM CLAREZA</text>
+              <rect x="40" y="44" width="280" height="140" class="rule-stroke" stroke-width="1.2" fill="none" rx="3"/>
+              <g class="rule-stroke" stroke-width="1.2" fill="none" opacity="0.85">
+                <circle cx="90" cy="90" r="20"/><circle cx="160" cy="120" r="22"/><circle cx="230" cy="80" r="19"/>
+                <circle cx="270" cy="140" r="21"/><circle cx="120" cy="160" r="18"/><rect x="180" y="60" width="34" height="34"/>
+              </g>
+              <text x="180" y="200" text-anchor="middle" font-family="Source Serif 4, serif" font-size="11" class="faint">tudo compete &mdash; nada domina</text>
+              <!-- divisor -->
+              <line x1="360" y1="40" x2="360" y2="186" class="rule-stroke" stroke-width="1" stroke-dasharray="3 4"/>
+              <!-- quadro direito: hierarquia -->
+              <text x="540" y="30" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.2" class="accent">CLAREZA COM ESCALA</text>
+              <rect x="400" y="44" width="280" height="140" class="accent-stroke" stroke-width="1.3" fill="none" rx="3"/>
+              <!-- fundo -->
+              <line x1="412" y1="150" x2="668" y2="150" class="rule-stroke" stroke-width="1" opacity="0.6"/>
+              <!-- apoios -->
+              <circle cx="460" cy="120" r="12" class="rule-stroke" stroke-width="1.2" fill="none"/>
+              <circle cx="620" cy="118" r="14" class="rule-stroke" stroke-width="1.2" fill="none"/>
+              <!-- ponto focal dominante -->
+              <circle cx="540" cy="110" r="34" fill="url(#hatch-1-1)" class="accent-stroke" stroke-width="1.6"/>
+              <text x="540" y="115" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="13" class="ink">foco</text>
+              <text x="540" y="200" text-anchor="middle" font-family="Source Serif 4, serif" font-size="11" class="ink-soft">um centro, apoios, profundidade</text>
+            </svg>
+          </figure>
+
+          <div class="prose">
+            <p data-inema-block="m1-1-t4-p5">Guarde este modulo como uma unica frase: <em>a ferramenta executa
+              direcao &mdash; ela nao a inventa; o impacto e controle da percepcao, e isso e um sistema que se
+              aprende.</em> A pergunta com que o instrutor fecha vale como provocacao para o resto da trilha: voce
+              esta pronto para <strong>analisar</strong> as cenas, em vez de apenas gera-las? A proxima aula da o
+              primeiro instrumento concreto desse controle &mdash; como o espaco do quadro organiza a atencao.</p>
+          </div>
+        </section>
+
+        <!-- ============================= KNOWLEDGE CHECK ============================= -->
+        <section class="check" aria-label="Auto-checagem">
+          <h2>Antes de seguir: quatro checagens rapidas</h2>
+          <p class="intro">Sem nota, sem placar. Responda de cabeca, depois revele para comparar.</p>
+
+          <details class="q-item">
+            <summary><span class="qn">01</span><span>Se o &ldquo;uau&rdquo; nao e o efeito, o que ele e &mdash; em termos de percepcao?</span><span class="reveal">Revelar</span></summary>
+            <div class="ans"><p>E o instante em que o cerebro <em>perde a capacidade de prever</em> o que vem a
+              seguir. Escala crescente, aceleracao, instabilidade e contraste rompem a previsao &mdash; e e a
+              ruptura, nao o tamanho do efeito, que dispara a reacao.</p></div>
+          </details>
+          <details class="q-item">
+            <summary><span class="qn">02</span><span>Uma cena tem enquadramento elegante mas &ldquo;parece barata&rdquo;. Em qual dos tres niveis provavelmente falhou?</span><span class="reveal">Revelar</span></summary>
+            <div class="ans"><p>No <em>sensorial</em> &mdash; a base. Forma bonita (nivel 3) nao salva um quadro
+              sem peso, profundidade ou luz que molde forma. Sem o corpo registrar presenca fisica, nada acima se
+              sustenta.</p></div>
+          </details>
+          <details class="q-item">
+            <summary><span class="qn">03</span><span>Por que camera lenta no pico, sozinha, nao garante impacto?</span><span class="reveal">Revelar</span></summary>
+            <div class="ans"><p>Porque ela funciona por <em>contraste</em>: precisa de aceleracao antes. Esticar o
+              tempo so importa se vinha rapido. Slow-mo sem escalada previa vira lentidao vazia &mdash; nao diz ao
+              cerebro &ldquo;este momento importa&rdquo;.</p></div>
+          </details>
+          <details class="q-item">
+            <summary><span class="qn">04</span><span>Qual e a diferenca pratica entre escala e clareza num quadro?</span><span class="reveal">Revelar</span></summary>
+            <div class="ans"><p>Escala e o tamanho/quantidade; clareza e a hierarquia que diz onde olhar. <em>Escala
+              sem clareza e barulho</em> (tudo compete); <em>clareza com escala e epico</em> (um centro de
+              gravidade visual, apoios e profundidade). Anuncio bom constroi esse centro, nao so mostra o
+              produto.</p></div>
+          </details>
+        </section>
+
+        <!-- ============================= MINHA JORNADA ============================= -->
+        <section class="journey" aria-label="Minha jornada — progresso consolidado">
+          <div class="journey-top">
+            <h2><span class="ico">&#10087;</span> Minha jornada</h2>
+            <button class="journey-cta" type="button" data-inema-journey-open>Abrir caderno &rarr;</button>
+          </div>
+          <div class="journey-body">
+            <div class="jstat">
+              <div class="k">Neste modulo</div>
+              <div class="v" data-inema-meter="modulo:1-1">
+                <span data-inema-meter-frac><strong>0</strong> de 4</span> <span class="nm">secoes lidas</span>
+                <div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill></span></div>
+              </div>
+            </div>
+            <div class="jstat">
+              <div class="k">Na trilha 1</div>
+              <div class="v" data-inema-meter="trilha:1">
+                <span data-inema-meter-frac><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+                <div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill></span></div>
+              </div>
+            </div>
+            <div class="jstat">
+              <div class="k">No curso</div>
+              <div class="v" data-inema-meter="curso">
+                <span data-inema-meter-frac><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+                <div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill></span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- proxima acao (UMA clara) -->
+        <div class="nextup">
+          <div class="txt">
+            <div class="k">Continuar</div>
+            <div class="t">Modulo 1.2 &mdash; Controle Espacial Cinematografico</div>
+          </div>
+          <a class="go" href="modulo-1-2.html">Proximo &rarr;</a>
+        </div>
+
+      </article>
+
+      <!-- ============================= TRILHO DE MARGEM ============================= -->
+      <aside class="margin-rail" aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado">
+
+        <!-- ---- SECAO 1 ---- -->
+        <aside data-inema-rail="modulo-1-1#topico-1"></aside>
+
+        <aside class="sidenote" data-kind="definicao">
+          <div class="tag">Definicao</div>
+          <b>Forma visual.</b> A compreensao de como escala, luz, profundidade e movimento criam peso e presenca.
+          E o que a IA <i>nao</i> entrega sozinha &mdash; e o que faz uma imagem simples parecer cara.
+        </aside>
+        <aside class="sidenote" data-kind="fundo">
+          <div class="tag">Indo mais fundo</div>
+          A reacao a objetos que se aproximam e a movimento rapido e <i>evolutiva</i>: o cerebro foi moldado para
+          detectar perigo antes de pensar. O cinema sequestra exatamente esses gatilhos.
+        </aside>
+        <aside class="sidenote" data-kind="fonte">
+          <div class="tag">Fonte</div>
+          Modulo 0 do programa <i>AI Filmmaking</i> &mdash; &ldquo;O Framework do Diretor&rdquo;. A tese central:
+          <i>as ferramentas de IA nao criam intencao; elas executam direcao</i>.
+        </aside>
+
+        <!-- ---- SECAO 2 ---- -->
+        <aside data-inema-rail="modulo-1-1#topico-2"></aside>
+
+        <aside class="sidenote" data-kind="definicao">
+          <div class="tag">Definicao</div>
+          <b>Peso visual.</b> A sensacao de massa e materialidade de um elemento no quadro, criada por luz,
+          contraste, escala e profundidade &mdash; nao por textura. Produto sem peso nao parece premium.
+        </aside>
+        <aside class="sidenote" data-kind="fundo">
+          <div class="tag">Indo mais fundo</div>
+          Os tres niveis formam uma piramide: base sensorial (larga), estrutura (meio), forma (topo, fina). Quase
+          toda cena fraca tem forma elegante sobre base vazia &mdash; conserte de baixo para cima.
+        </aside>
+
+        <!-- ---- SECAO 3 ---- -->
+        <aside data-inema-rail="modulo-1-1#topico-3"></aside>
+
+        <aside class="sidenote" data-kind="definicao">
+          <div class="tag">Definicao</div>
+          <b>Camera lenta no pico.</b> Esticar o instante exato em que a previsao e quebrada. Nao e decoracao:
+          sinaliza ao cerebro que <i>aquele</i> momento importa. So funciona como contraste do que vinha rapido.
+        </aside>
+        <aside class="sidenote" data-kind="fonte">
+          <div class="tag">Fonte</div>
+          O algoritmo &mdash; estabilidade, ruptura, escalada, aceleracao, slow-mo, impacto &mdash; e apresentado
+          como a estrutura comum de &ldquo;cada momento cinematografico&rdquo; no Modulo 0.
+        </aside>
+
+        <!-- ---- SECAO 4 ---- -->
+        <aside data-inema-rail="modulo-1-1#topico-4"></aside>
+
+        <aside class="sidenote" data-kind="definicao">
+          <div class="tag">Definicao</div>
+          <b>Geografia espacial.</b> A clareza sobre onde cada elemento esta em relacao aos outros e ao espectador.
+          E o primeiro traco que separa a cena cara da barata &mdash; sem ela, a escala vira caos.
+        </aside>
+        <aside class="sidenote" data-kind="fundo" style="margin-bottom:0">
+          <div class="tag">Indo mais fundo</div>
+          &ldquo;A IA amplia o que ja existe&rdquo;: estrutura vira mais estrutura, caos vira mais caos. Por isso a
+          teoria vem primeiro &mdash; voce instala o que sera amplificado.
+        </aside>
+
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- COLOFAO -->
+  <footer class="colophon">
+    <span>INEMA.CLUB &middot; Caderno do aluno</span>
+    <span class="pg">Modulo 1.1 &mdash; folio i</span>
+    <span>Composto em Spectral &amp; Source Serif 4</span>
+  </footer>
+
+  <!-- ===================================================================
+       FIM DO <body>: carrega + inicializa learn.js (caminho RELATIVO).
+       Idempotente: chamar init() mais de uma vez nao duplica listeners.
+       =================================================================== -->
+  <script src="../../assets/learn.js"></script>
+  <script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>

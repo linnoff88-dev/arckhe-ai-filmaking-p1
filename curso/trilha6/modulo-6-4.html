@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="papel">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===================================================================
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
+          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+          data-theme + color-scheme + --measure/--leading/--fontscale +
+          data-font/--font-disp/--font-body ANTES do primeiro paint.
+          try/catch total => default papel no erro (preserva a marca INEMA).
+          (REL = "../.." — caminho ate a pasta com assets/.)
+       =================================================================== -->
+  <script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66, leading: 1.66 };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+
+      var THEMES = {
+        'papel':  { attr: 'papel',  cs: 'light' },
+        'sepia':  { attr: 'sepia',  cs: 'light' },
+        'escuro': { attr: 'escuro', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+
+      var s = html.style;
+
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+
+      var lh = (+p.leading || 1.66);
+      s.setProperty('--leading', lh.toString());
+      html.setAttribute('data-leading', lh <= 1.66 ? 'compacto' : 'confortavel');
+
+      var DISP = {
+        serif: '"Spectral", Georgia, "Times New Roman", serif',
+        sans: 'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif',
+        hyperlegible: '"Atkinson Hyperlegible", system-ui, -apple-system, sans-serif'
+      };
+      var BODY = {
+        serif: '"Source Serif 4", Georgia, "Times New Roman", serif',
+        sans: 'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif',
+        hyperlegible: '"Atkinson Hyperlegible", system-ui, -apple-system, sans-serif'
+      };
+      s.setProperty('--font-disp', DISP[font] || DISP.serif);
+      s.setProperty('--font-body', BODY[font] || BODY.serif);
+    } catch (err) {
+      try {
+        document.documentElement.setAttribute('data-theme', 'papel');
+        document.documentElement.style.colorScheme = 'light';
+      } catch (e) {}
+    }
+  })();
+  </script>
+
+  <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
+  <meta name="inema-course" content="ai-filmaking-p1" />
+  <script type="application/json" data-inema-manifest>
+  {
+    "course": "ai-filmaking-p1",
+    "tracks": [
+      { "n": "1", "title": "Fundamentos (Luz)", "modules": [
+        { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
+        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
+        { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
+      ] },
+      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+        { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
+        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
+        { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
+      ] },
+      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+        { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
+        { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
+        { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
+        { "id": "3-4", "title": "Controle de Camera no Kling", "topics": 5, "href": "curso/trilha3/modulo-3-4.html" },
+        { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
+      ] },
+      { "n": "4", "title": "Linguagem de Camera", "modules": [
+        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
+        { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
+        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+      ] },
+      { "n": "5", "title": "VFX e Acao", "modules": [
+        { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
+        { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
+      ] },
+      { "n": "6", "title": "Personagem e Atuacao", "modules": [
+        { "id": "6-1", "title": "Dialogo e Atuacao", "topics": 4, "href": "curso/trilha6/modulo-6-1.html" },
+        { "id": "6-2", "title": "Atuacao de Personagem com IA", "topics": 5, "href": "curso/trilha6/modulo-6-2.html" },
+        { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
+        { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
+      ] },
+      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+        { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
+        { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
+        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+      ] }
+    ]
+  }
+  </script>
+
+  <title>Modulo 6.4 — Estrutura de Cena de Dialogo | AI Filmmaking</title>
+
+  <!-- 3) Fontes (DEPOIS do anti-FOUC) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&family=IBM+Plex+Mono:wght@400;500&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
+  <link rel="stylesheet" href="../../assets/learn.css" />
+</head>
+
+<body>
+
+  <!-- SKIP LINK (primeiro focavel) -->
+  <a class="skip" href="#reading">Pular para o conteudo</a>
+
+  <!-- ===================== READER BAR — controles minimos ===================== -->
+  <div class="reader-bar">
+    <div class="reader-inner">
+      <a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
+      <div class="reader-controls" data-inema-appearance>
+        <span class="rc-read"><span data-inema-meter="modulo:6-4"><span data-inema-meter-frac><strong>0</strong> de 5</span></span> lidas</span>
+        <div class="rc-group" role="group" aria-label="Tema de leitura">
+          <button type="button" class="rc-btn" data-inema-set-theme="papel" aria-pressed="true">Papel</button>
+          <button type="button" class="rc-btn" data-inema-set-theme="sepia" aria-pressed="false">Sepia</button>
+          <button type="button" class="rc-btn" data-inema-set-theme="escuro" aria-pressed="false">Escuro</button>
+        </div>
+        <div class="rc-group" role="group" aria-label="Fonte de leitura">
+          <button type="button" class="rc-btn" data-inema-set-font="serif" aria-pressed="true">Serif</button>
+          <button type="button" class="rc-btn" data-inema-set-font="sans" aria-pressed="false">Sans</button>
+          <button type="button" class="rc-btn" data-inema-set-font="hyperlegible" aria-pressed="false" title="Atkinson Hyperlegible — legibilidade maxima">Aa&#8633;</button>
+        </div>
+        <div class="rc-group" role="group" aria-label="Tamanho do texto">
+          <button type="button" class="rc-btn" data-inema-set-fontscale="100" aria-pressed="true">A</button>
+          <button type="button" class="rc-btn" data-inema-set-fontscale="112" aria-pressed="false">A+</button>
+          <button type="button" class="rc-btn" data-inema-set-fontscale="125" aria-pressed="false">A++</button>
+        </div>
+        <div class="rc-group" role="group" aria-label="Largura da linha">
+          <button type="button" class="rc-btn" data-inema-set-linewidth="62" aria-pressed="false">Estreito</button>
+          <button type="button" class="rc-btn" data-inema-set-linewidth="66" aria-pressed="true">Medio</button>
+          <button type="button" class="rc-btn" data-inema-set-linewidth="70" aria-pressed="false">Largo</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MASTHEAD + WAYFINDING ===================== -->
+  <header class="masthead">
+    <nav class="wayfind" aria-label="Onde voce esta">
+      <span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
+      <span class="sep">&middot;</span>
+      <span>Trilha <b>6</b> Personagem e Atuacao</span>
+      <span class="sep">&middot;</span>
+      <span>Modulo <b>6.4</b> / 4</span>
+      <span class="sep">&middot;</span>
+      <span data-inema-section-counter>Secao 1 de 5</span>
+      <span class="sep">&middot;</span>
+      <button type="button" data-inema-journey-open>
+        Minha jornada <span class="inema-journey-badge" data-inema-journey-badge data-count="0">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===================== SPREAD: coluna de leitura + trilho de margem ===================== -->
+  <main class="spread">
+    <div class="leaf">
+
+      <!-- ============================= COLUNA DE LEITURA ============================= -->
+      <article class="reading" id="reading">
+
+        <!-- abertura do modulo -->
+        <p class="kicker">Modulo 6.4 &middot; Trilha 6 &middot; Personagem e Atuacao</p>
+        <h1 class="module">Estrutura de Cena de <em>Dialogo</em></h1>
+        <p class="deck">Dois personagens trocam informacao &mdash; uma pergunta, uma resposta, tudo claro, tudo
+          logico. E, de alguma forma, a cena ainda parece morta. Falta a emocao por baixo das palavras. Esta aula
+          monta a cena de dialogo plano a plano em torno dela.</p>
+        <p class="read-meta">
+          <span class="here">Lendo agora</span>
+          <span>~18 min &middot; modulo inteiro</span>
+          <span>5 secoes</span>
+        </p>
+
+        <!-- objetivos: o que voce vai entender -->
+        <section class="aims" aria-label="O que voce vai entender">
+          <h2>O que voce vai entender</h2>
+          <ul>
+            <li>Por que uma cena de dialogo e uma <b>negociacao emocional</b>, nao uma conversa &mdash; e como o <b>conflito</b> embutido cria pressao antes de qualquer fala.</li>
+            <li>Como o <b>subtexto</b> deixa o publico descobrir a emocao, em vez de explica-la &mdash; com pares de dialogo fraco e forte.</li>
+            <li>Como o <b>silencio</b>, o <b>ritmo</b> e a <b>dinamica de poder</b> tornam a troca de falas emocionalmente viva.</li>
+            <li>Por que toda cena precisa de uma <b>virada emocional</b>, e como <b>plano e contraplano</b> sobre o <b>eixo</b> certo dao forma ao que nao se diz.</li>
+          </ul>
+        </section>
+
+        <!-- SUMARIO -->
+        <nav class="toc" aria-label="Sumario do modulo" data-inema-toc>
+          <p class="toc-head">Sumario &mdash; cinco pecas da cena</p>
+          <ol>
+            <li class="current"><span class="dot-now"></span><span class="n">1</span>
+              <a href="#topico-1"><span class="t">A negociacao emocional: conflito embutido</span></a></li>
+            <li><span class="n">2</span><a href="#topico-2"><span class="t">Subtexto sobre fala direta</span></a><span class="leader"></span></li>
+            <li><span class="n">3</span><a href="#topico-3"><span class="t">Silencio, ritmo e dinamica de poder</span></a><span class="leader"></span></li>
+            <li><span class="n">4</span><a href="#topico-4"><span class="t">Objetivo de cena e virada emocional</span></a><span class="leader"></span></li>
+            <li><span class="n">5</span><a href="#topico-5"><span class="t">Plano, contraplano e o eixo</span></a><span class="leader"></span></li>
+          </ol>
+        </nav>
+
+        <!-- ============================= SECAO 1 ============================= -->
+        <section id="topico-1"
+                 data-inema-topic="modulo-6-4#topico-1"
+                 data-inema-module="6-4"
+                 data-inema-track="6">
+          <div class="section-mark">
+            <span class="where">Secao 1 de 5</span><span>&middot;</span><span>Conflito</span>
+          </div>
+          <h2 class="head"><span class="num">1.</span>A negociacao emocional: conflito embutido</h2>
+
+          <div class="prose">
+            <p class="lede dropcap" data-inema-block="m6-4-t1-p1">Dois personagens conversam. Um pergunta, o outro
+              responde. Tudo parece claro, tudo parece logico &mdash; e, ainda assim, a cena parece <em>morta</em>.<span class="sidenote-ref">1</span>
+              Por que? Porque o dialogo cinematografico nao se constroi com palavras sozinhas: ele se constroi com
+              <strong>tensao emocional</strong>. Grandes cenas de dialogo raramente sao conversas &mdash; sao
+              <span class="dfn"><details class="dfn"><summary>negociacoes emocionais</summary><span class="body"><b>Negociacao emocional</b>: uma cena em que cada personagem busca, em segredo, algo do outro &mdash; reconhecimento, honestidade, distancia &mdash; e a fala e apenas a superficie de uma disputa que corre por baixo.</span></details></span>.
+              Alguem quer reconhecimento enquanto o outro evita a vulnerabilidade; um busca honestidade enquanto o
+              outro protege em silencio a propria culpa. O publico nunca deveria sentir que apenas ouve pessoas
+              falando &mdash; deveria sentir algo se movendo embaixo da conversa.</p>
+
+            <p data-inema-block="m6-4-t1-p2">A primeira peca, entao, e o <strong>conflito dentro do dialogo</strong>.
+              A maioria das cenas fracas falha por um motivo simples: nao ha resistencia. Um pergunta, o outro
+              responde, e o problema emocional se resolve rapido demais. O dialogo forte funciona ao contrario:
+              no instante em que dois objetivos emocionais colidem, a tensao comeca. Alguem quer aproximacao
+              enquanto o outro cria distancia; alguem quer honestidade enquanto o outro evita a culpa.<span class="sidenote-ref">2</span>
+              O atrito e o motor.</p>
+
+            <h3 class="sub">O mesmo tema, dois resultados</h3>
+
+            <p data-inema-block="m6-4-t1-p3">Compare. <em>Versao fraca</em> &mdash; &ldquo;Por que voce nao
+              veio?&rdquo; / &ldquo;Tive medo de te decepcionar.&rdquo; Tudo fica emocionalmente claro rapido
+              demais; a cena resolve antes de criar pressao. <em>Versao forte</em> &mdash; &ldquo;Por que voce
+              nao veio?&rdquo; / [pausa] / &ldquo;Tive trabalho.&rdquo; De repente a conversa nao e mais sobre
+              comparecer: a pergunta real vira <em>eu importei para voce?</em> O conflito ja existe antes de
+              alguem falar &mdash; e e isso que voce arma primeiro, inclusive ao gerar o frame de referencia da
+              cena.</p>
+          </div>
+
+          <!-- recall ativo: pare e preveja -->
+          <div class="predict">
+            <p class="lbl">Pare e preveja</p>
+            <p>Uma cena de reencontro entre dois amigos resolve toda a magoa na primeira troca: um se desculpa, o
+              outro perdoa, fim. Mesmo bem escrita, a cena nao prende. O que provavelmente falta &mdash; e por
+              que?</p>
+            <details>
+              <summary>Ver uma resposta possivel</summary>
+              <p class="answer">Falta <strong>resistencia</strong>: o problema emocional se resolve rapido demais.
+                Sem dois objetivos que colidem (um quer reaproximacao, o outro protege a magoa), nao ha tensao
+                para sustentar a cena. Dialogo forte adia a resolucao &mdash; a pressao nasce do choque dos
+                desejos, nao do acordo imediato.</p>
+            </details>
+          </div>
+
+          <!-- figura 1: a curva da cena de dialogo -->
+          <figure class="figure">
+            <figcaption><span class="fig-n">Fig. 1</span> &middot; A cena fraca <b>resolve cedo</b>; a forte adia a resolucao e cria pressao</figcaption>
+            <svg class="diagram" viewBox="0 0 720 210" role="img"
+                 aria-label="Diagrama de duas curvas de tensao ao longo da cena: a curva fraca sobe pouco e cai logo (resolve cedo); a curva forte sobe, sustenta a tensao e so vira no fim.">
+              <defs>
+                <pattern id="hatch-6-4" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+                  <line x1="0" y1="0" x2="0" y2="6" class="accent-stroke" stroke-width="2.4" opacity="0.16"/>
+                </pattern>
+              </defs>
+              <line x1="20" y1="172" x2="700" y2="172" class="rule-stroke" stroke-width="1"/>
+              <text x="30" y="192" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1.2" class="faint">DURACAO DA CENA &rarr;</text>
+              <text x="14" y="60" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1" class="faint" transform="rotate(-90 14 60)">TENSAO</text>
+              <!-- fraca -->
+              <path d="M40 150 C 120 130, 150 120, 200 130 C 260 142, 340 160, 680 162" fill="none" class="rule-stroke" stroke-width="1.6"/>
+              <text x="250" y="150" font-family="Source Serif 4, serif" font-size="10.5" class="faint">fraca &mdash; resolve cedo</text>
+              <!-- forte -->
+              <path d="M40 150 C 160 140, 240 90, 360 78 C 480 66, 560 60, 600 52 L640 96" fill="none" class="accent-stroke" stroke-width="2.4"/>
+              <text x="430" y="62" font-family="Spectral, serif" font-style="italic" font-size="12" class="ink">forte &mdash; tensao sustentada</text>
+              <rect x="560" y="34" width="120" height="26" fill="url(#hatch-6-4)" class="accent-stroke" stroke-width="1.2" rx="3"/>
+              <text x="620" y="52" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.6" class="mark-fill">VIRADA NO FIM</text>
+            </svg>
+          </figure>
+        </section>
+
+        <!-- ============================= SECAO 2 ============================= -->
+        <section id="topico-2"
+                 data-inema-topic="modulo-6-4#topico-2"
+                 data-inema-module="6-4"
+                 data-inema-track="6">
+          <div class="section-mark">
+            <span class="where">Secao 2 de 5</span><span>&middot;</span><span>Subtexto</span>
+          </div>
+          <h2 class="head"><span class="num">2.</span>Subtexto sobre fala direta</h2>
+
+          <div class="prose">
+            <p class="lede" data-inema-block="m6-4-t2-p1">A segunda peca: pessoas raramente dizem o que querem
+              dizer. Uma das formas mais rapidas de fazer um dialogo soar artificial e fazer os personagens
+              explicarem a emocao diretamente. &ldquo;Eu ainda te amo.&rdquo; &ldquo;Eu me sinto abandonado.&rdquo;
+              Tecnicamente, o publico entende tudo; emocionalmente, a cena fica obvia. Pessoas reais raramente
+              falam com honestidade completa nos momentos dolorosos &mdash; elas suavizam a verdade, evitam a
+              vulnerabilidade, escondem a emocao dentro de uma linguagem comum. Isso e o subtexto: o dialogo diz
+              uma coisa, a emocao diz outra.<span class="sidenote-ref">3</span></p>
+
+            <p data-inema-block="m6-4-t2-p2">A regra pratica: dialogo fraco <em>explica</em> a emocao; dialogo
+              forte deixa o publico <em>descobri-la</em>. Compare. <em>Fraco</em> &mdash; &ldquo;Eu ainda sinto
+              sua falta.&rdquo; <em>Forte</em> &mdash; &ldquo;Voce ainda compra o mesmo cafe.&rdquo; Nada
+              emocional e dito diretamente, mas de repente a historia entre os dois se torna visivel, e o publico
+              entende: ainda existe algo ali. O espectador sente a historia nao-dita antes que o dialogo comece a
+              explica-la.</p>
+
+            <p data-inema-block="m6-4-t2-p3">No nosso pipeline, ha uma divisao de trabalho util &mdash; e e a que
+              o instrutor recomenda como dever de casa: use o ChatGPT para construir a <em>fundacao visual</em>
+              (a tensao emocional, a atmosfera, o primeiro frame cinematografico em 16:9) e <strong>escreva o
+              dialogo voce mesmo</strong>. O primeiro quadro ja deve contar a verdade emocional da cena. Antes de
+              escrever qualquer linha, faca a pergunta que organiza tudo: <em>o que estes personagens sao
+              emocionalmente incapazes de dizer?</em></p>
+
+            <div class="codeblock"><span class="c"># Frame de referencia da cena de dialogo — a imagem conta a verdade emocional</span>
+<span class="c"># (ChatGPT/gerador de imagem: gere o 1o frame; o dialogo voce escreve depois)</span>
+<span class="k">Format:</span> single cinematic 16:9 reference frame, photographic, shallow depth.
+<span class="k">Two characters:</span> across a small table, one leaning in, one turned slightly away.
+<span class="k">Emotional tension:</span> unspoken — what they cannot say is heavier than what they will.
+<span class="k">Body language:</span> a guarded posture, eyes that avoid contact, one hand near a coffee mug.
+<span class="k">Atmosphere:</span> quiet cafe at dusk, soft window light, muted palette.
+<span class="k">Goal:</span> the frame alone should make the viewer feel the subtext before any line is spoken.</div>
+          </div>
+        </section>
+
+        <!-- ============================= SECAO 3 ============================= -->
+        <section id="topico-3"
+                 data-inema-topic="modulo-6-4#topico-3"
+                 data-inema-module="6-4"
+                 data-inema-track="6">
+          <div class="section-mark">
+            <span class="where">Secao 3 de 5</span><span>&middot;</span><span>Silencio &amp; poder</span>
+          </div>
+          <h2 class="head"><span class="num">3.</span>Silencio, ritmo e dinamica de poder</h2>
+
+          <div class="prose">
+            <p class="lede" data-inema-block="m6-4-t3-p1">A terceira peca reune tres forcas que governam <em>como</em>
+              as falas se sucedem. A primeira e o <strong>silencio</strong>: emocao precisa de tempo. Um dos
+              maiores erros de iniciante e apressar a emocao &mdash; uma pergunta dificil aparece, a resposta vem
+              na hora, a cena anda rapido demais. Pessoas reais hesitam, pausam, evitam o sentimento dificil. Cenas
+              fracas correm; cenas fortes confiam no silencio. &ldquo;Precisamos conversar.&rdquo; / &ldquo;Tudo
+              bem. Sobre o que e?&rdquo; resolve depressa; ja &ldquo;Precisamos conversar.&rdquo; / [pausa] /
+              &ldquo;Aconteceu alguma coisa?&rdquo; cria tensao antes mesmo de a conversa real comecar.<span class="sidenote-ref">4</span></p>
+
+            <h3 class="sub">Ritmo: a troca instavel</h3>
+
+            <p data-inema-block="m6-4-t3-p2">A segunda forca e o <strong>ritmo</strong>. Muitas cenas soam falsas
+              porque a cadencia nunca muda: todos respondem na hora, ninguem hesita, ninguem interrompe, ninguem
+              desvia. O ritmo molda a tensao &mdash; uma pausa pode doer, uma resposta curta pode soar fria, um
+              silencio pode constranger. Compare. <em>Fraco</em> &mdash; &ldquo;Voce esta com raiva?&rdquo; /
+              &ldquo;Sim, porque voce esqueceu nosso aniversario.&rdquo; <em>Forte</em> &mdash; &ldquo;Voce esta
+              com raiva?&rdquo; / [pausa] / &ldquo;Nao.&rdquo; / [outra pausa] / &ldquo;Voce esqueceu de novo.&rdquo;
+              De repente, a troca fica instavel e emocionalmente viva.</p>
+
+            <h3 class="sub">Dinamica de poder: alguem controla a cena</h3>
+
+            <p data-inema-block="m6-4-t3-p3">A terceira forca e a <span class="dfn"><details class="dfn"><summary>dinamica de poder</summary><span class="body"><b>Dinamica de poder</b>: o desequilibrio emocional em que um personagem controla, em silencio, o ritmo da cena &mdash; por confianca, informacao escondida ou simplesmente por manter a calma sob pressao.</span></details></span>.
+              Em muitas cenas, alguem detem mais poder &mdash; e ele nem sempre vem do status. Vem de confianca,
+              controle emocional, informacao escondida, ou de ficar calmo sob pressao. O dialogo forte cria tensao
+              pelo desequilibrio: um empurra enquanto o outro reage, um controla o ritmo enquanto o outro tenta se
+              recompor. &ldquo;Por que voce mentiu pra mim?&rdquo; / &ldquo;Eu queria te proteger&rdquo; deixa
+              tudo igual rapido demais; ja &ldquo;Por que voce mentiu pra mim?&rdquo; / [pausa] / &ldquo;O que
+              exatamente voce acha que eu menti?&rdquo; transfere o poder e mantem a cena em tensao.<span class="sidenote-ref">5</span></p>
+          </div>
+
+          <!-- figura 2: o ritmo irregular da troca -->
+          <figure class="figure">
+            <figcaption><span class="fig-n">Fig. 2</span> &middot; A troca <b>regular</b> soa morta; a <b>irregular</b>, com pausas, fica viva</figcaption>
+            <svg class="diagram" viewBox="0 0 720 214" role="img"
+                 aria-label="Diagrama de duas linhas de troca de falas representadas como blocos alternados A e B: na de cima, blocos regulares e iguais marcados como morta; na de baixo, blocos de tamanhos diferentes separados por pausas, marcados como viva.">
+              <!-- regular -->
+              <text x="40" y="44" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="1" class="faint">REGULAR &mdash; SEM PAUSA</text>
+              <g>
+                <rect x="40" y="54" width="92" height="26" class="rule-stroke" stroke-width="1.2" fill="none" rx="3"/><text x="86" y="72" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="12" class="ink-soft">A</text>
+                <rect x="138" y="54" width="92" height="26" class="rule-stroke" stroke-width="1.2" fill="none" rx="3"/><text x="184" y="72" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="12" class="ink-soft">B</text>
+                <rect x="236" y="54" width="92" height="26" class="rule-stroke" stroke-width="1.2" fill="none" rx="3"/><text x="282" y="72" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="12" class="ink-soft">A</text>
+                <rect x="334" y="54" width="92" height="26" class="rule-stroke" stroke-width="1.2" fill="none" rx="3"/><text x="380" y="72" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="12" class="ink-soft">B</text>
+              </g>
+              <text x="470" y="72" font-family="Source Serif 4, serif" font-size="11" class="faint">&rarr; previsivel, sem tensao</text>
+              <!-- irregular -->
+              <text x="40" y="124" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="1" class="accent">IRREGULAR &mdash; COM PAUSAS</text>
+              <g>
+                <rect x="40" y="134" width="120" height="26" fill="url(#hatch-6-4)" class="accent-stroke" stroke-width="1.3" rx="3"/><text x="100" y="152" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="12" class="ink">A</text>
+                <text x="174" y="152" font-family="IBM Plex Mono, monospace" font-size="9" class="mark-fill">[pausa]</text>
+                <rect x="226" y="134" width="44" height="26" fill="url(#hatch-6-4)" class="accent-stroke" stroke-width="1.3" rx="3"/><text x="248" y="152" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="12" class="ink">B</text>
+                <text x="284" y="152" font-family="IBM Plex Mono, monospace" font-size="9" class="mark-fill">[pausa]</text>
+                <rect x="336" y="134" width="150" height="26" fill="url(#hatch-6-4)" class="accent-stroke" stroke-width="1.3" rx="3"/><text x="411" y="152" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="12" class="ink">A</text>
+              </g>
+              <text x="40" y="194" font-family="Source Serif 4, serif" font-size="11" class="ink-soft">pausas + falas de tamanhos diferentes &rarr; emocionalmente vivo</text>
+            </svg>
+          </figure>
+
+          <div class="predict">
+            <p class="lbl">Pare e preveja</p>
+            <p>Num interrogatorio, voce quer que o detetive &mdash; nao o suspeito &mdash; controle a cena, sem
+              dizer &ldquo;eu mando aqui&rdquo;. Como o <em>ritmo</em> das falas pode mostrar quem tem o poder?</p>
+            <details>
+              <summary>Ver uma resposta possivel</summary>
+              <p class="answer">Dando ao detetive <strong>pausas e respostas curtas</strong>, e ao suspeito a
+                pressa e o excesso de fala. Quem controla o ritmo &mdash; quem pode ficar calado, esperar, devolver
+                a pergunta &mdash; detem o poder. O desequilibrio do ritmo (um empurra, o outro se recompoe) mostra
+                a dinamica sem nenhuma linha explicita.</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- ============================= SECAO 4 ============================= -->
+        <section id="topico-4"
+                 data-inema-topic="modulo-6-4#topico-4"
+                 data-inema-module="6-4"
+                 data-inema-track="6">
+          <div class="section-mark">
+            <span class="where">Secao 4 de 5</span><span>&middot;</span><span>Virada</span>
+          </div>
+          <h2 class="head"><span class="num">4.</span>Objetivo de cena e virada emocional</h2>
+
+          <div class="prose">
+            <p class="lede" data-inema-block="m6-4-t4-p1">A quarta peca da estrutura: toda cena de dialogo deveria
+              <em>mudar</em> alguma coisa. Cenas fortes criam movimento &mdash; distancia vira proximidade,
+              confianca vira vulnerabilidade, raiva vira tristeza. Uma cena de dialogo nunca deveria terminar
+              emocionalmente onde comecou; algo precisa virar.<span class="sidenote-ref">6</span> A isso chamamos
+              <span class="dfn"><details class="dfn"><summary>virada emocional</summary><span class="body"><b>Virada emocional</b>: a mudanca de estado que a cena produz do inicio ao fim &mdash; quem entra de um jeito sai de outro. Sem virada, a cena nao tem objetivo; e troca de informacao, nao drama.</span></details></span>:
+              a diferenca entre o estado emocional no comeco e no fim.</p>
+
+            <p data-inema-block="m6-4-t4-p2">Um exemplo: dois irmaos discutem depois de um casamento. A cena
+              <em>comeca</em> no ressentimento; no meio, um admite, com desespero, algo que vinha escondendo; e a
+              dinamica emocional <em>vira</em>. O publico sente, mesmo sem nomear, esse movimento chegando &mdash;
+              e e ele que da a sensacao de que a cena &ldquo;foi a algum lugar&rdquo;. Defina, antes de escrever, o
+              ponto de partida e o ponto de chegada emocionais; o dialogo e so o caminho entre os dois.</p>
+
+            <h3 class="sub">A pergunta que organiza a escrita</h3>
+
+            <p data-inema-block="m6-4-t4-p3">Juntando as quatro pecas ja vistas &mdash; conflito, subtexto,
+              silencio/ritmo/poder, virada &mdash; o dialogo cinematografico forte raramente e sobre palavras. O
+              conflito cria pressao, o subtexto cria profundidade, o silencio cria peso, a dinamica de poder cria
+              tensao, o ritmo molda a emocao, a virada cria movimento. Em cenas otimas, a coisa mais importante
+              costuma ser <em>a que ninguem diz</em>. Por isso a pergunta de partida e sempre a mesma: <em>o que
+              estes personagens sao emocionalmente incapazes de dizer?</em> &mdash; e a resposta governa cada
+              escolha, da fala ao plano.</p>
+          </div>
+
+          <!-- figura 3: estado inicial -> virada -> estado final -->
+          <figure class="figure">
+            <figcaption><span class="fig-n">Fig. 3</span> &middot; A cena tem objetivo quando o <b>estado emocional muda</b> do inicio ao fim</figcaption>
+            <svg class="diagram" viewBox="0 0 720 190" role="img"
+                 aria-label="Diagrama de tres estagios: estado inicial (ressentimento), ponto de virada (admissao), estado final (proximidade), ligados por setas que mostram a mudanca emocional.">
+              <rect x="40" y="64" width="180" height="56" class="rule-stroke" stroke-width="1.2" fill="none" rx="3"/>
+              <text x="130" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.8" class="faint">INICIO</text>
+              <text x="130" y="108" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="14" class="ink">ressentimento</text>
+              <path d="M224 92 L286 92" fill="none" class="accent-stroke" stroke-width="2"/><path d="M286 92 l-9 -5 l0 10 z" class="accent"/>
+              <rect x="290" y="64" width="140" height="56" fill="url(#hatch-6-4)" class="accent-stroke" stroke-width="1.4" rx="3"/>
+              <text x="360" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.8" class="mark-fill">VIRADA</text>
+              <text x="360" y="108" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="13" class="ink">a admissao</text>
+              <path d="M434 92 L496 92" fill="none" class="accent-stroke" stroke-width="2"/><path d="M496 92 l-9 -5 l0 10 z" class="accent"/>
+              <rect x="500" y="64" width="180" height="56" class="rule-stroke" stroke-width="1.2" fill="none" rx="3"/>
+              <text x="590" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.8" class="faint">FIM</text>
+              <text x="590" y="108" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="14" class="ink">proximidade</text>
+              <text x="360" y="150" text-anchor="middle" font-family="Source Serif 4, serif" font-size="10.5" class="faint">a cena nunca termina emocionalmente onde comecou</text>
+            </svg>
+          </figure>
+
+          <details class="go-deeper">
+            <summary><span class="chev">&#9656;</span> Indo mais fundo: a virada num anuncio ou videoclipe, nao so no drama
+              <span class="opt">opcional</span></summary>
+            <div class="inner">
+              <p>O caminho-feliz acima ja basta. Esta camada estende a ideia para fora do cinema narrativo &mdash;
+                e pode ser pulada.</p>
+              <p>A virada emocional nao e exclusiva de cenas de drama. Num <strong>anuncio</strong>, a cena
+                &ldquo;de dialogo&rdquo; muitas vezes e a fala de uma pessoa para a camera &mdash; e ela tambem
+                precisa virar: ceticismo vira desejo, problema vira alivio, hesitacao vira decisao. Num
+                <strong>videoclipe</strong> narrativo, a troca entre dois personagens carrega a escalada emocional
+                da musica, e a virada e o ponto em que a relacao se quebra ou se reconcilia no refrao. Ate um
+                <strong>depoimento</strong> funciona melhor quando comeca numa duvida e termina numa conviccao. O
+                principio e o mesmo de sempre: defina o estado inicial e o final, e construa o caminho entre eles.
+                Sem mudanca de estado, qualquer cena &mdash; com ou sem ficcao &mdash; e so informacao
+                apresentada, nao uma experiencia que move quem assiste.</p>
+            </div>
+          </details>
+        </section>
+
+        <!-- ============================= SECAO 5 ============================= -->
+        <section id="topico-5"
+                 data-inema-topic="modulo-6-4#topico-5"
+                 data-inema-module="6-4"
+                 data-inema-track="6">
+          <div class="section-mark">
+            <span class="where">Secao 5 de 5</span><span>&middot;</span><span>Plano/contraplano</span>
+          </div>
+          <h2 class="head"><span class="num">5.</span>Plano, contraplano e o eixo</h2>
+
+          <div class="prose">
+            <p class="lede" data-inema-block="m6-4-t5-p1">A quinta peca e a camera. O mesmo dialogo parece
+              completamente diferente conforme e filmado &mdash; um plano amplo cria distancia, um close cria
+              vulnerabilidade, um angulo sobre o ombro cria tensao. A distancia da camera molda a emocao em
+              silencio. Um casal sentado em silencio depois de uma briga: num plano amplo, a distancia emocional
+              soa fria; em plano fechado, as reacoes minimas parecem intimas e vulneraveis. O dialogo segue o
+              mesmo; a experiencia muda. O enquadramento comeca a contar a historia emocional antes de a fala
+              chegar.</p>
+
+            <h3 class="sub">A gramatica da troca: plano e contraplano</h3>
+
+            <p data-inema-block="m6-4-t5-p2">A forma mais comum de filmar dialogo e a alternancia entre
+              <strong>plano</strong> (quem fala) e <strong>contraplano</strong> (quem ouve) &mdash; em geral,
+              dois planos sobre o ombro espelhados. Mas, como vimos na aula anterior, o ouvinte costuma ser mais
+              importante que o falante: a estrutura ganha vida quando voce demora no <em>contraplano</em>, deixando
+              a reacao respirar, em vez de cortar sempre para quem tem a fala. O ritmo da montagem &mdash; planos
+              mais longos para a tensao, cortes mais secos para o atrito &mdash; e parte do dialogo tanto quanto
+              as palavras.</p>
+
+            <p data-inema-block="m6-4-t5-p3">Para que essa alternancia faca sentido, ela precisa respeitar o
+              <span class="dfn"><details class="dfn"><summary>eixo</summary><span class="body"><b>Eixo</b> (linha dos 180&deg;): a linha imaginaria entre os dois personagens. Mantendo a camera de um mesmo lado dela, cada um guarda seu lado da tela e seu <i>eyeline</i>; cruza-la inverte as posicoes e desorienta o publico.</span></details></span>:
+              a linha imaginaria entre os dois personagens. Filmando sempre do mesmo lado dessa linha, cada um
+              mantem seu lado da tela e a direcao do olhar (o <em>eyeline</em>) bate de um plano para o outro
+              &mdash; A olha para a direita, B olha para a esquerda, e os olhares se encontram no corte. Cruzar o
+              eixo sem motivo inverte as posicoes e confunde quem assiste.<span class="sidenote-ref">7</span> No
+              gerador, isso vira instrucao explicita de posicao e direcao do olhar em cada plano.</p>
+
+            <div class="codeblock"><span class="c"># Cena de dialogo — plano + contraplano respeitando o eixo (linha de 180&deg;)</span>
+<span class="c"># (gere cada plano separado; mantenha a camera do MESMO lado do eixo)</span>
+<span class="c"># --- SHOT A: over-the-shoulder on B (we feel with B) ---</span>
+<span class="k">Frame:</span> A in foreground over right shoulder, B facing camera, looking frame-LEFT.
+<span class="k">Beat:</span> B asks quietly, then holds a pause — guarded, eyes drop.
+<span class="c"># --- SHOT B: reverse over-the-shoulder on A ---</span>
+<span class="k">Frame:</span> B in foreground over left shoulder, A facing camera, looking frame-RIGHT.
+<span class="k">Eyeline:</span> A looks frame-RIGHT so the two gazes meet across the cut.
+<span class="k">Rhythm:</span> linger on the listener's reaction; cut on the unspoken beat, not the word.
+<span class="k">Axis rule:</span> keep camera on ONE side of the 180-degree line for both shots.
+<span class="k">Mood:</span> intimate, restrained; the framing carries the subtext.</div>
+          </div>
+
+          <!-- figura 4: a linha dos 180 graus -->
+          <figure class="figure">
+            <figcaption><span class="fig-n">Fig. 4</span> &middot; A <b>linha dos 180&deg;</b>: filme sempre do mesmo lado para os olhares baterem</figcaption>
+            <svg class="diagram" viewBox="0 0 720 214" role="img"
+                 aria-label="Diagrama em planta: dois personagens A e B ligados por uma linha de eixo; do lado permitido, duas cameras enquadram cada um com olhares que se cruzam; do outro lado, uma camera marcada como proibida que inverteria as posicoes.">
+              <!-- personagens -->
+              <circle cx="250" cy="150" r="20" class="rule-stroke" stroke-width="1.4" fill="none"/>
+              <text x="250" y="155" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="14" class="ink">A</text>
+              <circle cx="470" cy="150" r="20" class="rule-stroke" stroke-width="1.4" fill="none"/>
+              <text x="470" y="155" text-anchor="middle" font-family="Spectral, serif" font-style="italic" font-size="14" class="ink">B</text>
+              <!-- eixo -->
+              <line x1="270" y1="150" x2="450" y2="150" class="accent-stroke" stroke-width="1.6" stroke-dasharray="5 4"/>
+              <text x="360" y="142" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.8" class="accent">EIXO &mdash; LINHA DE 180&deg;</text>
+              <!-- lado permitido (acima) -->
+              <path d="M250 150 L210 84" fill="none" class="rule-stroke" stroke-width="1"/>
+              <path d="M470 150 L510 84" fill="none" class="rule-stroke" stroke-width="1"/>
+              <rect x="186" y="64" width="48" height="22" fill="url(#hatch-6-4)" class="accent-stroke" stroke-width="1.2" rx="2"/>
+              <text x="210" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" class="mark-fill">CAM 1</text>
+              <rect x="486" y="64" width="48" height="22" fill="url(#hatch-6-4)" class="accent-stroke" stroke-width="1.2" rx="2"/>
+              <text x="510" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" class="mark-fill">CAM 2</text>
+              <text x="360" y="40" text-anchor="middle" font-family="Source Serif 4, serif" font-size="10.5" class="ink-soft">mesmo lado &rarr; olhares se cruzam no corte</text>
+              <!-- lado proibido (abaixo) -->
+              <rect x="336" y="190" width="48" height="22" class="rule-stroke" stroke-width="1.2" fill="none" stroke-dasharray="3 3" rx="2"/>
+              <text x="360" y="205" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" class="faint">CAM X</text>
+              <line x1="360" y1="190" x2="360" y2="170" class="rule-stroke" stroke-width="1" stroke-dasharray="2 3"/>
+              <text x="396" y="205" font-family="Source Serif 4, serif" font-size="9.5" class="faint">cruza o eixo &mdash; inverte e confunde</text>
+            </svg>
+          </figure>
+
+          <div class="prose">
+            <p data-inema-block="m6-4-t5-p4">Guarde a trilha inteira como uma frase: <em>numa cena de dialogo, o
+              mais importante e quase sempre o que ninguem diz &mdash; e seu trabalho e construir, na escrita, na
+              atuacao e na camera, o espaco para o publico sentir isso.</em> Conflito, subtexto, silencio, ritmo,
+              poder, virada e a gramatica de plano e contraplano sobre o eixo: sao essas pecas que transformam uma
+              conversa em cinema. A proxima trilha sobe um nivel &mdash; da cena para a <em>historia</em>: como
+              cada cena serve a um proposito e como elas se encadeiam em sequencias que contam algo maior.</p>
+          </div>
+        </section>
+
+        <!-- ============================= KNOWLEDGE CHECK ============================= -->
+        <section class="check" aria-label="Auto-checagem">
+          <h2>Antes de seguir: quatro checagens rapidas</h2>
+          <p class="intro">Sem nota, sem placar. Responda de cabeca, depois revele para comparar.</p>
+
+          <details class="q-item">
+            <summary><span class="qn">01</span><span>Uma cena de dialogo e clara e logica, mas parece morta. Qual o diagnostico estrutural?</span><span class="reveal">Revelar</span></summary>
+            <div class="ans"><p>Falta <em>tensao emocional</em> &mdash; provavelmente nao ha conflito (resistencia)
+              e o problema se resolve cedo demais. Dialogo forte e uma <em>negociacao emocional</em>: dois
+              objetivos que colidem criam pressao antes de qualquer fala. Sem atrito, a cena nao tem motor.</p></div>
+          </details>
+          <details class="q-item">
+            <summary><span class="qn">02</span><span>Por que &ldquo;Voce ainda compra o mesmo cafe&rdquo; e mais forte que &ldquo;Eu ainda sinto sua falta&rdquo;?</span><span class="reveal">Revelar</span></summary>
+            <div class="ans"><p>Por <em>subtexto</em>. A segunda fala explica a emocao e a encerra; a primeira nao
+              diz nada emocional diretamente, mas torna a historia entre os dois visivel &mdash; e o publico a
+              descobre. Dialogo fraco explica a emocao; dialogo forte deixa o publico descobri-la.</p></div>
+          </details>
+          <details class="q-item">
+            <summary><span class="qn">03</span><span>O que precisa acontecer, do inicio ao fim, para uma cena de dialogo ter objetivo?</span><span class="reveal">Revelar</span></summary>
+            <div class="ans"><p>Uma <em>virada emocional</em>: o estado muda &mdash; distancia vira proximidade,
+              raiva vira tristeza, confianca vira vulnerabilidade. A cena nunca deveria terminar emocionalmente
+              onde comecou. Defina o estado inicial e o final; o dialogo e o caminho entre eles.</p></div>
+          </details>
+          <details class="q-item">
+            <summary><span class="qn">04</span><span>Por que respeitar o eixo (linha dos 180&deg;) importa no plano/contraplano?</span><span class="reveal">Revelar</span></summary>
+            <div class="ans"><p>Para que cada personagem mantenha seu lado da tela e a direcao do olhar
+              (<em>eyeline</em>) bata de um plano para o outro &mdash; os olhares se encontram no corte. Filmar
+              sempre do mesmo lado do eixo preserva a geografia; cruza-lo sem motivo inverte as posicoes e confunde
+              o publico.</p></div>
+          </details>
+        </section>
+
+        <!-- ============================= MINHA JORNADA ============================= -->
+        <section class="journey" aria-label="Minha jornada — progresso consolidado">
+          <div class="journey-top">
+            <h2><span class="ico">&#10087;</span> Minha jornada</h2>
+            <button class="journey-cta" type="button" data-inema-journey-open>Abrir caderno &rarr;</button>
+          </div>
+          <div class="journey-body">
+            <div class="jstat">
+              <div class="k">Neste modulo</div>
+              <div class="v" data-inema-meter="modulo:6-4">
+                <span data-inema-meter-frac><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
+                <div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill></span></div>
+              </div>
+            </div>
+            <div class="jstat">
+              <div class="k">Na trilha 6</div>
+              <div class="v" data-inema-meter="trilha:6">
+                <span data-inema-meter-frac><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+                <div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill></span></div>
+              </div>
+            </div>
+            <div class="jstat">
+              <div class="k">No curso</div>
+              <div class="v" data-inema-meter="curso">
+                <span data-inema-meter-frac><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+                <div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill></span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- proxima acao (UMA clara) -->
+        <div class="nextup">
+          <div class="txt">
+            <div class="k">Continuar &mdash; proxima trilha</div>
+            <div class="t">Modulo 7.1 &mdash; Narrativa Visual</div>
+          </div>
+          <a class="go" href="../trilha7/modulo-7-1.html">Proximo &rarr;</a>
+        </div>
+
+      </article>
+
+      <!-- ============================= TRILHO DE MARGEM ============================= -->
+      <aside class="margin-rail" aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado">
+
+        <!-- ---- SECAO 1 ---- -->
+        <aside data-inema-rail="modulo-6-4#topico-1"></aside>
+
+        <aside class="sidenote" data-kind="definicao">
+          <div class="tag">Definicao</div>
+          <b>Negociacao emocional.</b> A cena em que cada um busca em segredo algo do outro &mdash; reconhecimento,
+          honestidade, distancia. A fala e so a superficie da disputa que corre por baixo.
+        </aside>
+        <aside class="sidenote" data-kind="fonte">
+          <div class="tag">Fonte</div>
+          Licao 19 do programa <i>AI Filmmaking</i> &mdash; &ldquo;Dialogue Scene Structure&rdquo;. Tese:
+          <i>a emocao por baixo das palavras e o que falta nas cenas mortas</i>.
+        </aside>
+
+        <!-- ---- SECAO 2 ---- -->
+        <aside data-inema-rail="modulo-6-4#topico-2"></aside>
+
+        <aside class="sidenote" data-kind="definicao">
+          <div class="tag">Definicao</div>
+          <b>Subtexto.</b> O dialogo diz uma coisa, a emocao diz outra. Fraco <i>explica</i> a emocao; forte deixa
+          o publico <i>descobri-la</i>. &ldquo;Voce ainda compra o mesmo cafe.&rdquo;
+        </aside>
+        <aside class="sidenote" data-kind="fonte">
+          <div class="tag">Fonte</div>
+          Dever de casa da aula: gere no ChatGPT um frame de referencia 16:9 com a tensao emocional e a atmosfera;
+          depois escreva o dialogo voce mesmo. O 1o frame ja deve contar a verdade da cena.
+          <div class="src-line">chat.openai.com</div>
+        </aside>
+
+        <!-- ---- SECAO 3 ---- -->
+        <aside data-inema-rail="modulo-6-4#topico-3"></aside>
+
+        <aside class="sidenote" data-kind="definicao">
+          <div class="tag">Definicao</div>
+          <b>Dinamica de poder.</b> O desequilibrio em que um controla, calado, o ritmo da cena &mdash; por
+          confianca, informacao escondida ou calma sob pressao. Quem controla o ritmo detem o poder.
+        </aside>
+        <aside class="sidenote" data-kind="fundo">
+          <div class="tag">Indo mais fundo</div>
+          O ritmo molda a emocao: pausa que doi, resposta curta que esfria, silencio que constrange. Troca
+          regular soa morta; troca instavel, com pausas, fica viva.
+        </aside>
+
+        <!-- ---- SECAO 4 ---- -->
+        <aside data-inema-rail="modulo-6-4#topico-4"></aside>
+
+        <aside class="sidenote" data-kind="definicao">
+          <div class="tag">Definicao</div>
+          <b>Virada emocional.</b> A mudanca de estado que a cena produz &mdash; quem entra de um jeito sai de
+          outro. Sem virada, e troca de informacao, nao drama. A cena nunca acaba onde comecou.
+        </aside>
+
+        <!-- ---- SECAO 5 ---- -->
+        <aside data-inema-rail="modulo-6-4#topico-5"></aside>
+
+        <aside class="sidenote" data-kind="definicao">
+          <div class="tag">Definicao</div>
+          <b>Eixo (linha de 180&deg;).</b> A linha imaginaria entre os dois. Filme do mesmo lado: cada um guarda
+          seu lado da tela e seu olhar; cruza-la inverte as posicoes e desorienta.
+        </aside>
+        <aside class="sidenote" data-kind="fundo" style="margin-bottom:0">
+          <div class="tag">Indo mais fundo</div>
+          O ouvinte costuma valer mais que o falante: demore no contraplano, corte no beat nao-dito, nao na
+          palavra. A coisa mais importante da cena e a que ninguem diz.
+        </aside>
+
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- COLOFAO -->
+  <footer class="colophon">
+    <span>INEMA.CLUB &middot; Caderno do aluno</span>
+    <span class="pg">Modulo 6.4 &mdash; folio iv</span>
+    <span>Composto em Spectral &amp; Source Serif 4</span>
+  </footer>
+
+  <!-- ===================================================================
+       FIM DO <body>: carrega + inicializa learn.js (caminho RELATIVO).
+       Idempotente: chamar init() mais de uma vez nao duplica listeners.
+       =================================================================== -->
+  <script src="../../assets/learn.js"></script>
+  <script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') {
+      window.INEMA.init();
+    }
+  </script>
+</body>
+</html>
