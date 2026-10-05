@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="papel">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- ===================================================================
+<html data-theme="papel" lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- ===================================================================
        1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
           e do learn.css. Le inema.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
@@ -12,7 +12,7 @@
           try/catch total => default papel no erro (preserva a marca INEMA).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
-  <script>
+<script>
   (function () {
     try {
       var html = document.documentElement;
@@ -75,10 +75,9 @@
     }
   })();
   </script>
-
-  <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-  <meta name="inema-course" content="ai-filmaking-p1" />
-  <script type="application/json" data-inema-manifest>
+<!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
+<meta content="ai-filmaking-p1" name="inema-course"/>
+<script data-inema-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
@@ -128,297 +127,248 @@
     ]
   }
   </script>
-
-  <title>Trilha 5 — VFX e Acao | AI Filmmaking</title>
-
-  <!-- 3) Fontes (DEPOIS do anti-FOUC) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&family=IBM+Plex+Mono:wght@400;500&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
-
-  <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
-  <link rel="stylesheet" href="../../assets/learn.css" />
-</head>
-
-<body>
-
-  <!-- SKIP LINK (primeiro focavel) -->
-  <a class="skip" href="#reading">Pular para o conteudo</a>
-
-  <!-- ===================== READER BAR — controles minimos ===================== -->
-  <div class="reader-bar">
-    <div class="reader-inner">
-      <a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-      <div class="reader-controls" data-inema-appearance>
-        <span class="rc-read"><span data-inema-meter="trilha:5"><span data-inema-meter-frac><strong>0</strong> de 19</span></span> lidas</span>
-        <div class="rc-group" role="group" aria-label="Tema de leitura">
-          <button type="button" class="rc-btn" data-inema-set-theme="papel" aria-pressed="true">Papel</button>
-          <button type="button" class="rc-btn" data-inema-set-theme="sepia" aria-pressed="false">Sepia</button>
-          <button type="button" class="rc-btn" data-inema-set-theme="escuro" aria-pressed="false">Escuro</button>
-        </div>
-        <div class="rc-group" role="group" aria-label="Fonte de leitura">
-          <button type="button" class="rc-btn" data-inema-set-font="serif" aria-pressed="true">Serif</button>
-          <button type="button" class="rc-btn" data-inema-set-font="sans" aria-pressed="false">Sans</button>
-          <button type="button" class="rc-btn" data-inema-set-font="hyperlegible" aria-pressed="false" title="Atkinson Hyperlegible — legibilidade maxima">Aa&#8633;</button>
-        </div>
-        <div class="rc-group" role="group" aria-label="Tamanho do texto">
-          <button type="button" class="rc-btn" data-inema-set-fontscale="100" aria-pressed="true">A</button>
-          <button type="button" class="rc-btn" data-inema-set-fontscale="112" aria-pressed="false">A+</button>
-          <button type="button" class="rc-btn" data-inema-set-fontscale="125" aria-pressed="false">A++</button>
-        </div>
-        <div class="rc-group" role="group" aria-label="Largura da linha">
-          <button type="button" class="rc-btn" data-inema-set-linewidth="62" aria-pressed="false">Estreito</button>
-          <button type="button" class="rc-btn" data-inema-set-linewidth="66" aria-pressed="true">Medio</button>
-          <button type="button" class="rc-btn" data-inema-set-linewidth="70" aria-pressed="false">Largo</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===================== MASTHEAD + WAYFINDING ===================== -->
-  <header class="masthead">
-    <nav class="wayfind" aria-label="Onde voce esta">
-      <span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
-      <span class="sep">&middot;</span>
-      <span>Trilha <b>5</b> VFX e Acao</span>
-      <span class="sep">&middot;</span>
-      <span>Indice da trilha</span>
-      <span class="sep">&middot;</span>
-      <button type="button" data-inema-journey-open>
-        Minha jornada <span class="inema-journey-badge" data-inema-journey-badge data-count="0">0</span>
-      </button>
-    </nav>
-  </header>
-
-  <!-- ===================== SPREAD: coluna de leitura + trilho de margem ===================== -->
-  <main class="spread">
-    <div class="leaf">
-
-      <!-- ============================= COLUNA DE LEITURA ============================= -->
-      <article class="reading" id="reading">
-
-        <!-- abertura editorial da trilha -->
-        <p class="kicker">Trilha 5 &middot; VFX e Acao</p>
-        <h1 class="module">O efeito a servico da <em>percepcao</em></h1>
-        <p class="deck">Quatro modulos sobre o espetaculo &mdash; e por que ele so funciona quando esta sob
+<title>Trilha 5 — VFX e Acao | AI Filmmaking</title>
+<!-- 3) Fontes (DEPOIS do anti-FOUC) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
+<link href="../../assets/learn.css" rel="stylesheet"/>
+<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha5/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha5/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha5/" hreflang="es" rel="alternate"/></head>
+<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha5/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha5/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- SKIP LINK (primeiro focavel) -->
+<a class="skip" href="#reading">Pular para o conteudo</a>
+<!-- ===================== READER BAR — controles minimos ===================== -->
+<div class="reader-bar">
+<div class="reader-inner">
+<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-inema-appearance="">
+<span class="rc-read"><span data-inema-meter="trilha:5"><span data-inema-meter-frac=""><strong>0</strong> de 19</span></span> lidas</span>
+<div aria-label="Tema de leitura" class="rc-group" role="group">
+<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+</div>
+<div aria-label="Fonte de leitura" class="rc-group" role="group">
+<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+</div>
+<div aria-label="Tamanho do texto" class="rc-group" role="group">
+<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+</div>
+<div aria-label="Largura da linha" class="rc-group" role="group">
+<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+</div>
+</div>
+</div>
+</div>
+<!-- ===================== MASTHEAD + WAYFINDING ===================== -->
+<header class="masthead">
+<nav aria-label="Onde voce esta" class="wayfind">
+<span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
+<span class="sep">·</span>
+<span>Trilha <b>5</b> VFX e Acao</span>
+<span class="sep">·</span>
+<span>Indice da trilha</span>
+<span class="sep">·</span>
+<button data-inema-journey-open="" type="button">
+        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+</button>
+</nav>
+</header>
+<!-- ===================== SPREAD: coluna de leitura + trilho de margem ===================== -->
+<main class="spread">
+<div class="leaf">
+<!-- ============================= COLUNA DE LEITURA ============================= -->
+<article class="reading" id="reading">
+<!-- abertura editorial da trilha -->
+<p class="kicker">Trilha 5 · VFX e Acao</p>
+<h1 class="module">O efeito a servico da <em>percepcao</em></h1>
+<p class="deck">Quatro modulos sobre o espetaculo — e por que ele so funciona quando esta sob
           controle. Efeito visual, camera lenta, particulas e cena de acao nao sao enfeites: sao instrumentos para
           dirigir a atencao de quem assiste, e cada um se volta contra voce quando vira ruido.</p>
-
-        <!-- marcador de progresso discreto da trilha: "N de M" + 1 filete fino -->
-        <p class="read-meta" data-inema-meter="trilha:5">
-          <span class="here" data-inema-meter-frac><strong>0</strong> de 19</span>
-          <span>secoes lidas nesta trilha</span>
-          <span class="progress-line"><span class="progress-line__fill" data-inema-meter-fill></span></span>
-        </p>
-
-        <!-- o "porque" da trilha -->
-        <div class="prose">
-          <p class="lede" data-inema-block="t5-porque-p1">Esta e a trilha em que o curso aborda, de frente, aquilo
+<!-- marcador de progresso discreto da trilha: "N de M" + 1 filete fino -->
+<p class="read-meta" data-inema-meter="trilha:5">
+<span class="here" data-inema-meter-frac=""><strong>0</strong> de 19</span>
+<span>secoes lidas nesta trilha</span>
+<span class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></span>
+</p>
+<!-- o "porque" da trilha -->
+<div class="prose">
+<p class="lede" data-inema-block="t5-porque-p1">Esta e a trilha em que o curso aborda, de frente, aquilo
             que a maioria das pessoas confunde com cinema de IA: <em>o espetaculo</em>. Explosao, slow-mo,
-            fumaca, perseguicao. O risco e tratar tudo isso como botao a ser apertado &mdash; e o resultado e a
-            sobrecarga de efeito, o &ldquo;CGI demais&rdquo; que denuncia o amador. A tese da trilha e a mesma do
+            fumaca, perseguicao. O risco e tratar tudo isso como botao a ser apertado — e o resultado e a
+            sobrecarga de efeito, o “CGI demais” que denuncia o amador. A tese da trilha e a mesma do
             curso inteiro, so que aplicada ao territorio mais perigoso: <strong>o efeito existe para servir a
-            percepcao, nunca para se exibir</strong>. O Modulo 5.1 estabelece o principio &mdash; quando o VFX
+            percepcao, nunca para se exibir</strong>. O Modulo 5.1 estabelece o principio — quando o VFX
             soma realismo e quando vira ruido. O 5.2 disseca a psicologia da camera lenta: por que ela diz
-            &ldquo;isto importa&rdquo;, e por que precisa de aceleracao antes para funcionar. O 5.3 trata das
-            particulas &mdash; fumaca, faisca, poeira, chuva &mdash; como a camada que devolve atmosfera,
+            “isto importa”, e por que precisa de aceleracao antes para funcionar. O 5.3 trata das
+            particulas — fumaca, faisca, poeira, chuva — como a camada que devolve atmosfera,
             profundidade e escala a um quadro digital morto. E o 5.4 fecha com a cena de acao: clareza no caos,
-            geografia espacial, ritmo de corte. Em todos, a pergunta nao e &ldquo;como faco o efeito?&rdquo;, e
-            &ldquo;o que esse efeito faz pelo espectador?&rdquo;.</p>
-        </div>
-
-        <!-- ===================== CURRICULO COMO INDICE REAL ===================== -->
-        <p class="toc-head" style="margin-top:var(--s7)">O percurso &mdash; quatro modulos, na ordem</p>
-
-        <!-- ---- ENTRADA / MODULO 5.1 ---- -->
-        <section id="topico-1"
-                 data-inema-topic="modulo-5-1#indice"
-                 data-inema-module="5-1"
-                 data-inema-track="5">
-          <div class="section-mark">
-            <span class="where">Modulo 5.1</span><span>&middot;</span><span>4 secoes &middot; ~15 min</span>
-          </div>
-          <h2 class="head"><span class="num">5.1</span>Efeitos Visuais</h2>
-
-          <div class="prose">
-            <p data-inema-block="t5-m5-1-p1">O principio que governa toda a trilha. Por que tecnicas que
-              perseguem o <em>realismo fisico</em> &mdash; fogo de verdade, chuva pratica, miniaturas, suspensao
-              por cabos, parede de LED &mdash; ensinam algo que vale tambem para a IA: o cerebro acredita no que
-              tem peso, e o &ldquo;movimento perfeito&rdquo; parece falso. Voce vai entender o VFX como
+            geografia espacial, ritmo de corte. Em todos, a pergunta nao e “como faco o efeito?”, e
+            “o que esse efeito faz pelo espectador?”.</p>
+</div>
+<!-- ===================== CURRICULO COMO INDICE REAL ===================== -->
+<p class="toc-head" style="margin-top:var(--s7)">O percurso — quatro modulos, na ordem</p>
+<!-- ---- ENTRADA / MODULO 5.1 ---- -->
+<section data-inema-module="5-1" data-inema-topic="modulo-5-1#indice" data-inema-track="5" id="topico-1">
+<div class="section-mark">
+<span class="where">Modulo 5.1</span><span>·</span><span>4 secoes · ~15 min</span>
+</div>
+<h2 class="head"><span class="num">5.1</span>Efeitos Visuais</h2>
+<div class="prose">
+<p data-inema-block="t5-m5-1-p1">O principio que governa toda a trilha. Por que tecnicas que
+              perseguem o <em>realismo fisico</em> — fogo de verdade, chuva pratica, miniaturas, suspensao
+              por cabos, parede de LED — ensinam algo que vale tambem para a IA: o cerebro acredita no que
+              tem peso, e o “movimento perfeito” parece falso. Voce vai entender o VFX como
               <em>decisao</em>, nao como botao; quando o efeito soma e quando vira sobrecarga; e por que estruturar
               o prompt em blocos logicos (estilo YAML) controla a imagem melhor do que uma frase longa e confusa.</p>
-            <p data-inema-block="t5-m5-1-p2">
-              <a class="entry-link" href="modulo-5-1.html">Ler o Modulo 5.1 &rarr;</a>
-            </p>
-          </div>
-        </section>
-
-        <!-- ---- ENTRADA / MODULO 5.2 ---- -->
-        <section id="topico-2"
-                 data-inema-topic="modulo-5-2#indice"
-                 data-inema-module="5-2"
-                 data-inema-track="5">
-          <div class="section-mark">
-            <span class="where">Modulo 5.2</span><span>&middot;</span><span>5 secoes &middot; ~17 min</span>
-          </div>
-          <h2 class="head"><span class="num">5.2</span>Camera Lenta</h2>
-
-          <div class="prose">
-            <p data-inema-block="t5-m5-2-p1">A tecnica mais mal usada do cinema de IA, dissecada pela psicologia.
-              Camera lenta nao e &ldquo;deixar tudo devagar&rdquo;: e dizer ao cerebro de quem assiste que
+<p data-inema-block="t5-m5-1-p2">
+<a class="entry-link" href="modulo-5-1.html">Ler o Modulo 5.1 →</a>
+</p>
+</div>
+</section>
+<!-- ---- ENTRADA / MODULO 5.2 ---- -->
+<section data-inema-module="5-2" data-inema-topic="modulo-5-2#indice" data-inema-track="5" id="topico-2">
+<div class="section-mark">
+<span class="where">Modulo 5.2</span><span>·</span><span>5 secoes · ~17 min</span>
+</div>
+<h2 class="head"><span class="num">5.2</span>Camera Lenta</h2>
+<div class="prose">
+<p data-inema-block="t5-m5-2-p1">A tecnica mais mal usada do cinema de IA, dissecada pela psicologia.
+              Camera lenta nao e “deixar tudo devagar”: e dizer ao cerebro de quem assiste que
               <em>aquele</em> instante importa. Voce vai ver por que o impacto vem do <strong>contraste</strong>
-              &mdash; a regra rapido &rarr; lento &rarr; rapido &mdash; por que slow-mo sem aceleracao antes nao
-              funciona, e como especificar a taxa de quadros (120fps &rarr; 24fps) e a micro-atuacao para escapar
-              das &ldquo;faces mortas&rdquo; da IA no Seedance.</p>
-            <p data-inema-block="t5-m5-2-p2">
-              <a class="entry-link" href="modulo-5-2.html">Ler o Modulo 5.2 &rarr;</a>
-            </p>
-          </div>
-        </section>
-
-        <!-- ---- ENTRADA / MODULO 5.3 ---- -->
-        <section id="topico-3"
-                 data-inema-topic="modulo-5-3#indice"
-                 data-inema-module="5-3"
-                 data-inema-track="5">
-          <div class="section-mark">
-            <span class="where">Modulo 5.3</span><span>&middot;</span><span>5 secoes &middot; ~18 min</span>
-          </div>
-          <h2 class="head"><span class="num">5.3</span>Sistemas de Particulas no Cinema</h2>
-
-          <div class="prose">
-            <p data-inema-block="t5-m5-3-p1">A ferramenta secreta do realizador de IA. Fumaca, faisca, poeira na
+              — a regra rapido → lento → rapido — por que slow-mo sem aceleracao antes nao
+              funciona, e como especificar a taxa de quadros (120fps → 24fps) e a micro-atuacao para escapar
+              das “faces mortas” da IA no Seedance.</p>
+<p data-inema-block="t5-m5-2-p2">
+<a class="entry-link" href="modulo-5-2.html">Ler o Modulo 5.2 →</a>
+</p>
+</div>
+</section>
+<!-- ---- ENTRADA / MODULO 5.3 ---- -->
+<section data-inema-module="5-3" data-inema-topic="modulo-5-3#indice" data-inema-track="5" id="topico-3">
+<div class="section-mark">
+<span class="where">Modulo 5.3</span><span>·</span><span>5 secoes · ~18 min</span>
+</div>
+<h2 class="head"><span class="num">5.3</span>Sistemas de Particulas no Cinema</h2>
+<div class="prose">
+<p data-inema-block="t5-m5-3-p1">A ferramenta secreta do realizador de IA. Fumaca, faisca, poeira na
               luz, chuva, neblina: o mundo real nunca e perfeitamente estatico, e e essa micro-instabilidade que
               um quadro digital morto nao tem. Voce vai entender as particulas como sistemas dirigidos por
-              comportamento &mdash; e, mais importante, como elas <em>escondem</em> os defeitos da IA: ocultam a
+              comportamento — e, mais importante, como elas <em>escondem</em> os defeitos da IA: ocultam a
               topologia que muda, suavizam bordas instaveis, redirecionam o olhar para o movimento do ambiente.
               O exemplo central: uma mulher virando gato, que so convence porque a atmosfera mascara a anatomia.</p>
-            <p data-inema-block="t5-m5-3-p2">
-              <a class="entry-link" href="modulo-5-3.html">Ler o Modulo 5.3 &rarr;</a>
-            </p>
-          </div>
-        </section>
-
-        <!-- ---- ENTRADA / MODULO 5.4 ---- -->
-        <section id="topico-4"
-                 data-inema-topic="modulo-5-4#indice"
-                 data-inema-module="5-4"
-                 data-inema-track="5">
-          <div class="section-mark">
-            <span class="where">Modulo 5.4</span><span>&middot;</span><span>5 secoes &middot; ~18 min</span>
-          </div>
-          <h2 class="head"><span class="num">5.4</span>Cenas de Acao</h2>
-
-          <div class="prose">
-            <p data-inema-block="t5-m5-4-p1">O fechamento da trilha: cinco mecanicas de acao de blockbuster, e a
-              regra que esta por baixo de todas. Acao nao e movimento &mdash; e perigo, movimento, antecipacao e
-              recompensa, com o espectador sempre perguntando &ldquo;como isto vai acabar?&rdquo;. Voce vai
+<p data-inema-block="t5-m5-3-p2">
+<a class="entry-link" href="modulo-5-3.html">Ler o Modulo 5.3 →</a>
+</p>
+</div>
+</section>
+<!-- ---- ENTRADA / MODULO 5.4 ---- -->
+<section data-inema-module="5-4" data-inema-topic="modulo-5-4#indice" data-inema-track="5" id="topico-4">
+<div class="section-mark">
+<span class="where">Modulo 5.4</span><span>·</span><span>5 secoes · ~18 min</span>
+</div>
+<h2 class="head"><span class="num">5.4</span>Cenas de Acao</h2>
+<div class="prose">
+<p data-inema-block="t5-m5-4-p1">O fechamento da trilha: cinco mecanicas de acao de blockbuster, e a
+              regra que esta por baixo de todas. Acao nao e movimento — e perigo, movimento, antecipacao e
+              recompensa, com o espectador sempre perguntando “como isto vai acabar?”. Voce vai
               percorrer a transformacao em voo, a perseguicao com quase-acidente, o capotamento que sobrevive, a
-              fuga de parkour contra a gravidade e o resgate em contagem regressiva &mdash; e vai aprender o que
+              fuga de parkour contra a gravidade e o resgate em contagem regressiva — e vai aprender o que
               importa de verdade na execucao: <em>clareza no caos</em>, geografia espacial legivel e ritmo de
               corte.</p>
-            <p data-inema-block="t5-m5-4-p2">
-              <a class="entry-link" href="modulo-5-4.html">Ler o Modulo 5.4 &rarr;</a>
-            </p>
-          </div>
-        </section>
-
-        <!-- indo mais fundo: divulgacao progressiva (opcional) -->
-        <details class="go-deeper">
-          <summary><span class="chev">&#9656;</span> Indo mais fundo: por que o espetaculo vem com um aviso
+<p data-inema-block="t5-m5-4-p2">
+<a class="entry-link" href="modulo-5-4.html">Ler o Modulo 5.4 →</a>
+</p>
+</div>
+</section>
+<!-- indo mais fundo: divulgacao progressiva (opcional) -->
+<details class="go-deeper">
+<summary><span class="chev">▸</span> Indo mais fundo: por que o espetaculo vem com um aviso
             <span class="opt">opcional</span></summary>
-          <div class="inner">
-            <p>O caminho-feliz e linear: 5.1, 5.2, 5.3, 5.4. Esta camada explica o fio que costura a trilha &mdash;
+<div class="inner">
+<p>O caminho-feliz e linear: 5.1, 5.2, 5.3, 5.4. Esta camada explica o fio que costura a trilha —
               e pode ser pulada.</p>
-            <p>Esta e a trilha mais sedutora do curso, e por isso a mais arriscada. Efeito impressiona; efeito vende
+<p>Esta e a trilha mais sedutora do curso, e por isso a mais arriscada. Efeito impressiona; efeito vende
               o video numa miniatura. Mas o efeito tambem e a coisa que mais facilmente se vira contra a cena: o
               slow-mo aplicado a tudo cansa, a fumaca jogada sem razao vira poluicao, a perseguicao sem geografia
               vira confusao, a explosao constante anestesia. O fio que costura os quatro modulos e um so:
               <em>todo efeito e uma promessa de significado</em>. Quando a camera desacelera, ela diz
-              &ldquo;preste atencao&rdquo;; se nao havia nada para prestar atencao, voce mentiu para o cerebro de
-              quem assiste &mdash; e ele aprende a desconfiar.</p>
-            <p>Repare como esta trilha retoma o algoritmo da Trilha 1 (estabilidade &rarr; ruptura &rarr; escalada
-              &rarr; aceleracao &rarr; slow-mo no pico &rarr; impacto) e o aplica peca por peca. A camera lenta e o
+              “preste atencao”; se nao havia nada para prestar atencao, voce mentiu para o cerebro de
+              quem assiste — e ele aprende a desconfiar.</p>
+<p>Repare como esta trilha retoma o algoritmo da Trilha 1 (estabilidade → ruptura → escalada
+              → aceleracao → slow-mo no pico → impacto) e o aplica peca por peca. A camera lenta e o
               quinto tempo daquela curva. A acao e a curva inteira em movimento. As particulas sao a atmosfera que
               da peso ao impacto. O VFX e a disciplina que decide quando cada um entra. Voce nao esta aprendendo
-              efeitos novos &mdash; esta aprendendo a <em>dirigir</em> os que ja conhecia.</p>
-          </div>
-        </details>
-
-        <!-- proxima acao (UMA clara) -->
-        <div class="nextup">
-          <div class="txt">
-            <div class="k">Comecar pelo principio</div>
-            <div class="t">Modulo 5.1 &mdash; Efeitos Visuais</div>
-          </div>
-          <a class="go" href="modulo-5-1.html">Ler o primeiro &rarr;</a>
-        </div>
-
-      </article>
-
-      <!-- ============================= TRILHO DE MARGEM ============================= -->
-      <aside class="margin-rail" aria-label="Margem: notas de autor e seu painel de aprendizado">
-
-        <!-- ---- MODULO 5.1 ---- -->
-        <aside data-inema-rail="modulo-5-1#indice"></aside>
-
-        <aside class="sidenote" data-kind="definicao">
-          <div class="tag">Definicao</div>
-          <b>VFX.</b> Efeitos visuais &mdash; tudo o que e construido ou alterado fora da captura direta. Nesta
+              efeitos novos — esta aprendendo a <em>dirigir</em> os que ja conhecia.</p>
+</div>
+</details>
+<!-- proxima acao (UMA clara) -->
+<div class="nextup">
+<div class="txt">
+<div class="k">Comecar pelo principio</div>
+<div class="t">Modulo 5.1 — Efeitos Visuais</div>
+</div>
+<a class="go" href="modulo-5-1.html">Ler o primeiro →</a>
+</div>
+</article>
+<!-- ============================= TRILHO DE MARGEM ============================= -->
+<aside aria-label="Margem: notas de autor e seu painel de aprendizado" class="margin-rail">
+<!-- ---- MODULO 5.1 ---- -->
+<aside data-inema-rail="modulo-5-1#indice"></aside>
+<aside class="sidenote" data-kind="definicao">
+<div class="tag">Definicao</div>
+<b>VFX.</b> Efeitos visuais — tudo o que e construido ou alterado fora da captura direta. Nesta
           trilha, o ponto nao e a tecnica, e a <i>decisao</i>: por que este efeito, aqui, agora.
         </aside>
-        <aside class="sidenote" data-kind="fundo">
-          <div class="tag">Indo mais fundo</div>
+<aside class="sidenote" data-kind="fundo">
+<div class="tag">Indo mais fundo</div>
           A ordem importa: 5.1 e o <i>principio</i> (efeito a servico da percepcao), 5.2 e o <i>tempo</i> (a camera
           lenta), 5.3 e a <i>atmosfera</i> (particulas) e 5.4 e o <i>caos sob controle</i> (acao).
         </aside>
-
-        <!-- ---- MODULO 5.2 ---- -->
-        <aside data-inema-rail="modulo-5-2#indice"></aside>
-
-        <aside class="sidenote" data-kind="definicao">
-          <div class="tag">Definicao</div>
-          <b>Overcranking.</b> O termo de set para camera lenta: filmar em alta taxa de quadros (120/240fps) para
-          exibir a 24fps. Estica o tempo &mdash; e e o quinto tempo da curva da tensao da Trilha 1.
+<!-- ---- MODULO 5.2 ---- -->
+<aside data-inema-rail="modulo-5-2#indice"></aside>
+<aside class="sidenote" data-kind="definicao">
+<div class="tag">Definicao</div>
+<b>Overcranking.</b> O termo de set para camera lenta: filmar em alta taxa de quadros (120/240fps) para
+          exibir a 24fps. Estica o tempo — e e o quinto tempo da curva da tensao da Trilha 1.
         </aside>
-
-        <!-- ---- MODULO 5.3 ---- -->
-        <aside data-inema-rail="modulo-5-3#indice"></aside>
-
-        <aside class="sidenote" data-kind="fonte">
-          <div class="tag">Fonte</div>
-          O exemplo da transformacao (mulher &rarr; gato preto) e demonstrado na aula como prova de que a IA nao
+<!-- ---- MODULO 5.3 ---- -->
+<aside data-inema-rail="modulo-5-3#indice"></aside>
+<aside class="sidenote" data-kind="fonte">
+<div class="tag">Fonte</div>
+          O exemplo da transformacao (mulher → gato preto) e demonstrado na aula como prova de que a IA nao
           precisa de anatomia perfeita: a atmosfera carrega a ilusao.
-          <div class="src-line">Bloco 5 &middot; AI Filmmaking</div>
-        </aside>
-
-        <!-- ---- MODULO 5.4 ---- -->
-        <aside data-inema-rail="modulo-5-4#indice"></aside>
-
-        <aside class="sidenote" data-kind="fundo" style="margin-bottom:0">
-          <div class="tag">Indo mais fundo</div>
+          <div class="src-line">Bloco 5 · AI Filmmaking</div>
+</aside>
+<!-- ---- MODULO 5.4 ---- -->
+<aside data-inema-rail="modulo-5-4#indice"></aside>
+<aside class="sidenote" data-kind="fundo" style="margin-bottom:0">
+<div class="tag">Indo mais fundo</div>
           A regra de ouro do 5.4: <i>uma ideia visual forte = uma cena de acao</i>. Empilhar mecanicas gera
           confusao; uma mecanica clara, com geografia legivel, ja parece blockbuster.
         </aside>
-
-      </aside>
-
-    </div>
-  </main>
-
-  <!-- COLOFAO -->
-  <footer class="colophon">
-    <span>INEMA.CLUB &middot; Caderno do aluno</span>
-    <span class="pg">Trilha 5 &mdash; indice</span>
-    <span>Composto em Spectral &amp; Source Serif 4</span>
-  </footer>
-
-  <!-- ===================================================================
+</aside>
+</div>
+</main>
+<!-- COLOFAO -->
+<footer class="colophon">
+<span>INEMA.CLUB · Caderno do aluno</span>
+<span class="pg">Trilha 5 — indice</span>
+<span>Composto em Spectral &amp; Source Serif 4</span>
+</footer>
+<!-- ===================================================================
        FIM DO <body>: carrega + inicializa learn.js (caminho RELATIVO).
        Idempotente: chamar init() mais de uma vez nao duplica listeners.
        =================================================================== -->
-  <script src="../../assets/learn.js"></script>
-  <script>
+<script src="../../assets/learn.js"></script>
+<script>
     if (window.INEMA && typeof window.INEMA.init === 'function') {
       window.INEMA.init();
     }

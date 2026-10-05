@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="papel">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- ===================================================================
+<html data-theme="papel" lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- ===================================================================
        1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
           e do learn.css. Le inema.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
@@ -12,7 +12,7 @@
           try/catch total => default papel no erro (preserva a marca INEMA).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
-  <script>
+<script>
   (function () {
     try {
       var html = document.documentElement;
@@ -75,10 +75,9 @@
     }
   })();
   </script>
-
-  <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-  <meta name="inema-course" content="ai-filmaking-p1" />
-  <script type="application/json" data-inema-manifest>
+<!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
+<meta content="ai-filmaking-p1" name="inema-course"/>
+<script data-inema-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
@@ -128,296 +127,247 @@
     ]
   }
   </script>
-
-  <title>Trilha 7 — Historia e Estrutura Cinematografica | AI Filmmaking</title>
-
-  <!-- 3) Fontes (DEPOIS do anti-FOUC) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&family=IBM+Plex+Mono:wght@400;500&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
-
-  <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
-  <link rel="stylesheet" href="../../assets/learn.css" />
-</head>
-
-<body>
-
-  <!-- SKIP LINK (primeiro focavel) -->
-  <a class="skip" href="#reading">Pular para o conteudo</a>
-
-  <!-- ===================== READER BAR — controles minimos ===================== -->
-  <div class="reader-bar">
-    <div class="reader-inner">
-      <a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-      <div class="reader-controls" data-inema-appearance>
-        <span class="rc-read"><span data-inema-meter="trilha:7"><span data-inema-meter-frac><strong>0</strong> de 19</span></span> lidas</span>
-        <div class="rc-group" role="group" aria-label="Tema de leitura">
-          <button type="button" class="rc-btn" data-inema-set-theme="papel" aria-pressed="true">Papel</button>
-          <button type="button" class="rc-btn" data-inema-set-theme="sepia" aria-pressed="false">Sepia</button>
-          <button type="button" class="rc-btn" data-inema-set-theme="escuro" aria-pressed="false">Escuro</button>
-        </div>
-        <div class="rc-group" role="group" aria-label="Fonte de leitura">
-          <button type="button" class="rc-btn" data-inema-set-font="serif" aria-pressed="true">Serif</button>
-          <button type="button" class="rc-btn" data-inema-set-font="sans" aria-pressed="false">Sans</button>
-          <button type="button" class="rc-btn" data-inema-set-font="hyperlegible" aria-pressed="false" title="Atkinson Hyperlegible — legibilidade maxima">Aa&#8633;</button>
-        </div>
-        <div class="rc-group" role="group" aria-label="Tamanho do texto">
-          <button type="button" class="rc-btn" data-inema-set-fontscale="100" aria-pressed="true">A</button>
-          <button type="button" class="rc-btn" data-inema-set-fontscale="112" aria-pressed="false">A+</button>
-          <button type="button" class="rc-btn" data-inema-set-fontscale="125" aria-pressed="false">A++</button>
-        </div>
-        <div class="rc-group" role="group" aria-label="Largura da linha">
-          <button type="button" class="rc-btn" data-inema-set-linewidth="62" aria-pressed="false">Estreito</button>
-          <button type="button" class="rc-btn" data-inema-set-linewidth="66" aria-pressed="true">Medio</button>
-          <button type="button" class="rc-btn" data-inema-set-linewidth="70" aria-pressed="false">Largo</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===================== MASTHEAD + WAYFINDING ===================== -->
-  <header class="masthead">
-    <nav class="wayfind" aria-label="Onde voce esta">
-      <span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
-      <span class="sep">&middot;</span>
-      <span>Trilha <b>7</b> Historia e Estrutura Cinematografica</span>
-      <span class="sep">&middot;</span>
-      <span>Indice da trilha</span>
-      <span class="sep">&middot;</span>
-      <button type="button" data-inema-journey-open>
-        Minha jornada <span class="inema-journey-badge" data-inema-journey-badge data-count="0">0</span>
-      </button>
-    </nav>
-  </header>
-
-  <!-- ===================== SPREAD: coluna de leitura + trilho de margem ===================== -->
-  <main class="spread">
-    <div class="leaf">
-
-      <!-- ============================= COLUNA DE LEITURA ============================= -->
-      <article class="reading" id="reading">
-
-        <!-- abertura editorial da trilha -->
-        <p class="kicker">Trilha 7 &middot; Historia e Estrutura Cinematografica</p>
-        <h1 class="module">O que faz o publico <em>lembrar</em></h1>
-        <p class="deck">A trilha final. Quatro modulos sobre a unica coisa que separa o video de IA esquecivel
-          da historia que fica: nao a beleza do plano, mas a <em>mudanca emocional</em> &mdash; e como encadear
+<title>Trilha 7 — Historia e Estrutura Cinematografica | AI Filmmaking</title>
+<!-- 3) Fontes (DEPOIS do anti-FOUC) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
+<link href="../../assets/learn.css" rel="stylesheet"/>
+<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha7/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha7/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha7/" hreflang="es" rel="alternate"/></head>
+<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha7/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha7/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- SKIP LINK (primeiro focavel) -->
+<a class="skip" href="#reading">Pular para o conteudo</a>
+<!-- ===================== READER BAR — controles minimos ===================== -->
+<div class="reader-bar">
+<div class="reader-inner">
+<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-inema-appearance="">
+<span class="rc-read"><span data-inema-meter="trilha:7"><span data-inema-meter-frac=""><strong>0</strong> de 19</span></span> lidas</span>
+<div aria-label="Tema de leitura" class="rc-group" role="group">
+<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+</div>
+<div aria-label="Fonte de leitura" class="rc-group" role="group">
+<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+</div>
+<div aria-label="Tamanho do texto" class="rc-group" role="group">
+<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+</div>
+<div aria-label="Largura da linha" class="rc-group" role="group">
+<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+</div>
+</div>
+</div>
+</div>
+<!-- ===================== MASTHEAD + WAYFINDING ===================== -->
+<header class="masthead">
+<nav aria-label="Onde voce esta" class="wayfind">
+<span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
+<span class="sep">·</span>
+<span>Trilha <b>7</b> Historia e Estrutura Cinematografica</span>
+<span class="sep">·</span>
+<span>Indice da trilha</span>
+<span class="sep">·</span>
+<button data-inema-journey-open="" type="button">
+        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+</button>
+</nav>
+</header>
+<!-- ===================== SPREAD: coluna de leitura + trilho de margem ===================== -->
+<main class="spread">
+<div class="leaf">
+<!-- ============================= COLUNA DE LEITURA ============================= -->
+<article class="reading" id="reading">
+<!-- abertura editorial da trilha -->
+<p class="kicker">Trilha 7 · Historia e Estrutura Cinematografica</p>
+<h1 class="module">O que faz o publico <em>lembrar</em></h1>
+<p class="deck">A trilha final. Quatro modulos sobre a unica coisa que separa o video de IA esquecivel
+          da historia que fica: nao a beleza do plano, mas a <em>mudanca emocional</em> — e como encadear
           planos numa sequencia que respira, avanca e fecha com sentido.</p>
-
-        <!-- marcador de progresso discreto da trilha: "N de M" + 1 filete fino -->
-        <p class="read-meta" data-inema-meter="trilha:7">
-          <span class="here" data-inema-meter-frac><strong>0</strong> de 19</span>
-          <span>secoes lidas nesta trilha</span>
-          <span class="progress-line"><span class="progress-line__fill" data-inema-meter-fill></span></span>
-        </p>
-
-        <!-- o "porque" da trilha -->
-        <div class="prose">
-          <p class="lede" data-inema-block="t7-porque-p1">Chegamos ao fim do curso, e ao seu nucleo. Tudo o que
-            voce instalou ate aqui &mdash; luz, composicao, pipeline, linguagem de camera, VFX, atuacao &mdash;
+<!-- marcador de progresso discreto da trilha: "N de M" + 1 filete fino -->
+<p class="read-meta" data-inema-meter="trilha:7">
+<span class="here" data-inema-meter-frac=""><strong>0</strong> de 19</span>
+<span>secoes lidas nesta trilha</span>
+<span class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></span>
+</p>
+<!-- o "porque" da trilha -->
+<div class="prose">
+<p class="lede" data-inema-block="t7-porque-p1">Chegamos ao fim do curso, e ao seu nucleo. Tudo o que
+            voce instalou ate aqui — luz, composicao, pipeline, linguagem de camera, VFX, atuacao —
             servia para uma coisa: <em>contar</em>. Mas a maior parte dos videos de IA falha exatamente neste
             ponto. Eles abrem com luz dramatica e movimento bonito, e em segundos ficam esqueciveis, porque nada
             <em>muda</em>. Esta trilha trata da diferenca entre uma imagem que <em>mostra</em> algo e uma cena que
             <em>transforma</em> algo. O Modulo 7.1 estabelece a tese: historia visual e mudanca emocional, e uma
-            boa cena se entende sem som. O 7.2 desce ao proposito da cena &mdash; por que ela existe, o que o
+            boa cena se entende sem som. O 7.2 desce ao proposito da cena — por que ela existe, o que o
             personagem quer, o que dificulta, o que muda do inicio ao fim. O 7.3 ensina a encadear planos numa
             sequencia onde a tensao cresce e a camera evolui com a emocao. E o 7.4 amarra o curso inteiro: pegar
             ritmo, continuidade e intencao e construir uma sequencia completa, cinematografica, do primeiro plano
-            ao ultimo. Nao ha truque aqui &mdash; ha a pergunta que reorganiza tudo: <em>o que mudou
+            ao ultimo. Nao ha truque aqui — ha a pergunta que reorganiza tudo: <em>o que mudou
             emocionalmente?</em></p>
-        </div>
-
-        <!-- ===================== CURRICULO COMO INDICE REAL ===================== -->
-        <p class="toc-head" style="margin-top:var(--s7)">O percurso &mdash; quatro modulos, na ordem</p>
-
-        <!-- ---- ENTRADA / MODULO 7.1 ---- -->
-        <section id="topico-1"
-                 data-inema-topic="modulo-7-1#indice"
-                 data-inema-module="7-1"
-                 data-inema-track="7">
-          <div class="section-mark">
-            <span class="where">Modulo 7.1</span><span>&middot;</span><span>4 secoes &middot; ~15 min</span>
-          </div>
-          <h2 class="head"><span class="num">7.1</span>Narrativa Visual</h2>
-
-          <div class="prose">
-            <p data-inema-block="t7-m7-1-p1">A tese da trilha. Por que tantos videos de IA impressionam por tres
+</div>
+<!-- ===================== CURRICULO COMO INDICE REAL ===================== -->
+<p class="toc-head" style="margin-top:var(--s7)">O percurso — quatro modulos, na ordem</p>
+<!-- ---- ENTRADA / MODULO 7.1 ---- -->
+<section data-inema-module="7-1" data-inema-topic="modulo-7-1#indice" data-inema-track="7" id="topico-1">
+<div class="section-mark">
+<span class="where">Modulo 7.1</span><span>·</span><span>4 secoes · ~15 min</span>
+</div>
+<h2 class="head"><span class="num">7.1</span>Narrativa Visual</h2>
+<div class="prose">
+<p data-inema-block="t7-m7-1-p1">A tese da trilha. Por que tantos videos de IA impressionam por tres
               segundos e somem da memoria: porque mostram, mas nao mudam. Voce vai entender que historia visual e
-              <em>mudanca emocional</em> &mdash; que uma cena deveria fazer sentido sem dialogo &mdash; e vai
+              <em>mudanca emocional</em> — que uma cena deveria fazer sentido sem dialogo — e vai
               percorrer, plano a plano, um arco de cinco cenas dentro do Kling: estabelecer o mundo, introduzir
               o conflito, escalar a pressao, abrir espaco para a emocao e fechar com sentido. Aprende tambem as
               regras que o instrutor martela: clareza cria emocao, uma acao forte por cena, traga a camera para
               perto quando o rosto importa, e prompte intencao em vez de estetica vazia.</p>
-            <p data-inema-block="t7-m7-1-p2">
-              <a class="entry-link" href="modulo-7-1.html">Ler o Modulo 7.1 &rarr;</a>
-            </p>
-          </div>
-        </section>
-
-        <!-- ---- ENTRADA / MODULO 7.2 ---- -->
-        <section id="topico-2"
-                 data-inema-topic="modulo-7-2#indice"
-                 data-inema-module="7-2"
-                 data-inema-track="7">
-          <div class="section-mark">
-            <span class="where">Modulo 7.2</span><span>&middot;</span><span>5 secoes &middot; ~17 min</span>
-          </div>
-          <h2 class="head"><span class="num">7.2</span>Proposito da Cena</h2>
-
-          <div class="prose">
-            <p data-inema-block="t7-m7-2-p1">O zoom da cena unica. Toda cena precisa justificar a propria
-              existencia &mdash; se voce a remove e nada na historia muda, ela nao deveria estar ali. Voce vai
-              trabalhar a formula que faz uma cena funcionar: <em>proposito &rarr; objetivo &rarr; conflito
-              &rarr; mudanca emocional</em>. Cada peca ganha sua secao: por que a cena existe, o que o personagem
+<p data-inema-block="t7-m7-1-p2">
+<a class="entry-link" href="modulo-7-1.html">Ler o Modulo 7.1 →</a>
+</p>
+</div>
+</section>
+<!-- ---- ENTRADA / MODULO 7.2 ---- -->
+<section data-inema-module="7-2" data-inema-topic="modulo-7-2#indice" data-inema-track="7" id="topico-2">
+<div class="section-mark">
+<span class="where">Modulo 7.2</span><span>·</span><span>5 secoes · ~17 min</span>
+</div>
+<h2 class="head"><span class="num">7.2</span>Proposito da Cena</h2>
+<div class="prose">
+<p data-inema-block="t7-m7-2-p1">O zoom da cena unica. Toda cena precisa justificar a propria
+              existencia — se voce a remove e nada na historia muda, ela nao deveria estar ali. Voce vai
+              trabalhar a formula que faz uma cena funcionar: <em>proposito → objetivo → conflito
+              → mudanca emocional</em>. Cada peca ganha sua secao: por que a cena existe, o que o personagem
               quer agora, o que torna o sucesso dificil (conflito externo e interno) e o que se desloca
               emocionalmente entre a primeira e a ultima imagem. Fecha com o teste definitivo: tire o dialogo
-              &mdash; da para sentir a mudanca so pela acao?</p>
-            <p data-inema-block="t7-m7-2-p2">
-              <a class="entry-link" href="modulo-7-2.html">Ler o Modulo 7.2 &rarr;</a>
-            </p>
-          </div>
-        </section>
-
-        <!-- ---- ENTRADA / MODULO 7.3 ---- -->
-        <section id="topico-3"
-                 data-inema-topic="modulo-7-3#indice"
-                 data-inema-module="7-3"
-                 data-inema-track="7">
-          <div class="section-mark">
-            <span class="where">Modulo 7.3</span><span>&middot;</span><span>5 secoes &middot; ~17 min</span>
-          </div>
-          <h2 class="head"><span class="num">7.3</span>Construindo Sequencias Cinematograficas</h2>
-
-          <div class="prose">
-            <p data-inema-block="t7-m7-3-p1">Da cena unica para o encadeamento. Cinema nao e um bom plano: e
-              <em>progressao</em>. A maioria dos videos de IA sofre do mesmo mal &mdash; cada plano e bonito, mas
+              — da para sentir a mudanca so pela acao?</p>
+<p data-inema-block="t7-m7-2-p2">
+<a class="entry-link" href="modulo-7-2.html">Ler o Modulo 7.2 →</a>
+</p>
+</div>
+</section>
+<!-- ---- ENTRADA / MODULO 7.3 ---- -->
+<section data-inema-module="7-3" data-inema-topic="modulo-7-3#indice" data-inema-track="7" id="topico-3">
+<div class="section-mark">
+<span class="where">Modulo 7.3</span><span>·</span><span>5 secoes · ~17 min</span>
+</div>
+<h2 class="head"><span class="num">7.3</span>Construindo Sequencias Cinematograficas</h2>
+<div class="prose">
+<p data-inema-block="t7-m7-3-p1">Da cena unica para o encadeamento. Cinema nao e um bom plano: e
+              <em>progressao</em>. A maioria dos videos de IA sofre do mesmo mal — cada plano e bonito, mas
               nao ha tecido ligando um ao outro. Voce vai aprender a pergunta que o diretor faz antes de gerar
-              qualquer plano (&ldquo;que emocao o publico deve sentir <em>agora</em>?&rdquo;) e a formula de seis
-              tempos &mdash; <em>estabelecer, conectar, perturbar, reagir, revelar, escapar</em> &mdash; em que a
+              qualquer plano (“que emocao o publico deve sentir <em>agora</em>?”) e a formula de seis
+              tempos — <em>estabelecer, conectar, perturbar, reagir, revelar, escapar</em> — em que a
               linguagem de camera evolui junto com a emocao. Cobre a regra da reacao antes da revelacao,
               transicoes que costuram, ritmo e continuidade.</p>
-            <p data-inema-block="t7-m7-3-p2">
-              <a class="entry-link" href="modulo-7-3.html">Ler o Modulo 7.3 &rarr;</a>
-            </p>
-          </div>
-        </section>
-
-        <!-- ---- ENTRADA / MODULO 7.4 ---- -->
-        <section id="topico-4"
-                 data-inema-topic="modulo-7-4#indice"
-                 data-inema-module="7-4"
-                 data-inema-track="7">
-          <div class="section-mark">
-            <span class="where">Modulo 7.4</span><span>&middot;</span><span>5 secoes &middot; ~18 min</span>
-          </div>
-          <h2 class="head"><span class="num">7.4</span>A Arte da Sequencia Cinematografica</h2>
-
-          <div class="prose">
-            <p data-inema-block="t7-m7-4-p1">O fecho do curso. Aqui tudo se junta: ritmo, continuidade e intencao
+<p data-inema-block="t7-m7-3-p2">
+<a class="entry-link" href="modulo-7-3.html">Ler o Modulo 7.3 →</a>
+</p>
+</div>
+</section>
+<!-- ---- ENTRADA / MODULO 7.4 ---- -->
+<section data-inema-module="7-4" data-inema-topic="modulo-7-4#indice" data-inema-track="7" id="topico-4">
+<div class="section-mark">
+<span class="where">Modulo 7.4</span><span>·</span><span>5 secoes · ~18 min</span>
+</div>
+<h2 class="head"><span class="num">7.4</span>A Arte da Sequencia Cinematografica</h2>
+<div class="prose">
+<p data-inema-block="t7-m7-4-p1">O fecho do curso. Aqui tudo se junta: ritmo, continuidade e intencao
               deixam de ser conceitos soltos e viram uma <em>sequencia inteira</em>, do primeiro plano ao ultimo.
               Voce vai consolidar a formula em um metodo de trabalho repetivel, planejar a sequencia inteira antes
               de gerar um unico plano, manter o personagem e a luz consistentes entre clipes, controlar o ritmo na
-              montagem e tomar a decisao final &mdash; quando a sequencia esta pronta. Este modulo costura de volta
+              montagem e tomar a decisao final — quando a sequencia esta pronta. Este modulo costura de volta
               tudo o que o curso ensinou e te entrega como diretor, nao como gerador de imagens.</p>
-            <p data-inema-block="t7-m7-4-p2">
-              <a class="entry-link" href="modulo-7-4.html">Ler o Modulo 7.4 &rarr;</a>
-            </p>
-          </div>
-        </section>
-
-        <!-- indo mais fundo: divulgacao progressiva (opcional) -->
-        <details class="go-deeper">
-          <summary><span class="chev">&#9656;</span> Indo mais fundo: por que a historia fecha o curso
+<p data-inema-block="t7-m7-4-p2">
+<a class="entry-link" href="modulo-7-4.html">Ler o Modulo 7.4 →</a>
+</p>
+</div>
+</section>
+<!-- indo mais fundo: divulgacao progressiva (opcional) -->
+<details class="go-deeper">
+<summary><span class="chev">▸</span> Indo mais fundo: por que a historia fecha o curso
             <span class="opt">opcional</span></summary>
-          <div class="inner">
-            <p>O caminho-feliz e linear: 7.1, 7.2, 7.3, 7.4. Esta camada explica a ordem &mdash; e pode ser
+<div class="inner">
+<p>O caminho-feliz e linear: 7.1, 7.2, 7.3, 7.4. Esta camada explica a ordem — e pode ser
               pulada sem perda.</p>
-            <p>A historia vem por ultimo de proposito. Tecnica sem narrativa gera o video de IA tipico: lindo e
-              vazio. Mas narrativa sem tecnica nao se sustenta &mdash; voce precisa de luz, camera e movimento
+<p>A historia vem por ultimo de proposito. Tecnica sem narrativa gera o video de IA tipico: lindo e
+              vazio. Mas narrativa sem tecnica nao se sustenta — voce precisa de luz, camera e movimento
               para <em>executar</em> a mudanca emocional. Por isso o curso instala a ferramenta primeiro e a
               intencao por ultimo: agora que voce sabe construir um plano, esta trilha ensina a faze-los
               <em>significar</em> algo juntos. Vai do micro ao macro: 7.1 da a tese (mudanca emocional), 7.2
               foca a cena unica (proposito), 7.3 encadeia cenas (sequencia) e 7.4 amarra a sequencia inteira como
               uma obra.</p>
-            <p>Guarde a frase que atravessa toda a trilha, do primeiro modulo ao ultimo: a pergunta nao e
+<p>Guarde a frase que atravessa toda a trilha, do primeiro modulo ao ultimo: a pergunta nao e
               <em>o que aconteceu</em>, e <em>o que mudou emocionalmente</em>. Essa unica pergunta melhora
               qualquer cena que voce gerar daqui em diante.</p>
-          </div>
-        </details>
-
-        <!-- proxima acao (UMA clara) -->
-        <div class="nextup">
-          <div class="txt">
-            <div class="k">Comecar pela tese</div>
-            <div class="t">Modulo 7.1 &mdash; Narrativa Visual</div>
-          </div>
-          <a class="go" href="modulo-7-1.html">Ler o primeiro &rarr;</a>
-        </div>
-
-      </article>
-
-      <!-- ============================= TRILHO DE MARGEM ============================= -->
-      <aside class="margin-rail" aria-label="Margem: notas de autor e seu painel de aprendizado">
-
-        <!-- ---- MODULO 7.1 ---- -->
-        <aside data-inema-rail="modulo-7-1#indice"></aside>
-
-        <aside class="sidenote" data-kind="definicao">
-          <div class="tag">Definicao</div>
-          <b>Historia visual.</b> A mudanca emocional que uma imagem em movimento produz. Se nada muda
-          emocionalmente do inicio ao fim, nao e historia &mdash; e so um plano bonito.
+</div>
+</details>
+<!-- proxima acao (UMA clara) -->
+<div class="nextup">
+<div class="txt">
+<div class="k">Comecar pela tese</div>
+<div class="t">Modulo 7.1 — Narrativa Visual</div>
+</div>
+<a class="go" href="modulo-7-1.html">Ler o primeiro →</a>
+</div>
+</article>
+<!-- ============================= TRILHO DE MARGEM ============================= -->
+<aside aria-label="Margem: notas de autor e seu painel de aprendizado" class="margin-rail">
+<!-- ---- MODULO 7.1 ---- -->
+<aside data-inema-rail="modulo-7-1#indice"></aside>
+<aside class="sidenote" data-kind="definicao">
+<div class="tag">Definicao</div>
+<b>Historia visual.</b> A mudanca emocional que uma imagem em movimento produz. Se nada muda
+          emocionalmente do inicio ao fim, nao e historia — e so um plano bonito.
         </aside>
-        <aside class="sidenote" data-kind="fundo">
-          <div class="tag">Indo mais fundo</div>
+<aside class="sidenote" data-kind="fundo">
+<div class="tag">Indo mais fundo</div>
           A ordem importa: 7.1 e a <i>tese</i> (mudanca emocional), 7.2 e a <i>cena</i> (proposito), 7.3 e a
           <i>sequencia</i> (encadeamento) e 7.4 <i>amarra</i> a sequencia inteira como obra.
         </aside>
-
-        <!-- ---- MODULO 7.2 ---- -->
-        <aside data-inema-rail="modulo-7-2#indice"></aside>
-
-        <aside class="sidenote" data-kind="definicao">
-          <div class="tag">Definicao</div>
-          <b>Proposito da cena.</b> O trabalho especifico que uma cena faz na historia: mover a trama, construir
+<!-- ---- MODULO 7.2 ---- -->
+<aside data-inema-rail="modulo-7-2#indice"></aside>
+<aside class="sidenote" data-kind="definicao">
+<div class="tag">Definicao</div>
+<b>Proposito da cena.</b> O trabalho especifico que uma cena faz na historia: mover a trama, construir
           emocao, aumentar a tensao ou revelar carater. Sem esse trabalho, a cena e descartavel.
         </aside>
-
-        <!-- ---- MODULO 7.3 ---- -->
-        <aside data-inema-rail="modulo-7-3#indice"></aside>
-
-        <aside class="sidenote" data-kind="fonte">
-          <div class="tag">Fonte</div>
-          A formula de seis tempos &mdash; estabelecer, conectar, perturbar, reagir, revelar, escapar &mdash; e
+<!-- ---- MODULO 7.3 ---- -->
+<aside data-inema-rail="modulo-7-3#indice"></aside>
+<aside class="sidenote" data-kind="fonte">
+<div class="tag">Fonte</div>
+          A formula de seis tempos — estabelecer, conectar, perturbar, reagir, revelar, escapar — e
           a espinha das licoes 21 e 22 do programa <i>AI Filmmaking</i>, demonstrada para gerar sequencias no Kling.
         </aside>
-
-        <!-- ---- MODULO 7.4 ---- -->
-        <aside data-inema-rail="modulo-7-4#indice"></aside>
-
-        <aside class="sidenote" data-kind="fundo" style="margin-bottom:0">
-          <div class="tag">Indo mais fundo</div>
+<!-- ---- MODULO 7.4 ---- -->
+<aside data-inema-rail="modulo-7-4#indice"></aside>
+<aside class="sidenote" data-kind="fundo" style="margin-bottom:0">
+<div class="tag">Indo mais fundo</div>
           A regra de ouro do fecho: <i>planeje a sequencia inteira antes de gerar o primeiro plano</i>. Gerar
           plano a plano sem mapa produz uma colecao de imagens, nunca uma sequencia.
         </aside>
-
-      </aside>
-
-    </div>
-  </main>
-
-  <!-- COLOFAO -->
-  <footer class="colophon">
-    <span>INEMA.CLUB &middot; Caderno do aluno</span>
-    <span class="pg">Trilha 7 &mdash; indice</span>
-    <span>Composto em Spectral &amp; Source Serif 4</span>
-  </footer>
-
-  <!-- ===================================================================
+</aside>
+</div>
+</main>
+<!-- COLOFAO -->
+<footer class="colophon">
+<span>INEMA.CLUB · Caderno do aluno</span>
+<span class="pg">Trilha 7 — indice</span>
+<span>Composto em Spectral &amp; Source Serif 4</span>
+</footer>
+<!-- ===================================================================
        FIM DO <body>: carrega + inicializa learn.js (caminho RELATIVO).
        Idempotente: chamar init() mais de uma vez nao duplica listeners.
        =================================================================== -->
-  <script src="../../assets/learn.js"></script>
-  <script>
+<script src="../../assets/learn.js"></script>
+<script>
     if (window.INEMA && typeof window.INEMA.init === 'function') {
       window.INEMA.init();
     }
