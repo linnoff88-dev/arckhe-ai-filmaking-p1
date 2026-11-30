@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:2-1"><span data-inema-meter-frac=""><strong>0</strong> de 4</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:2-1"><span data-arckhe-meter-frac=""><strong>0</strong> de 4</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -172,14 +174,14 @@
 <nav aria-label="Onde voce esta" class="wayfind">
 <span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
 <span class="sep">·</span>
-<span>Trilha <b>2</b> Fundamentos Cinematograficos</span>
+<span>Trilha <b>2</b> Fundamentos Carckhetograficos</span>
 <span class="sep">·</span>
 <span>Modulo <b>2.1</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 4</span>
+<span data-arckhe-section-counter="">Secao 1 de 4</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -189,7 +191,7 @@
 <!-- ============================= COLUNA DE LEITURA ============================= -->
 <article class="reading" id="reading">
 <!-- abertura do modulo -->
-<p class="kicker">Modulo 2.1 · Trilha 2 · Fundamentos Cinematograficos</p>
+<p class="kicker">Modulo 2.1 · Trilha 2 · Fundamentos Carckhetograficos</p>
 <h1 class="module">Pensamento <em>Visual</em></h1>
 <p class="deck">Antes de aprender qualquer regra, aprenda a olhar. Um prompt profissional nao descreve uma
           cena — ele controla a percepcao ao longo do tempo, decidindo o que voce ve primeiro, o que entende
@@ -214,7 +216,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — quatro movimentos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -225,28 +227,28 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="2-1" data-inema-topic="modulo-2-1#topico-1" data-inema-track="2" id="topico-1">
+<section data-arckhe-module="2-1" data-arckhe-topic="modulo-2-1#topico-1" data-arckhe-track="2" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 4</span><span>·</span><span>Leitura</span>
 </div>
 <h2 class="head"><span class="num">1.</span>Ler antes de gerar: o prompt como sistema</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m2-1-t1-p1">Esta trilha comeca por uma habilidade que parece
+<p class="lede dropcap" data-arckhe-block="m2-1-t1-p1">Esta trilha comeca por uma habilidade que parece
               passiva, mas e a mais ativa de todas: <em>ler</em> uma imagem. Antes de escrever um prompt, antes de
               escolher uma lente, antes de qualquer geracao, voce precisa olhar uma cena e enxergar as
               <span class="sidenote-ref">1</span>decisoes que a sustentam. A maioria das pessoas olha uma boa
               imagem e sente “isso e bonito”. Um diretor olha a mesma imagem e ve uma lista de
               escolhas: este formato, esta fonte de luz, este personagem, esta ordem de revelacao. A diferenca nao
               e talento — e <em>vocabulario</em>. Quem nomeia, controla.</p>
-<p data-inema-block="m2-1-t1-p2">Por isso a definicao que abre o bloco e tao precisa: um prompt
+<p data-arckhe-block="m2-1-t1-p2">Por isso a definicao que abre o bloco e tao precisa: um prompt
               profissional <em>nao descreve uma cena</em> — ele <strong>controla a percepcao ao longo do
               tempo</strong>. Ele decide o que o espectador ve primeiro, o que entende mais tarde e qual pergunta
               fica na mente no final. Isso muda o que voce escreve. Voce para de empilhar adjetivos
-              (“epico, cinematografico, 8K, premiado”) e passa a tomar decisoes de direcao: como a
+              (“epico, carckhetografico, 8K, premiado”) e passa a tomar decisoes de direcao: como a
               camera se comporta, o que o mundo diz, de onde vem a luz, quem e a pessoa no quadro, em que ordem a
               informacao aparece. Cada parte deixa de ser decoracao e vira uma escolha com proposito.</p>
 <h3 class="sub">As cinco camadas de um prompt que funciona</h3>
-<p data-inema-block="m2-1-t1-p3">A aula organiza o prompt profissional em <strong>cinco camadas</strong>,
+<p data-arckhe-block="m2-1-t1-p3">A aula organiza o prompt profissional em <strong>cinco camadas</strong>,
               e e util decora-las como um checklist mental. <strong>Formato</strong> — o comportamento da
               camera: proporcao, lente, profundidade de campo, motion blur, movimento. <strong>Ambiente</strong>
               — a historia sem palavras: o mundo ja diz o que aconteceu. <strong>Luz</strong> — a
@@ -318,18 +320,18 @@
                 a unica cor saturada”. O gerador de imagem aceita os dois — mas so o segundo controla a
                 experiencia. Quando voce sentir que esta acumulando substantivos e adjetivos, pare e pergunte: qual
                 e a <em>decisao de camera</em> aqui? qual e a <em>ordem</em> em que isto se revela? E ai que mora o
-                cinema.</p>
+                carckhe.</p>
 </div>
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="2-1" data-inema-topic="modulo-2-1#topico-2" data-inema-track="2" id="topico-2">
+<section data-arckhe-module="2-1" data-arckhe-topic="modulo-2-1#topico-2" data-arckhe-track="2" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 4</span><span>·</span><span>Camera e mundo</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Formato e ambiente: a camera e o mundo</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-1-t2-p1">A primeira camada, <em>formato</em>, define a linguagem
+<p class="lede" data-arckhe-block="m2-1-t2-p1">A primeira camada, <em>formato</em>, define a linguagem
               da camera <strong>antes de qualquer coisa acontecer</strong>. Nao e o que esta no quadro — e
               como o quadro se comporta. A proporcao define a composicao e o espaco. A lente define como o espaco e
               percebido (uma grande-angular abre, uma teleobjetiva achata). A profundidade de campo define onde o
@@ -338,7 +340,7 @@
               com essas escolhas, antes de descrever um unico objeto, o espectador ja sabe se a cena e passiva ou
               se e caos controlado.</p>
 <h3 class="sub">O ambiente conta a historia sem dizer uma palavra</h3>
-<p data-inema-block="m2-1-t2-p2">A segunda camada, <em>ambiente</em>, e a historia sem palavras. Um
+<p data-arckhe-block="m2-1-t2-p2">A segunda camada, <em>ambiente</em>, e a historia sem palavras. Um
               mundo bem escolhido <strong>ja narra</strong>. Uma megacidade em ruinas diz “civilizacao
               perdida”. Arquiteturas de epocas misturadas dizem “historia em camadas”. Poeira,
               destrocos e fumaca suspensos dizem “algo se moveu aqui ha pouco” — e mantem o mundo
@@ -346,7 +348,7 @@
               olha e entende que algo esta errado.<span class="sidenote-ref">3</span> Em vez de uma legenda
               dizendo “o mundo acabou”, voce mostra um outdoor rachado e um carro coberto de cinza
               — e a ideia entra sem texto.</p>
-<p data-inema-block="m2-1-t2-p3">Repare como formato e ambiente trabalham juntos. O formato decide a
+<p data-arckhe-block="m2-1-t2-p3">Repare como formato e ambiente trabalham juntos. O formato decide a
               <em>distancia</em> e o <em>ritmo</em> com que voce ve o mundo; o ambiente decide <em>o que</em> esse
               mundo confessa. Um plano aberto e lento sobre uma cidade arruinada deixa a desolacao respirar; um
               tracking rapido e instavel pelo mesmo cenario transmite perigo iminente. Mesmo cenario, leituras
@@ -385,7 +387,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m2-1-t2-p4">Vale exercitar isso direto no prompt. As duas linhas abaixo descrevem
+<p data-arckhe-block="m2-1-t2-p4">Vale exercitar isso direto no prompt. As duas linhas abaixo descrevem
               o <em>mesmo</em> mundo — muda apenas o bloco de formato. Cole-as num gerador de video e observe
               como a sensacao se inverte sem trocar um unico elemento do cenario. Essa e a licao da camada 1: a
               camera fala primeiro.</p>
@@ -412,13 +414,13 @@
 </details>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="2-1" data-inema-topic="modulo-2-1#topico-3" data-inema-track="2" id="topico-3">
+<section data-arckhe-module="2-1" data-arckhe-topic="modulo-2-1#topico-3" data-arckhe-track="2" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 4</span><span>·</span><span>Emocao e contradicao</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Luz e personagem: emocao e contradicao</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-1-t3-p1">A terceira camada, <em>luz</em>, e psicologica antes de
+<p class="lede" data-arckhe-block="m2-1-t3-p1">A terceira camada, <em>luz</em>, e psicologica antes de
               ser visual. Luz quente e avermelhada sugere algo humano, belo, que ainda resiste; sombras frias e
               esverdeadas sugerem perigo, vazio, perda. Quando os dois coexistem no mesmo quadro, a imagem fica em
               <strong>conflito</strong> — e conflito e tensao. A luz volumetrica (aquela que se ve atravessar
@@ -426,7 +428,7 @@
               sem que voce force a atencao. A aula desenvolve isso em detalhe no proximo modulo; aqui basta a
               ideia: <strong>luz e emocao</strong>, nao iluminacao.</p>
 <h3 class="sub">O personagem como contradicao</h3>
-<p data-inema-block="m2-1-t3-p2">A quarta camada e a mais contraintuitiva: o <em>personagem como
+<p data-arckhe-block="m2-1-t3-p2">A quarta camada e a mais contraintuitiva: o <em>personagem como
               contradicao</em>. O exemplo da aula e uma mulher elegante, de vestido de festa, atravessando calma um
               mundo destruido. Isso nao e logico — e e exatamente por isso que <strong>funciona</strong>.
               Cada detalhe vira uma pergunta. O vermelho do vestido nao e so cor: e uma ameaca visual que captura o
@@ -434,7 +436,7 @@
               adapta ao mundo; o mundo e que deveria se adaptar a ela. Os oculos escuros escondem a emocao e criam
               distancia e controle. Uma arma grande e elegante e destrutiva ao mesmo tempo. Nada ali e
               “sobre” o mundo — tudo ali <em>contradiz</em> o mundo.<span class="sidenote-ref">4</span></p>
-<p data-inema-block="m2-1-t3-p3">A contradicao gera intriga porque o cerebro <em>precisa</em> resolver
+<p data-arckhe-block="m2-1-t3-p3">A contradicao gera intriga porque o cerebro <em>precisa</em> resolver
               o que nao se encaixa. Personagem perfeito num mundo perfeito e propaganda; personagem perfeito num
               mundo em ruinas e <em>mistério</em>. Repare que isso retoma, em outra escala, a licao da Trilha 1: o
               impacto nasce quando a previsao e quebrada. Aqui a quebra e de <em>coerencia</em> — a figura
@@ -470,7 +472,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m2-1-t3-p4">No prompt, a contradicao se constroi com escolhas deliberadas de luz
+<p data-arckhe-block="m2-1-t3-p4">No prompt, a contradicao se constroi com escolhas deliberadas de luz
               e de personagem — nunca com “uma mulher linda”. Voce nomeia a temperatura da luz, a
               fonte, e os detalhes simbolicos que negam o ambiente. O exemplo abaixo e uma <em>receita de
               contradicao</em>: note como cada linha de personagem briga com cada linha de mundo, e como a luz
@@ -491,7 +493,7 @@
 <p>Ha duas formas de detalhar um personagem. A <strong>pratica</strong> pergunta “isto faria
                 sentido neste mundo?” — botas resistentes, roupa suja, mochila. A <strong>simbolica</strong>
                 pergunta “o que isto <em>diz</em> sobre quem ela e?” — saltos altos que recusam o
-                terreno, vermelho que exige atencao, oculos que negam acesso a emocao. Cinema de contradicao escolhe
+                terreno, vermelho que exige atencao, oculos que negam acesso a emocao. Carckhe de contradicao escolhe
                 o simbolico de proposito, e e por isso que funciona: o detalhe que <em>nao</em> deveria estar ali e
                 justamente o que faz perguntar. Quando for desenhar um personagem, separe os dois tipos e decida
                 quais detalhes vao contra o mundo — sao eles que carregam o mistério.</p>
@@ -499,13 +501,13 @@
 </details>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="2-1" data-inema-topic="modulo-2-1#topico-4" data-inema-track="2" id="topico-4">
+<section data-arckhe-module="2-1" data-arckhe-topic="modulo-2-1#topico-4" data-arckhe-track="2" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 4</span><span>·</span><span>Sequencia</span>
 </div>
 <h2 class="head"><span class="num">4.</span>A cena como sequencia — e como pergunta</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-1-t4-p1">A quinta camada amarra tudo: <em>estrutura de cena</em>.
+<p class="lede" data-arckhe-block="m2-1-t4-p1">A quinta camada amarra tudo: <em>estrutura de cena</em>.
               Uma cena forte nao e um plano — e uma <strong>progressao</strong>. A ordem que a aula propoe e
               simples e poderosa: primeiro <em>mostre o mundo</em>, depois <em>aproxime</em>, entao <em>revele o
               personagem</em>, em seguida <em>introduza a ruptura</em> e por fim <em>mostre a intencao</em>. Essa
@@ -513,21 +515,21 @@
               entrega tudo de uma vez, o cerebro arquiva “imagem completa” e segue em frente. Quando
               voce revela por etapas, ele se inclina para a frente — cada passo abre a expectativa do
               seguinte.</p>
-<p data-inema-block="m2-1-t4-p2">Por isso a cena parece cinematografica: ela usa <em>escala contra
+<p data-arckhe-block="m2-1-t4-p2">Por isso a cena parece carckhetografica: ela usa <em>escala contra
               intimidade</em>, <em>caos contra controle</em>, <em>beleza contra destruicao</em> — e controla
               quatro coisas ao mesmo tempo: o que voce ve, para onde olha, como as coisas se movem e <em>quando</em>
               a informacao e revelada.<span class="sidenote-ref">5</span> Esse “quando” e a dimensao
               que a maioria ignora. Duas cenas com os mesmos elementos podem ser banais ou hipnoticas dependendo so
               da <em>ordem</em> em que mostram cada coisa. Sequenciar e dirigir o tempo da descoberta.</p>
 <h3 class="sub">A ideia que reorganiza tudo: voce cria uma pergunta</h3>
-<p data-inema-block="m2-1-t4-p3">Dai a tese que fecha o modulo e define o bloco inteiro: <em>voce nao
+<p data-arckhe-block="m2-1-t4-p3">Dai a tese que fecha o modulo e define o bloco inteiro: <em>voce nao
               esta criando uma cena — esta criando uma pergunta na mente do espectador</em>. Beleza sozinha
               satisfaz e e esquecida; uma pergunta <span class="dfn"><details class="dfn"><summary>pergunta visual</summary><span class="body"><b>Pergunta visual</b> e a lacuna deliberada que uma imagem deixa — uma contradicao ou uma informacao adiada — que o espectador sente necessidade de resolver. E o que transforma “bonito” em “inesquecivel”.</span></details></span>
               fica. O objetivo da tarefa do modulo e justamente esse: pegar uma estrutura que funciona, manter o
               esqueleto, trocar a contradicao — e definir, em uma frase, qual e o <em>contraste</em>, qual e
               a <em>tensao</em> e qual e a <em>pergunta</em>. Se voce consegue nomear os tres, sua cena tem
               direcao; se nao consegue, ela ainda e so uma imagem.</p>
-<p data-inema-block="m2-1-t4-p4">Guarde o modulo como uma unica disciplina: antes de gerar, <em>leia</em>.
+<p data-arckhe-block="m2-1-t4-p4">Guarde o modulo como uma unica disciplina: antes de gerar, <em>leia</em>.
               Decomponha a imagem que voce quer em cinco camadas — formato, ambiente, luz, personagem,
               sequencia — e garanta que cada uma seja uma decisao, nao um acaso. As proximas tres aulas
               destrincham tres dessas camadas com profundidade de oficio: a composicao (onde o olho vai), a luz
@@ -626,28 +628,28 @@
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:2-1">
-<span data-inema-meter-frac=""><strong>0</strong> de 4</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:2-1">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 4</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 2</div>
-<div class="v" data-inema-meter="trilha:2">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:2">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -656,7 +658,7 @@
 <div class="nextup">
 <div class="txt">
 <div class="k">Continuar</div>
-<div class="t">Modulo 2.2 — Composicao para Cinema</div>
+<div class="t">Modulo 2.2 — Composicao para Carckhe</div>
 </div>
 <a class="go" href="modulo-2-2.html">Proximo →</a>
 </div>
@@ -664,7 +666,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-2-1#topico-1"></aside>
+<aside data-arckhe-rail="modulo-2-1#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Ler uma imagem.</b> Olhar uma cena e enxergar as decisoes que a compoem — nao “que
@@ -673,11 +675,11 @@
         </aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fonte</div>
-          Modulo 1 do programa — <i>Visual Thinking</i>, abertura do Bloco 2 (Fundamentos Cinematograficos).
+          Modulo 1 do programa — <i>Visual Thinking</i>, abertura do Bloco 2 (Fundamentos Carckhetograficos).
           Tese: <i>um prompt profissional controla a percepcao ao longo do tempo</i>.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-2-1#topico-2"></aside>
+<aside data-arckhe-rail="modulo-2-1#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Formato.</b> O comportamento da camera antes do conteudo: proporcao, lente, profundidade de campo,
@@ -689,7 +691,7 @@
           O espectador entende que algo esta errado sem nenhuma legenda.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-2-1#topico-3"></aside>
+<aside data-arckhe-rail="modulo-2-1#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Contradicao.</b> Um personagem que nega o mundo — elegante na ruina, calmo no caos. O detalhe
@@ -701,7 +703,7 @@
           mesmo quadro, a imagem ja entra em conflito antes de qualquer acao.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-2-1#topico-4"></aside>
+<aside data-arckhe-rail="modulo-2-1#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Sequencia.</b> A ordem de revelacao — mundo, aproximacao, personagem, ruptura, intencao —
@@ -718,7 +720,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 2.1 — folio v</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -728,8 +730,8 @@
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha3/modulo-3-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha3/modulo-3-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha3/modulo-3-5.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha3/modulo-3-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha3/modulo-3-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha3/modulo-3-5.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha3/modulo-3-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:3-5"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:3-5"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -172,14 +174,14 @@
 <nav aria-label="Onde voce esta" class="wayfind">
 <span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
 <span class="sep">·</span>
-<span>Trilha <b>3</b> Workflow de Cinema com IA</span>
+<span>Trilha <b>3</b> Workflow de Carckhe com IA</span>
 <span class="sep">·</span>
 <span>Modulo <b>3.5</b> / 5</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 5</span>
+<span data-arckhe-section-counter="">Secao 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -189,10 +191,10 @@
 <!-- ============================= COLUNA DE LEITURA ============================= -->
 <article class="reading" id="reading">
 <!-- abertura do modulo -->
-<p class="kicker">Modulo 3.5 · Trilha 3 · Workflow de Cinema com IA</p>
+<p class="kicker">Modulo 3.5 · Trilha 3 · Workflow de Carckhe com IA</p>
 <h1 class="module">Integracao <em>Luma</em> e Runway</h1>
 <p class="deck">O acabamento, dirigindo por conversa. A Luma (com o Uni-1) nao e mais um gerador de
-          imagem ou video — e um ambiente de cinema onde voce fala como com um colaborador humano. O
+          imagem ou video — e um ambiente de carckhe onde voce fala como com um colaborador humano. O
           sistema lembra o contexto do projeto, e voce dirige em vez de digitar comandos.</p>
 <p class="read-meta">
 <span class="here">Lendo agora</span>
@@ -203,18 +205,18 @@
 <section aria-label="O que voce vai entender" class="aims">
 <h2>O que voce vai entender</h2>
 <ul>
-<li>Por que a Luma (Uni-1) e um <b>ambiente de cinema</b>, e nao um gerador — e o que a Inteligencia Unificada faz pela coerencia.</li>
+<li>Por que a Luma (Uni-1) e um <b>ambiente de carckhe</b>, e nao um gerador — e o que a Inteligencia Unificada faz pela coerencia.</li>
 <li>A diferenca entre <b>escrever comandos e dirigir conversando</b> — e por que falar natural deixa a IA entender intencao.</li>
-<li>O fluxo pratico em <b>tres etapas</b>: criar o personagem, dirigir o plano cinematografico, animar.</li>
+<li>O fluxo pratico em <b>tres etapas</b>: criar o personagem, dirigir o plano carckhetografico, animar.</li>
 <li>Como <b>comparar saidas</b> (Kling x Ray) e escolher a que serve a visao — refinando por linguagem natural.</li>
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — cinco movimentos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
-<a href="#topico-1"><span class="t">Um ambiente de cinema, nao um gerador</span></a></li>
+<a href="#topico-1"><span class="t">Um ambiente de carckhe, nao um gerador</span></a></li>
 <li><span class="n">2</span><a href="#topico-2"><span class="t">Dirigir conversando, nao comandar</span></a><span class="leader"></span></li>
 <li><span class="n">3</span><a href="#topico-3"><span class="t">Etapa 1: criar o personagem</span></a><span class="leader"></span></li>
 <li><span class="n">4</span><a href="#topico-4"><span class="t">Etapa 2 e 3: dirigir e animar</span></a><span class="leader"></span></li>
@@ -222,18 +224,18 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="3-5" data-inema-topic="modulo-3-5#topico-1" data-inema-track="3" id="topico-1">
+<section data-arckhe-module="3-5" data-arckhe-topic="modulo-3-5#topico-1" data-arckhe-track="3" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 5</span><span>·</span><span>O ambiente</span>
 </div>
-<h2 class="head"><span class="num">1.</span>Um ambiente de cinema, nao um gerador</h2>
+<h2 class="head"><span class="num">1.</span>Um ambiente de carckhe, nao um gerador</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m3-5-t1-p1">A virada desta aula esta numa frase: a Luma, com
+<p class="lede dropcap" data-arckhe-block="m3-5-t1-p1">A virada desta aula esta numa frase: a Luma, com
               o modelo <strong>Uni-1</strong>, nao e “mais um gerador de imagem ou video” — e um
-              <em>ambiente criativo de cinema</em> onde voce age como diretor, nao como engenheiro de prompt.<span class="sidenote-ref">1</span>
+              <em>ambiente criativo de carckhe</em> onde voce age como diretor, nao como engenheiro de prompt.<span class="sidenote-ref">1</span>
               A diferenca nao e cosmetica. Um gerador trata cada pedido como um evento isolado; um ambiente de
-              cinema entende que voce esta construindo um <em>filme</em>, com continuidade entre as partes.</p>
-<p data-inema-block="m3-5-t1-p2">O que torna isso possivel e a <em>Inteligencia Unificada</em>: o
+              carckhe entende que voce esta construindo um <em>filme</em>, com continuidade entre as partes.</p>
+<p data-arckhe-block="m3-5-t1-p2">O que torna isso possivel e a <em>Inteligencia Unificada</em>: o
               sistema <strong>lembra o contexto do projeto</strong>, de modo que o filme permanece coerente visual
               e narrativamente. Tres consequencias praticas, segundo a fonte: voce nao precisa mais ficar trocando
               de ferramenta a cada passo; os <strong>personagens permanecem consistentes</strong> entre planos; e a
@@ -241,7 +243,7 @@
               anteriores — manter o mesmo rosto, a mesma paleta — passa a ser lembrado pelo proprio
               ambiente.</p>
 <h3 class="sub">Por que isso resolve o problema do pipeline</h3>
-<p data-inema-block="m3-5-t1-p3">As aulas anteriores te ensinaram a impor continuidade <em>na marra</em>:
+<p data-arckhe-block="m3-5-t1-p3">As aulas anteriores te ensinaram a impor continuidade <em>na marra</em>:
               referenciar o personagem no Freepik, repetir a fisica no Seedance, justificar cada movimento no Kling.
               O Uni-1 muda a natureza do trabalho ao carregar o contexto por voce. Voce ainda dirige — mas
               dirige uma memoria, nao uma folha em branco a cada pedido. E por isso que a aula trata a Luma como o
@@ -291,41 +293,41 @@
 </div>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="3-5" data-inema-topic="modulo-3-5#topico-2" data-inema-track="3" id="topico-2">
+<section data-arckhe-module="3-5" data-arckhe-topic="modulo-3-5#topico-2" data-arckhe-track="3" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 5</span><span>·</span><span>Dirigir</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Dirigir conversando, nao comandar</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-5-t2-p1">A segunda virada e no <em>modo de falar</em>. Voce nao
+<p class="lede" data-arckhe-block="m3-5-t2-p1">A segunda virada e no <em>modo de falar</em>. Voce nao
               escreve comandos tecnicos — voce <strong>fala, descreve e dirige</strong>, como faria com um
               colaborador humano. Pergunta, descreve a cena, ajusta. Essa mudanca de registro nao e um detalhe de
               interface: ela muda o que a IA consegue fazer com o seu pedido.<span class="sidenote-ref">2</span></p>
-<p data-inema-block="m3-5-t2-p2">A fonte explica por que isso funciona. Quando voce fala de forma
+<p data-arckhe-block="m3-5-t2-p2">A fonte explica por que isso funciona. Quando voce fala de forma
               natural, tres coisas acontecem: a IA entende a <strong>intencao</strong>, nao apenas palavras-chave;
               ela <strong>lembra o contexto</strong> entre os passos; e voce <strong>permanece numa mentalidade
               criativa</strong>, em vez de cair no modo tecnico. A sintese e elegante: <em>voce nao esta dando
               prompt — esta dirigindo o seu parceiro criativo.</em> A linguagem natural e o que mantem voce na
               cadeira do diretor.</p>
 <h3 class="sub">O refinamento tambem e conversa</h3>
-<p data-inema-block="m3-5-t2-p3">O ajuste segue o mesmo registro. Em vez de reescrever um prompt inteiro,
+<p data-arckhe-block="m3-5-t2-p3">O ajuste segue o mesmo registro. Em vez de reescrever um prompt inteiro,
               voce conversa: “mantenha tudo igual, so adicione um vaqueiro a esquerda”, “deixe o
-              salto mais realista”, “melhore a fluidez cinematografica”. Como o ambiente carrega o
+              salto mais realista”, “melhore a fluidez carckhetografica”. Como o ambiente carrega o
               contexto, esses pedidos incrementais funcionam — ele sabe o que e “tudo” quando voce
               diz “mantenha tudo igual”. Iterar deixa de ser refazer; vira <em>dialogar</em>.</p>
 </div>
 <!-- prompt pronto: comando x direção conversacional -->
 <div class="prose">
-<p data-inema-block="m3-5-t2-p4">A mesma intencao, escrita como comando seco e como direcao
+<p data-arckhe-block="m3-5-t2-p4">A mesma intencao, escrita como comando seco e como direcao
               conversacional — a forma de baixo e a que o Uni-1 espera:</p>
 <div class="codeblock"><span class="c"># Luma (Uni-1) — comando seco vs direcao conversacional</span>
 <span class="c"># A) command style (avoid) — treated as isolated keywords</span>
-<span class="k">cmd:</span> cowboy, golden hills, drone, gallop, jump, cinematic, 16:9
+<span class="k">cmd:</span> cowboy, golden hills, drone, gallop, jump, carckhetic, 16:9
 
 <span class="c"># B) direction style (use) — natural language, intent + context</span>
 <span class="k">say:</span> "Hey — let's open on an ultra-wide drone shot, top-down over the golden
 hills at dawn. Then flip down to our cowboy riding at full gallop, jumping between the
-cliffs. Keep it cinematic and photorealistic, 16:9."
+cliffs. Keep it carckhetic and photorealistic, 16:9."
 <span class="c"># refine by talking: "keep everything the same, just add a cowboy on the left."</span></div>
 </div>
 <!-- figura 2: comando vs conversa -->
@@ -372,18 +374,18 @@ cliffs. Keep it cinematic and photorealistic, 16:9."
 </details>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="3-5" data-inema-topic="modulo-3-5#topico-3" data-inema-track="3" id="topico-3">
+<section data-arckhe-module="3-5" data-arckhe-topic="modulo-3-5#topico-3" data-arckhe-track="3" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 5</span><span>·</span><span>Personagem</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Etapa 1: criar o personagem</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-5-t3-p1">O fluxo pratico da aula tem tres etapas, cada uma em
+<p class="lede" data-arckhe-block="m3-5-t3-p1">O fluxo pratico da aula tem tres etapas, cada uma em
               linguagem conversacional plena. A primeira e <strong>criar o personagem</strong> — e ela existe
               por um motivo de continuidade: pedir uma <em>ficha completa de personagem</em> (character sheet) trava
               o rosto, o figurino e as proporcoes para o filme inteiro. Sem essa ancora, cada plano arriscaria um
               personagem ligeiramente diferente; com ela, a identidade fica fixada de saida.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m3-5-t3-p2">O pedido e feito como uma conversa, com a descricao do personagem e o
+<p data-arckhe-block="m3-5-t3-p2">O pedido e feito como uma conversa, com a descricao do personagem e o
               pedido explicito de vistas frontal, lateral e traseira — todas com o <em>mesmo rosto, mesmo
               figurino, mesmas proporcoes</em>. Um aviso pratico que a fonte repete de toda a trilha: a IA pode
               comecar gerando uma vista so; <strong>guie passo a passo, a iteracao e a chave.</strong> Voce nao
@@ -392,10 +394,10 @@ cliffs. Keep it cinematic and photorealistic, 16:9."
 </div>
 <!-- prompt pronto: character sheet conversacional -->
 <div class="prose">
-<p data-inema-block="m3-5-t3-p3">O pedido de ficha de personagem em linguagem natural, travando a
+<p data-arckhe-block="m3-5-t3-p3">O pedido de ficha de personagem em linguagem natural, travando a
               consistencia — pronto para a Luma:</p>
 <div class="codeblock"><span class="c"># Luma (Uni-1) — Etapa 1: ficha de personagem (trava rosto, figurino, proporcoes)</span>
-<span class="k">say:</span> "Hey, let's create our main character. I need a cinematic, photorealistic
+<span class="k">say:</span> "Hey, let's create our main character. I need a carckhetic, photorealistic
 cowboy in his early 40s — rugged, broad shoulders, strong build. Dressed in a fringed
 suede jacket, denim, worn leather boots and a classic cowboy hat.
 Please generate a full-body character sheet with front, side and back views.
@@ -444,41 +446,41 @@ clean background. Make it look like a real film still, 16:9."
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="3-5" data-inema-topic="modulo-3-5#topico-4" data-inema-track="3" id="topico-4">
+<section data-arckhe-module="3-5" data-arckhe-topic="modulo-3-5#topico-4" data-arckhe-track="3" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 5</span><span>·</span><span>Dirigir + animar</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Etapa 2 e 3: dirigir e animar</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-5-t4-p1">Com o personagem travado, a <strong>Etapa 2</strong> e
-              dirigir um plano cinematografico — agora pensando como diretor. Voce descreve a tomada em
+<p class="lede" data-arckhe-block="m3-5-t4-p1">Com o personagem travado, a <strong>Etapa 2</strong> e
+              dirigir um plano carckhetografico — agora pensando como diretor. Voce descreve a tomada em
               linguagem natural e controla as quatro alavancas que ja conhece das aulas anteriores:
               <em>movimento de camera, composicao, luz e emocao</em>. No exemplo da fonte, um drone ultra-amplo,
               de cima para baixo sobre colinas douradas, que mergulha ate o vaqueiro galopando e saltando entre
               penhascos. Refinar segue a logica da conversa: “mantenha tudo igual, so adicione um vaqueiro a
               esquerda”.<span class="sidenote-ref">4</span></p>
-<p data-inema-block="m3-5-t4-p2">A <strong>Etapa 3</strong> e dar vida ao plano — <em>animar</em>.
+<p data-arckhe-block="m3-5-t4-p2">A <strong>Etapa 3</strong> e dar vida ao plano — <em>animar</em>.
               Aqui voce descreve o movimento que quer: “faca a camera parecer um drone veloz, varrendo ao
               redor do cavaleiro, alta energia, movimento realista”. E refina de novo conversando: “deixe
-              o salto mais realista”, “melhore a fluidez cinematografica”. Repare que as tres
+              o salto mais realista”, “melhore a fluidez carckhetografica”. Repare que as tres
               etapas — criar, dirigir, animar — sao o mesmo arco do pipeline inteiro (imagem →
               direcao → movimento) condensado num so ambiente conversacional. O que mudou nao foi a gramatica;
               foi a interface, que agora carrega o contexto por voce.</p>
 </div>
 <!-- prompt pronto: dirigir + animar -->
 <div class="prose">
-<p data-inema-block="m3-5-t4-p3">Os prompts das etapas 2 e 3, em sequencia — dirigir o plano e
+<p data-arckhe-block="m3-5-t4-p3">Os prompts das etapas 2 e 3, em sequencia — dirigir o plano e
               depois anima-lo, ambos por conversa:</p>
 <div class="codeblock"><span class="c"># Luma (Uni-1) — Etapa 2: dirigir o plano (camera, composicao, luz, emocao)</span>
 <span class="k">say:</span> "Give me an ultra-wide drone shot, top-down over the golden hills at dawn.
 Then flip the camera down to the cowboy riding at full gallop, jumping between the cliffs.
-Cinematic, photorealistic, dramatic low sun, wide negative space."
+Carckhetic, photorealistic, dramatic low sun, wide negative space."
 <span class="k">refine:</span> "Keep everything the same, just add a cowboy on the left."
 
 <span class="c"># Etapa 3: animar o plano (descreva o movimento, depois ajuste)</span>
 <span class="k">say:</span> "Make the camera feel like a fast drone sweeping around the rider —
 high energy, realistic motion."
-<span class="k">refine:</span> "Make the jump more realistic." / "Improve the cinematic flow."</div>
+<span class="k">refine:</span> "Make the jump more realistic." / "Improve the carckhetic flow."</div>
 </div>
 <!-- figura 4: as três etapas conversacionais -->
 <figure class="figure">
@@ -510,26 +512,26 @@ high energy, realistic motion."
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m3-5-t4-p4">Note como cada etapa tem seu <em>laco de refino</em>: voce nunca
+<p data-arckhe-block="m3-5-t4-p4">Note como cada etapa tem seu <em>laco de refino</em>: voce nunca
               precisa acertar de primeira. Criar → ajustar a folha; dirigir → ajustar a composicao;
               animar → ajustar o movimento. A iteracao conversacional e o motor do fluxo — e, como o
               ambiente lembra o contexto, cada ajuste preserva o que ja estava certo em vez de recomecar.</p>
 </div>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="3-5" data-inema-topic="modulo-3-5#topico-5" data-inema-track="3" id="topico-5">
+<section data-arckhe-module="3-5" data-arckhe-topic="modulo-3-5#topico-5" data-arckhe-track="3" id="topico-5">
 <div class="section-mark">
 <span class="where">Secao 5 de 5</span><span>·</span><span>Comparar</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Comparar saidas e escolher</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-5-t5-p1">Um diferencial pratico fecha a aula: voce pode
+<p class="lede" data-arckhe-block="m3-5-t5-p1">Um diferencial pratico fecha a aula: voce pode
               <strong>comparar saidas</strong> de modelos diferentes — por exemplo, Kling versus Ray (3.14)
               — e escolher a que melhor serve a sua visao.<span class="sidenote-ref">5</span> Isso devolve, em
               nivel de plano, a logica de roteamento do Modulo 3.1: a ferramenta certa nao e a “melhor”
               em abstrato, e a que entrega o que <em>esta</em> cena precisa. Um modelo pode dar um movimento mais
               fluido; o outro, uma textura mais crivel. Voce julga pelo resultado, nao pela marca.</p>
-<p data-inema-block="m3-5-t5-p2">Esse habito de comparar e escolher e o que conecta a Luma e o Runway
+<p data-arckhe-block="m3-5-t5-p2">Esse habito de comparar e escolher e o que conecta a Luma e o Runway
               dentro do pipeline. O Runway, como vimos no mapa, traz <em>controle preciso, edicao de movimento e
               fluxos no estilo VFX</em> — e brilha justamente onde voce precisa ajustar um detalhe de
               movimento com mais mao. A Luma traz o ambiente conversacional e o movimento atmosferico. Usadas juntas,
@@ -537,14 +539,14 @@ high energy, realistic motion."
               entre elas — e entre as saidas que cada uma produz — e a ultima decisao de direcao antes
               da montagem.</p>
 <h3 class="sub">O fim da oficina — e o que vem depois</h3>
-<p data-inema-block="m3-5-t5-p3">A tarefa da fonte e o resumo do fluxo: faca tres coisas com o
-              assistente — crie a ficha do personagem, gere um plano cinematografico e anime o plano. E o
+<p data-arckhe-block="m3-5-t5-p3">A tarefa da fonte e o resumo do fluxo: faca tres coisas com o
+              assistente — crie a ficha do personagem, gere um plano carckhetografico e anime o plano. E o
               pipeline inteiro da trilha, em miniatura, dentro de um ambiente conversacional. Guarde o modulo em uma
               frase: <em>na Luma voce nao escreve comandos — dirige um parceiro que lembra o contexto, e
               compara saidas para escolher a que serve a cena.</em> Com isso encerramos a oficina da Trilha 3: voce
               ja sabe construir a cena, dar movimento, dirigir a camera e refinar conversando. A proxima trilha
               aprofunda a <strong>linguagem de camera</strong> — a gramatica que transforma esses fluxos em
-              cinema de verdade.</p>
+              carckhe de verdade.</p>
 </div>
 <!-- figura 5: comparar e escolher -->
 <figure class="figure">
@@ -576,7 +578,7 @@ high energy, realistic motion."
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m3-5-t5-p4">Repare no arco que se fecha: a Trilha 3 abriu com o mapa —
+<p data-arckhe-block="m3-5-t5-p4">Repare no arco que se fecha: a Trilha 3 abriu com o mapa —
               imagem, movimento, refino, montagem — e termina exatamente no ponto em que o refino entrega o
               plano escolhido para a montagem. Voce percorreu a oficina inteira: Freepik construiu, Seedance moveu,
               Kling dirigiu a camera, Luma e Runway refinaram. O que sustentou tudo, do primeiro modulo ao ultimo,
@@ -618,28 +620,28 @@ high energy, realistic motion."
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:3-5">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:3-5">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 3</div>
-<div class="v" data-inema-meter="trilha:3">
-<span data-inema-meter-frac=""><strong>0</strong> de 24</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:3">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 24</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -648,7 +650,7 @@ high energy, realistic motion."
 <div class="nextup">
 <div class="txt">
 <div class="k">Continuar — proxima trilha</div>
-<div class="t">Modulo 4.1 — Cinematografia (Linguagem de Camera)</div>
+<div class="t">Modulo 4.1 — Carckhetografia (Linguagem de Camera)</div>
 </div>
 <a class="go" href="../trilha4/modulo-4-1.html">Proximo →</a>
 </div>
@@ -656,10 +658,10 @@ high energy, realistic motion."
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-3-5#topico-1"></aside>
+<aside data-arckhe-rail="modulo-3-5#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
-<b>Uni-1.</b> O modelo da Luma que faz dela um <i>ambiente de cinema</i>, nao um gerador. Voce age como
+<b>Uni-1.</b> O modelo da Luma que faz dela um <i>ambiente de carckhe</i>, nao um gerador. Voce age como
           diretor, nao como engenheiro de prompt.
         </aside>
 <aside class="sidenote" data-kind="definicao">
@@ -669,11 +671,11 @@ high energy, realistic motion."
         </aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fonte</div>
-          Licao 10 do bloco AI Cinema Workflow — “Luma and Runway Integration”. A virada: <i>voce
+          Licao 10 do bloco AI Carckhe Workflow — “Luma and Runway Integration”. A virada: <i>voce
           nao escreve comandos — voce fala, descreve e dirige</i>.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-3-5#topico-2"></aside>
+<aside data-arckhe-rail="modulo-3-5#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Dirigir conversando.</b> Falar natural faz a IA entender intencao (nao so palavras-chave), lembrar o
@@ -685,7 +687,7 @@ high energy, realistic motion."
           acao e sensacao. O refino vira conversa sobre o material que voce ja tem.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-3-5#topico-3"></aside>
+<aside data-arckhe-rail="modulo-3-5#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Ficha de personagem.</b> Vistas frente/lado/costas com o mesmo rosto, figurino e proporcoes. Trava a
@@ -697,7 +699,7 @@ high energy, realistic motion."
           personagem generico, sem replicar pessoa real.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-3-5#topico-4"></aside>
+<aside data-arckhe-rail="modulo-3-5#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Criar, dirigir, animar.</b> As tres etapas do fluxo — o arco do pipeline (imagem → direcao
@@ -709,7 +711,7 @@ high energy, realistic motion."
           animar, descreva o movimento e ajuste por conversa (“deixe o salto mais realista”).
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-3-5#topico-5"></aside>
+<aside data-arckhe-rail="modulo-3-5#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Comparar saidas.</b> Gerar a mesma direcao em modelos diferentes (Kling x Ray) e escolher pelo
@@ -725,7 +727,7 @@ high energy, realistic motion."
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 3.5 — folio xiii</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -735,8 +737,8 @@ high energy, realistic motion."
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

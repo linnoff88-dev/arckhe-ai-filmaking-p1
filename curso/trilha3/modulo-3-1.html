@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha3/modulo-3-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha3/modulo-3-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha3/modulo-3-1.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha3/modulo-3-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha3/modulo-3-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha3/modulo-3-1.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:3-1"><span data-inema-meter-frac=""><strong>0</strong> de 4</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:3-1"><span data-arckhe-meter-frac=""><strong>0</strong> de 4</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -172,14 +174,14 @@
 <nav aria-label="Onde voce esta" class="wayfind">
 <span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
 <span class="sep">·</span>
-<span>Trilha <b>3</b> Workflow de Cinema com IA</span>
+<span>Trilha <b>3</b> Workflow de Carckhe com IA</span>
 <span class="sep">·</span>
 <span>Modulo <b>3.1</b> / 5</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 4</span>
+<span data-arckhe-section-counter="">Secao 1 de 4</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -189,7 +191,7 @@
 <!-- ============================= COLUNA DE LEITURA ============================= -->
 <article class="reading" id="reading">
 <!-- abertura do modulo -->
-<p class="kicker">Modulo 3.1 · Trilha 3 · Workflow de Cinema com IA</p>
+<p class="kicker">Modulo 3.1 · Trilha 3 · Workflow de Carckhe com IA</p>
 <h1 class="module">O Pipeline de <em>Ferramentas</em> de IA</h1>
 <p class="deck">A qualidade de um video de IA nao e decidida pelo modelo — e decidida pelo quanto
           voce controla a atencao, a composicao e a continuidade. Antes de abrir qualquer ferramenta, monte o
@@ -203,44 +205,44 @@
 <section aria-label="O que voce vai entender" class="aims">
 <h2>O que voce vai entender</h2>
 <ul>
-<li>Por que a qualidade cinematografica <b>nao vem da ferramenta</b> — e vem do sistema de controle que voce constroi: atencao, composicao, continuidade.</li>
+<li>Por que a qualidade carckhetografica <b>nao vem da ferramenta</b> — e vem do sistema de controle que voce constroi: atencao, composicao, continuidade.</li>
 <li>O <b>mapa do pipeline</b>: imagem → movimento → refino → montagem — e qual ferramenta resolve melhor cada fase.</li>
-<li>A <b>ordem em que um prompt cinematografico</b> deve ser escrito, do tipo de plano ao controle de estilo — e por que essa ordem importa.</li>
+<li>A <b>ordem em que um prompt carckhetografico</b> deve ser escrito, do tipo de plano ao controle de estilo — e por que essa ordem importa.</li>
 <li>Um <b>criterio claro</b> de escolha: Freepik, Seedance, Kling, Luma, Runway — o que cada uma faz melhor.</li>
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — quatro movimentos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
 <a href="#topico-1"><span class="t">A qualidade e um sistema, nao um modelo</span></a></li>
 <li><span class="n">2</span><a href="#topico-2"><span class="t">O mapa: quatro fases do pipeline</span></a><span class="leader"></span></li>
-<li><span class="n">3</span><a href="#topico-3"><span class="t">A ordem do prompt cinematografico</span></a><span class="leader"></span></li>
+<li><span class="n">3</span><a href="#topico-3"><span class="t">A ordem do prompt carckhetografico</span></a><span class="leader"></span></li>
 <li><span class="n">4</span><a href="#topico-4"><span class="t">Qual ferramenta para qual trabalho</span></a><span class="leader"></span></li>
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="3-1" data-inema-topic="modulo-3-1#topico-1" data-inema-track="3" id="topico-1">
+<section data-arckhe-module="3-1" data-arckhe-topic="modulo-3-1#topico-1" data-arckhe-track="3" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 4</span><span>·</span><span>O sistema</span>
 </div>
 <h2 class="head"><span class="num">1.</span>A qualidade e um sistema, nao um modelo</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m3-1-t1-p1">Existe uma crenca comum de que basta um modelo
-              melhor para o video ficar cinematografico. Nao e assim. A qualidade de um video gerado por IA
+<p class="lede dropcap" data-arckhe-block="m3-1-t1-p1">Existe uma crenca comum de que basta um modelo
+              melhor para o video ficar carckhetografico. Nao e assim. A qualidade de um video gerado por IA
               <em>nao</em> e definida pelo modelo sozinho — ela e definida por <span class="sidenote-ref">1</span>tres
               coisas sob o seu controle: o quanto voce guia <strong>onde o espectador olha</strong> dentro de um
               unico quadro, o quao claramente sua <strong>composicao cria significado</strong> emocional, e o quao
               naturalmente um plano <strong>se conecta</strong> ao seguinte na montagem. A IA nao e o que torna o
-              filme cinematografico por si so. E o sistema de producao que voce, como criador, aprende a dirigir.</p>
-<p data-inema-block="m3-1-t1-p2">Isso reorganiza a forma de trabalhar. Em vez de pular de ferramenta em
+              filme carckhetografico por si so. E o sistema de producao que voce, como criador, aprende a dirigir.</p>
+<p data-arckhe-block="m3-1-t1-p2">Isso reorganiza a forma de trabalhar. Em vez de pular de ferramenta em
               ferramenta torcendo para uma delas “acertar”, voce monta um fluxo onde cada fase tem um
               proposito e cada decisao pode ser justificada. O quadro dirige a atencao; a composicao cria
               significado; a edicao constroi o ritmo; a IA <em>apoia</em> o processo. A frase que fecha o modulo na
-              fonte e direta: <strong>a IA nao deixa seu video cinematografico — voce deixa.</strong></p>
+              fonte e direta: <strong>a IA nao deixa seu video carckhetografico — voce deixa.</strong></p>
 <h3 class="sub">As perguntas que governam cada quadro</h3>
-<p data-inema-block="m3-1-t1-p3">Dois controles aparecem antes de qualquer outro. O primeiro e a
+<p data-arckhe-block="m3-1-t1-p3">Dois controles aparecem antes de qualquer outro. O primeiro e a
               <em>ancora de atencao</em>: todo quadro forte comunica sua prioridade no mesmo instante — o
               espectador nao deve <em>procurar</em> o assunto, deve entende-lo de imediato. O segundo e o
               <em>espaco negativo</em>: espaco vazio nao e erro, e estrutura emocional. Mais espaco sugere
@@ -251,7 +253,7 @@
 <!-- figura 1: modelo x sistema -->
 <figure class="figure">
 <figcaption><span class="fig-n">Fig. 1</span> · A qualidade nasce do <b>controle</b>, nao do modelo</figcaption>
-<svg aria-label="Diagrama: a esquerda, um modelo de IA sozinho gera saida instavel; a direita, o mesmo modelo cercado por atencao, composicao e continuidade gera resultado cinematografico." class="diagram" role="img" viewbox="0 0 720 210">
+<svg aria-label="Diagrama: a esquerda, um modelo de IA sozinho gera saida instavel; a direita, o mesmo modelo cercado por atencao, composicao e continuidade gera resultado carckhetografico." class="diagram" role="img" viewbox="0 0 720 210">
 <defs>
 <pattern height="6" id="hatch-3-1" patterntransform="rotate(45)" patternunits="userSpaceOnUse" width="6">
 <line class="accent-stroke" opacity="0.16" stroke-width="2.4" x1="0" x2="0" y1="0" y2="6"></line>
@@ -293,28 +295,28 @@
 </div>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="3-1" data-inema-topic="modulo-3-1#topico-2" data-inema-track="3" id="topico-2">
+<section data-arckhe-module="3-1" data-arckhe-topic="modulo-3-1#topico-2" data-arckhe-track="3" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 4</span><span>·</span><span>O mapa</span>
 </div>
 <h2 class="head"><span class="num">2.</span>O mapa: quatro fases do pipeline</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-1-t2-p1">Um filme de IA atravessa quatro fases, na ordem, e cada
+<p class="lede" data-arckhe-block="m3-1-t2-p1">Um filme de IA atravessa quatro fases, na ordem, e cada
               uma tem uma pergunta propria. <strong>Imagem:</strong> qual e o quadro? — aqui se constroi a
               composicao, o personagem, o ambiente (Freepik, Midjourney). <strong>Movimento:</strong> como o quadro
               ganha vida? — aqui a fisica e o ritmo entram (Seedance, Kling). <strong>Refino:</strong> como
-              isso vira cinema de verdade? — movimento de camera realista, atmosfera, ajuste (Luma, Runway).
+              isso vira carckhe de verdade? — movimento de camera realista, atmosfera, ajuste (Luma, Runway).
               <strong>Montagem:</strong> como os planos viram uma cena? — a edicao que costura tudo. Pular uma
               fase, ou trata-las fora de ordem, e a origem da maioria dos resultados que “quase”
               funcionam.</p>
-<p data-inema-block="m3-1-t2-p2">A ordem nao e arbitraria: cada fase <em>entrega material</em> para a
+<p data-arckhe-block="m3-1-t2-p2">A ordem nao e arbitraria: cada fase <em>entrega material</em> para a
               seguinte. Sem uma imagem com composicao resolvida, nao ha o que animar com intencao — o
               movimento so amplia o que ja estava no quadro. Sem um movimento bem definido, o refino tenta consertar
               o que deveria ter nascido certo. E sem planos coerentes, a montagem nao tem como criar fluxo. Por isso
               esta trilha segue exatamente essa espinha: o Modulo 3.2 cobre a <em>imagem</em>, o 3.3 o
               <em>movimento</em>, o 3.4 a <em>camera</em>, o 3.5 o <em>refino</em>.</p>
 <h3 class="sub">O que cada fase preserva da anterior</h3>
-<p data-inema-block="m3-1-t2-p3">Pense no pipeline como uma esteira de decisoes que nao se perdem. A
+<p data-arckhe-block="m3-1-t2-p3">Pense no pipeline como uma esteira de decisoes que nao se perdem. A
               <em>emocao</em> escolhida na fase de imagem precisa sobreviver ao movimento; o <em>personagem</em>
               definido precisa permanecer o mesmo entre planos; a <em>paleta</em> precisa ser consistente do
               primeiro ao ultimo clipe. Continuidade nao e um detalhe da montagem — e uma obrigacao de cada
@@ -351,7 +353,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m3-1-t2-p4">Repare que a fase de <em>imagem</em> e a base larga: e onde a maior
+<p data-arckhe-block="m3-1-t2-p4">Repare que a fase de <em>imagem</em> e a base larga: e onde a maior
               parte das decisoes de direcao acontece, quando ainda e barato mudar. Quanto mais voce resolve cedo
               — composicao, ponto focal, escala, paleta — menos voce precisa pedir as fases seguintes
               para corrigir. O criador iniciante gasta tempo no refino tentando salvar uma imagem mal composta; o
@@ -359,20 +361,20 @@
 </div>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="3-1" data-inema-topic="modulo-3-1#topico-3" data-inema-track="3" id="topico-3">
+<section data-arckhe-module="3-1" data-arckhe-topic="modulo-3-1#topico-3" data-arckhe-track="3" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 4</span><span>·</span><span>O prompt</span>
 </div>
-<h2 class="head"><span class="num">3.</span>A ordem do prompt cinematografico</h2>
+<h2 class="head"><span class="num">3.</span>A ordem do prompt carckhetografico</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-1-t3-p1">O prompt e a sua ferramenta de controle — e a
-              confiabilidade cinematografica segue, quase sempre, uma <em>ordem</em>. Primeiro o que estrutura a
+<p class="lede" data-arckhe-block="m3-1-t3-p1">O prompt e a sua ferramenta de controle — e a
+              confiabilidade carckhetografica segue, quase sempre, uma <em>ordem</em>. Primeiro o que estrutura a
               cena, depois o que a tempera. A sequencia recomendada e: <strong>tipo de plano → acao →
               sujeito → ambiente → composicao → luz → cor → movimento de camera →
-              estilo → notas de controle.</strong> Comecar pela atmosfera (“cinematografico,
+              estilo → notas de controle.</strong> Comecar pela atmosfera (“carckhetografico,
               dramatico”) e deixar o sujeito para o fim e o erro classico: o gerador decora antes de saber o
               que esta mostrando.</p>
-<p data-inema-block="m3-1-t3-p2">Palavras-chave cinematograficas ajudam — mas so quando coladas a
+<p data-arckhe-block="m3-1-t3-p2">Palavras-chave carckhetograficas ajudam — mas so quando coladas a
               uma <em>ideia visual clara</em>. Termos como <em>film grain</em>, <em>rim light</em>,
               <em>silhouette</em>, <em>dramatic contrast</em>, <em>atmospheric haze</em>, <em>restrained
               palette</em>, <em>top light</em> ou <em>anamorphic feel</em> sao uteis quando <strong>servem a
@@ -381,9 +383,9 @@
 </div>
 <!-- prompt pronto: a ordem do prompt -->
 <div class="prose">
-<p data-inema-block="m3-1-t3-p3">Este e o esqueleto de prompt na ordem correta, pronto para preencher
+<p data-arckhe-block="m3-1-t3-p3">Este e o esqueleto de prompt na ordem correta, pronto para preencher
               em qualquer gerador de imagem ou video do pipeline:</p>
-<div class="codeblock"><span class="c"># Esqueleto de prompt cinematografico — preencha na ordem</span>
+<div class="codeblock"><span class="c"># Esqueleto de prompt carckhetografico — preencha na ordem</span>
 <span class="c"># (vale para Freepik / Midjourney na imagem; Seedance / Kling / Luma no video)</span>
 <span class="k">Shot type:</span> low-angle medium shot.
 <span class="k">Action:</span> a lone figure steps to the edge of a rooftop and stops.
@@ -420,11 +422,11 @@
 </svg>
 </figure>
 <details class="go-deeper">
-<summary><span class="chev">▸</span> Indo mais fundo: tres pilares de coerencia cinematografica
+<summary><span class="chev">▸</span> Indo mais fundo: tres pilares de coerencia carckhetografica
               <span class="opt">opcional</span></summary>
 <div class="inner">
 <p>Camada opcional. Util quando uma geracao fica “quase la” e voce nao sabe o que ajustar.</p>
-<p>A fonte aponta tres pilares que, juntos, criam coerencia cinematografica e evitam o aspecto
+<p>A fonte aponta tres pilares que, juntos, criam coerencia carckhetografica e evitam o aspecto
                 generico: <strong>sujeito isolado</strong> (um ponto focal claro, sem competicao), <strong>paleta
                 restrita</strong> (poucas cores, com intencao) e <strong>movimento de camera previsivel</strong>
                 (um crescimento lento e estavel que mantem o sujeito legivel o tempo todo). Quando um quadro nao
@@ -435,18 +437,18 @@
 </details>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="3-1" data-inema-topic="modulo-3-1#topico-4" data-inema-track="3" id="topico-4">
+<section data-arckhe-module="3-1" data-arckhe-topic="modulo-3-1#topico-4" data-arckhe-track="3" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 4</span><span>·</span><span>As ferramentas</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Qual ferramenta para qual trabalho</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-1-t4-p1">Com a composicao, o prompt e a edicao claros, sobra a
+<p class="lede" data-arckhe-block="m3-1-t4-p1">Com a composicao, o prompt e a edicao claros, sobra a
               pergunta pratica: <em>qual ferramenta e melhor para qual tarefa?</em> Nenhuma faz tudo bem — e
               tentar usar uma so para todas as fases e o que mais desperdica tempo. A escolha certa parte da
               <strong>fase do pipeline</strong>, nao da marca da moda.</p>
 <h3 class="sub">Freepik — a central de criacao</h3>
-<p data-inema-block="m3-1-t4-p2">O <em>Freepik</em> funciona melhor como um <strong>espaco central de
+<p data-arckhe-block="m3-1-t4-p2">O <em>Freepik</em> funciona melhor como um <strong>espaco central de
               criacao</strong>, nao como um modelo unico. Ele agrega varios geradores de terceiros num so ambiente
               — incluindo Kling, Seedance e Runway — alem dos modelos proprios. Na pratica, e util para
               comparar modelos de geracoes diferentes sem reconstruir o fluxo, gerar e colecionar referencias e arte
@@ -454,24 +456,24 @@
               edicao. Pense nele como o <em>banco de trabalho</em> onde voce troca de modelo conforme o
               plano.<span class="sidenote-ref">4</span></p>
 <h3 class="sub">Seedance, Kling, Luma, Runway — cada uma com uma forca</h3>
-<p data-inema-block="m3-1-t4-p3">As outras quatro dividem o trabalho por especialidade. O
+<p data-arckhe-block="m3-1-t4-p3">As outras quatro dividem o trabalho por especialidade. O
               <strong>Seedance</strong> brilha em <em>continuidade</em>: forte consistencia de personagem e narrativa
               de varios planos — ideal quando a cena tem sequencia. O <strong>Kling</strong> e eficaz em cenas
               de <em>dialogo</em>: mantem a identidade do personagem e sincroniza audio e video. A <strong>Luma</strong>
-              entrega <em>movimento realista</em>, comportamento de camera cinematografico e forte renderizacao
+              entrega <em>movimento realista</em>, comportamento de camera carckhetografico e forte renderizacao
               atmosferica. O <strong>Runway</strong> oferece <em>controle preciso</em>, edicao de movimento e fluxos
               de trabalho no estilo VFX. Saber disso e o que evita o erro de pedir dialogo a uma ferramenta de
               atmosfera, ou continuidade a uma ferramenta de controle pontual.</p>
 </div>
 <!-- prompt pronto: roteador de ferramenta -->
 <div class="prose">
-<p data-inema-block="m3-1-t4-p4">Use este cartao de decisao como referencia rapida ao montar um
+<p data-arckhe-block="m3-1-t4-p4">Use este cartao de decisao como referencia rapida ao montar um
               projeto — ele mapeia a necessidade a ferramenta:</p>
 <div class="codeblock"><span class="c"># Roteador de ferramenta — escolha pela necessidade, nao pela marca</span>
 <span class="k">Need: central workspace, compare models, assets</span> → Freepik
 <span class="k">Need: multi-shot continuity, character consistency</span> → Seedance
 <span class="k">Need: dialogue scenes, audio + video sync, identity</span> → Kling
-<span class="k">Need: realistic motion, cinematic camera, atmosphere</span> → Luma
+<span class="k">Need: realistic motion, carckhetic camera, atmosphere</span> → Luma
 <span class="k">Need: precise control, motion editing, VFX-style</span> → Runway
 <span class="c"># regra-mae: a fase do pipeline decide a ferramenta; o modelo nao decide a qualidade — voce decide.</span></div>
 </div>
@@ -510,11 +512,11 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m3-1-t4-p5">Antes de fechar qualquer video, vale passar pela checagem da fonte:
+<p data-arckhe-block="m3-1-t4-p5">Antes de fechar qualquer video, vale passar pela checagem da fonte:
               o assunto principal fica claro em um segundo? a composicao e intencional? o espaco foi usado
               corretamente? a paleta e consistente? o movimento parece natural? os planos se conectam suavemente?
               a ferramenta certa foi usada em cada tarefa? Guarde o modulo em uma frase: <em>a qualidade
-              cinematografica e um sistema — quadro, composicao, montagem — e a IA apenas o apoia.</em>
+              carckhetografica e um sistema — quadro, composicao, montagem — e a IA apenas o apoia.</em>
               As proximas aulas descem em cada fase, comecando pela construcao da cena no Freepik.</p>
 </div>
 </section>
@@ -532,10 +534,10 @@
 <summary><span class="qn">02</span><span>Quais sao as quatro fases do pipeline, na ordem?</span><span class="reveal">Revelar</span></summary>
 <div class="ans"><p><em>Imagem → movimento → refino → montagem.</em> Cada fase entrega
               material para a seguinte: a imagem resolve a composicao, o movimento da vida, o refino aproxima do
-              cinema e a montagem cria o fluxo. A emocao, o personagem e a paleta atravessam todas.</p></div>
+              carckhe e a montagem cria o fluxo. A emocao, o personagem e a paleta atravessam todas.</p></div>
 </details>
 <details class="q-item">
-<summary><span class="qn">03</span><span>Por que comecar o prompt pela atmosfera (“cinematografico”) e um erro?</span><span class="reveal">Revelar</span></summary>
+<summary><span class="qn">03</span><span>Por que comecar o prompt pela atmosfera (“carckhetografico”) e um erro?</span><span class="reveal">Revelar</span></summary>
 <div class="ans"><p>Porque o gerador <em>decora antes de saber o que mostra</em>. A ordem confiavel vai
               da estrutura ao tempero: tipo de plano, acao, sujeito e ambiente primeiro; composicao, luz e cor
               depois; camera, estilo e notas por ultimo. Adjetivo so vale colado a uma ideia visual clara.</p></div>
@@ -551,28 +553,28 @@
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:3-1">
-<span data-inema-meter-frac=""><strong>0</strong> de 4</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:3-1">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 4</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 3</div>
-<div class="v" data-inema-meter="trilha:3">
-<span data-inema-meter-frac=""><strong>0</strong> de 24</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:3">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 24</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -589,7 +591,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-3-1#topico-1"></aside>
+<aside data-arckhe-rail="modulo-3-1#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Ancora de atencao.</b> O ponto que o quadro comunica de imediato como prioridade. O espectador nao
@@ -603,10 +605,10 @@
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fonte</div>
           Modulo 2 do programa <i>AI Filmmaking</i> — “AI Tools Pipeline”. A tese: <i>a IA nao
-          deixa seu video cinematografico — voce deixa</i>.
+          deixa seu video carckhetografico — voce deixa</i>.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-3-1#topico-2"></aside>
+<aside data-arckhe-rail="modulo-3-1#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Fase do pipeline.</b> Um estagio com pergunta propria — imagem, movimento, refino, montagem.
@@ -618,7 +620,7 @@
           serve para o que ele faz bem — nao para salvar quadro mal composto.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-3-1#topico-3"></aside>
+<aside data-arckhe-rail="modulo-3-1#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Ordem do prompt.</b> Tipo de plano → acao → sujeito → ambiente → composicao →
@@ -630,7 +632,7 @@
           nao convence, foi um deles que cedeu — conserte o pilar, nao acrescente adjetivo.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-3-1#topico-4"></aside>
+<aside data-arckhe-rail="modulo-3-1#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Freepik como banco de trabalho.</b> Nao um modelo unico, mas um espaco que agrega Kling, Seedance,
@@ -646,7 +648,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 3.1 — folio ix</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -656,8 +658,8 @@
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

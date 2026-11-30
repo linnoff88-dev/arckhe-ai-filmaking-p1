@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha4/modulo-4-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha4/modulo-4-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha4/modulo-4-3.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha4/modulo-4-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha4/modulo-4-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha4/modulo-4-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha4/modulo-4-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha4/modulo-4-3.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha4/modulo-4-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha4/modulo-4-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:4-3"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:4-3"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Modulo <b>4.3</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 5</span>
+<span data-arckhe-section-counter="">Secao 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -214,7 +216,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — cinco movimentos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -226,26 +228,26 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="4-3" data-inema-topic="modulo-4-3#topico-1" data-inema-track="4" id="topico-1">
+<section data-arckhe-module="4-3" data-arckhe-topic="modulo-4-3#topico-1" data-arckhe-track="4" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 5</span><span>·</span><span>Principio</span>
 </div>
 <h2 class="head"><span class="num">1.</span>Distancia e uma decisao emocional</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m4-3-t1-p1">No cinema, a distancia entre a camera e o sujeito
+<p class="lede dropcap" data-arckhe-block="m4-3-t1-p1">No carckhe, a distancia entre a camera e o sujeito
               nunca e um detalhe tecnico — e uma <em>decisao emocional</em>.<span class="sidenote-ref">1</span>
               Quando voce se aproxima, entra no mundo interior do personagem; quando se afasta, mostra o lugar dele
               no universo. O mesmo ator, a mesma fala, a mesma posicao: mudar o tamanho do plano muda o
               significado. E essa a primeira coisa a internalizar — o enquadramento nao registra a cena,
               ele a <em>interpreta</em>.</p>
-<p data-inema-block="m4-3-t1-p2">Para nao se perder na lista de nomes que vem a seguir, guarde a
+<p data-arckhe-block="m4-3-t1-p2">Para nao se perder na lista de nomes que vem a seguir, guarde a
               pergunta que cada plano responde. <strong>Planos amplos respondem “onde estamos?”</strong>
               — geografia, clima, escala. <strong>Planos fechados respondem “como se sente?”</strong>
               — reacao, decisao, emocao. E o <strong>extreme close-up revela um detalhe que pode mudar a
               historia</strong> — um dedo, uma chave, uma lagrima. Toda a escala de planos vive entre esses
               dois polos: o contexto e a emocao.</p>
 <h3 class="sub">O que o tamanho do plano controla</h3>
-<p data-inema-block="m4-3-t1-p3">Tres coisas estao em jogo a cada escolha. A primeira e
+<p data-arckhe-block="m4-3-t1-p3">Tres coisas estao em jogo a cada escolha. A primeira e
               <em>contexto versus emocao</em>, que voce ja viu. A segunda e o <em>ritmo</em>: alternar planos
               amplos e fechados cria energia; ficar em planos medios cria calma. A terceira e a <em>atencao</em> —
               e aqui esta a regra mais reveladora: quanto mais fechado o plano, <strong>menos o publico consegue
@@ -312,23 +314,23 @@
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="4-3" data-inema-topic="modulo-4-3#topico-2" data-inema-track="4" id="topico-2">
+<section data-arckhe-module="4-3" data-arckhe-topic="modulo-4-3#topico-2" data-arckhe-track="4" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 5</span><span>·</span><span>O amplo</span>
 </div>
 <h2 class="head"><span class="num">2.</span>O lado amplo: estabelecer, isolar, contextualizar</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-3-t2-p1">Comece pela ponta larga da escala, onde o mundo fala mais
+<p class="lede" data-arckhe-block="m4-3-t2-p1">Comece pela ponta larga da escala, onde o mundo fala mais
               alto que o rosto. Tres planos vivem aqui, e cada um faz um trabalho distinto, embora pareçam
               parecidos a primeira vista.</p>
 <h3 class="sub">Establishing shot — a primeira pagina do capitulo</h3>
-<p data-inema-block="m4-3-t2-p2">O <strong>establishing shot</strong> (plano de estabelecimento),
+<p data-arckhe-block="m4-3-t2-p2">O <strong>establishing shot</strong> (plano de estabelecimento),
               geralmente um plano geral extremo ou aereo, e a primeira pagina de um capitulo: diz ao publico
               “estamos em algo novo”. Mostra a geografia, o clima, a hora do dia e a escala do mundo.
               Sem ele, o espectador se sente perdido; com ele, relaxa e confia na narrativa. Use-o na abertura de
               uma cena ou ao mudar de locacao — seu efeito emocional e deslumbramento e solidao.</p>
 <h3 class="sub">Wide shot — a escala do sujeito</h3>
-<p data-inema-block="m4-3-t2-p3">Diferente do establishing, que e sobre <em>lugar</em>, o
+<p data-arckhe-block="m4-3-t2-p3">Diferente do establishing, que e sobre <em>lugar</em>, o
               <strong>wide shot</strong> (plano geral) e sobre <em>escala</em>: o quao grande ou pequeno o sujeito
               e em relacao ao que o cerca. Ele faz o publico sentir isolamento, vulnerabilidade ou poder
               avassalador. Posicione a camera no chao, em angulo baixo — uma nave que ocupa quase todo o
@@ -336,7 +338,7 @@
               esse e o plano: um personagem solitario contra montanhas, um monstro emergindo, uma figura diante da
               tempestade.</p>
 <h3 class="sub">Medium wide / cowboy — a ponte para o personagem</h3>
-<p data-inema-block="m4-3-t2-p4">O <strong>medium wide shot</strong>, tambem chamado de
+<p data-arckhe-block="m4-3-t2-p4">O <strong>medium wide shot</strong>, tambem chamado de
               <span class="dfn"><details class="dfn"><summary>cowboy shot</summary><span class="body"><b>Cowboy shot</b> e um plano que corta a figura na altura das coxas. O nome vem dos faroestes: enquadrava-se ali para mostrar o coldre e a arma na cintura, alem do rosto. E a distancia da prontidao e da postura.</span></details></span>,
               e a ponte entre o ambiente e o personagem. Vemos o suficiente do fundo para entender o contexto, mas
               a linguagem corporal — postura, movimento, atitude — vira o foco. E o plano da acao com
@@ -374,24 +376,24 @@
 </figure>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="4-3" data-inema-topic="modulo-4-3#topico-3" data-inema-track="4" id="topico-3">
+<section data-arckhe-module="4-3" data-arckhe-topic="modulo-4-3#topico-3" data-arckhe-track="4" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 5</span><span>·</span><span>O fechado</span>
 </div>
 <h2 class="head"><span class="num">3.</span>O lado fechado: medio, close, extreme close</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-3-t3-p1">Agora atravesse para a outra ponta, onde o rosto fala mais
+<p class="lede" data-arckhe-block="m4-3-t3-p1">Agora atravesse para a outra ponta, onde o rosto fala mais
               alto que o mundo. Conforme a camera se aproxima, o espectador perde a saida: cada passo a frente e
               menos liberdade para o olho e mais intimidade com o personagem.</p>
 <h3 class="sub">Medium shot — o plano neutro e realista</h3>
-<p data-inema-block="m4-3-t3-p2">O <strong>medium shot</strong> (plano medio), em geral da cintura para
+<p data-arckhe-block="m4-3-t3-p2">O <strong>medium shot</strong> (plano medio), em geral da cintura para
               cima, e o quadro mais neutro e realista — imita como vemos as pessoas no dia a dia. Perto o
               bastante para ler expressao facial, longe o bastante para ainda ver linguagem corporal. Ele nao
               manipula o publico; apresenta o personagem como ele e, em movimento. E o cavalo de batalha do
               dialogo realista — e a regra pratica diz: se voce esta perdido, comece com um medium shot. Ele
               raramente falha.</p>
 <h3 class="sub">Medium close-up e close-up — entrando no espaco pessoal</h3>
-<p data-inema-block="m4-3-t3-p3">O <strong>medium close-up</strong> (do peito para cima) entra no
+<p data-arckhe-block="m4-3-t3-p3">O <strong>medium close-up</strong> (do peito para cima) entra no
               espaco pessoal: o rosto domina, mas ainda vemos ombros e alguns gestos. E perfeito para reacoes
               emocionais — surpresa, medo, deslumbramento — sem a intensidade total de um close. E o
               plano da intimidade <em>antes</em> do mergulho final. Ja o <strong>close-up</strong> (ombros e
@@ -399,7 +401,7 @@
               contagiante e um aceno vira saudacao a distancia. E a ferramenta mais forte para o momento decisivo —
               alegria, medo, a decisao que muda uma vida.</p>
 <h3 class="sub">Extreme close-up — um detalhe que vira monumento</h3>
-<p data-inema-block="m4-3-t3-p4">O <strong>extreme close-up</strong> isola um detalhe minusculo e o
+<p data-arckhe-block="m4-3-t3-p4">O <strong>extreme close-up</strong> isola um detalhe minusculo e o
               torna monumental. Um olho vira um espelho vivo, refletindo nao so a luz, mas o mundo inteiro —
               imagine a cornea de Ella refletindo dunas e naves alienigenas, deformadas pela curvatura do olho. E
               o plano do primeiro contato, da pista que muda a historia, do climax. Combina-se lindamente com um
@@ -407,7 +409,7 @@
               empurrando o publico da observacao para a imersao. Seu efeito e suspense e espanto.<span class="sidenote-ref">2</span></p>
 <div class="codeblock"><span class="c"># Extreme close-up — um detalhe vira o mundo inteiro</span>
 <span class="c"># a distancia mais intima da escala; combine com push-in lento e som</span>
-<span class="k">Format:</span> cinematic 16:9, macro lens, ultra-shallow depth, film grain.
+<span class="k">Format:</span> carckhetic 16:9, macro lens, ultra-shallow depth, film grain.
 <span class="k">Shot:</span> extreme close-up of a woman's eye, starting a few centimeters out, slowly pushing in until the iris fills the frame.
 <span class="k">Detail:</span> in the corneal reflection, a vast desert with dunes and several futuristic spacecraft, warped by the curve of the eye.
 <span class="k">Action:</span> the eye moves naturally — glances left, then right, then blinks softly.
@@ -457,25 +459,25 @@
 </details>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="4-3" data-inema-topic="modulo-4-3#topico-4" data-inema-track="4" id="topico-4">
+<section data-arckhe-module="4-3" data-arckhe-topic="modulo-4-3#topico-4" data-arckhe-track="4" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 5</span><span>·</span><span>As regras</span>
 </div>
 <h2 class="head"><span class="num">4.</span>A regra de ouro e a regra de decisao</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-3-t4-p1">Conhecer os planos nao basta; e preciso saber
+<p class="lede" data-arckhe-block="m4-3-t4-p1">Conhecer os planos nao basta; e preciso saber
               <em>encadea-los</em>. Aqui entra a regra de ouro, a que nunca falha: <strong>comece amplo para
               estabelecer o mundo, mova para o medio para a acao, depois feche para a emocao — e, no momento
               crucial, um extreme close-up sobre um detalhe.</strong><span class="sidenote-ref">3</span> E a
-              gramatica natural do cinema: do “onde estamos” ao “como ele ou ela se sente”.
+              gramatica natural do carckhe: do “onde estamos” ao “como ele ou ela se sente”.
               Comece amplo, termine perto.</p>
-<p data-inema-block="m4-3-t4-p2">A essa regra se soma uma disciplina: <strong>um plano, uma
+<p data-arckhe-block="m4-3-t4-p2">A essa regra se soma uma disciplina: <strong>um plano, uma
               emocao.</strong> Nao tente fazer tudo num unico quadro. Planos amplos dao contexto; closes dao
               emocao — respeite a funcao de cada um. Querer que um plano so estabeleca o mundo <em>e</em>
               entregue a lagrima e pedir que ele faça dois trabalhos opostos; o resultado nao faz nenhum dos dois
               bem. Atribua uma tarefa por plano, e a sequencia ganha clareza.</p>
 <h3 class="sub">A pergunta que escolhe o plano por voce</h3>
-<p data-inema-block="m4-3-t4-p3">Quando bater a duvida sobre qual plano usar, faca uma unica pergunta:
+<p data-arckhe-block="m4-3-t4-p3">Quando bater a duvida sobre qual plano usar, faca uma unica pergunta:
               <em>o que e mais importante agora — a localizacao e a acao, ou o rosto e a emocao?</em> Se o
               que importa e o espaco, a escala, o ambiente ou a acao, va de plano amplo (establishing, wide ou
               medium wide). Se o que importa e o rosto, a emocao, a decisao interna ou a reacao, va de plano
@@ -529,18 +531,18 @@
 </div>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="4-3" data-inema-topic="modulo-4-3#topico-5" data-inema-track="4" id="topico-5">
+<section data-arckhe-module="4-3" data-arckhe-topic="modulo-4-3#topico-5" data-arckhe-track="4" id="topico-5">
 <div class="section-mark">
 <span class="where">Secao 5 de 5</span><span>·</span><span>Continuidade</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Eyeline e a regra dos 180 graus</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-3-t5-p1">Escolher bons planos nao adianta se, ao corta-los juntos,
+<p class="lede" data-arckhe-block="m4-3-t5-p1">Escolher bons planos nao adianta se, ao corta-los juntos,
               o espectador se perde no espaco. Duas regras de continuidade guardam essa coerencia — e ambas
               importam ainda mais com IA, porque o gerador nao tem nocao de geografia e precisa que voce a
               imponha. A primeira e a <span class="dfn"><details class="dfn"><summary>linha de olhar</summary><span class="body"><b>Linha de olhar</b> (eyeline) e a direcao para onde um personagem olha. Se ele olha para fora do quadro a direita, o que ele ve deve estar a esquerda no plano seguinte — assim os dois planos “se olham” e o publico entende que estao no mesmo espaco.</span></details></span>:
               a direcao para onde o personagem olha.</p>
-<p data-inema-block="m4-3-t5-p2">A regra do <em>eyeline</em> e intuitiva quando dita em voz alta: se um
+<p data-arckhe-block="m4-3-t5-p2">A regra do <em>eyeline</em> e intuitiva quando dita em voz alta: se um
               personagem olha para a direita, fora do quadro, o objeto ou a pessoa que ele observa deve aparecer a
               esquerda no plano seguinte — como se os dois planos se olhassem. Quando o eyeline bate, o
               cerebro costura os dois quadros num espaco unico, mesmo que tenham sido gerados separadamente.
@@ -548,14 +550,14 @@
               desorienta. Em prompts de IA, dizer explicitamente “ela olha para fora do quadro, a
               direita” e “ele entra pela esquerda, retribuindo o olhar” salva a continuidade.</p>
 <h3 class="sub">A regra dos 180 graus — uma linha imaginaria</h3>
-<p data-inema-block="m4-3-t5-p3">A <strong>regra dos 180°</strong> e a irma geografica do eyeline.
+<p data-arckhe-block="m4-3-t5-p3">A <strong>regra dos 180°</strong> e a irma geografica do eyeline.
               Imagine uma linha invisivel ligando dois personagens em cena; a camera deve permanecer sempre do
               <em>mesmo lado</em> dessa linha. Enquanto ela respeita esse semicirculo, as posicoes se mantem
               coerentes: quem estava a esquerda continua a esquerda, quem estava a direita continua a direita.
               Se a camera <em>cruza a linha</em>, as posicoes se invertem de um corte para o outro, e o publico
               sente — sem saber por que — que algo ficou errado, como se os personagens tivessem
               trocado de lugar magicamente.<span class="sidenote-ref">4</span></p>
-<p data-inema-block="m4-3-t5-p4">Guarde a aula numa frase: <em>a distancia escolhe a emocao, e a
+<p data-arckhe-block="m4-3-t5-p4">Guarde a aula numa frase: <em>a distancia escolhe a emocao, e a
               continuidade — eyeline e 180° — mantem o espaco crivel.</em> Voce ja tem, agora, os
               tres verbos da linguagem de camera: o que ela <strong>faz</strong> (movimento, 4.2), de que
               <strong>distancia</strong> observa (planos, esta aula) e como manter tudo coerente. A proxima e a
@@ -625,28 +627,28 @@
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:4-3">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:4-3">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 4</div>
-<div class="v" data-inema-meter="trilha:4">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:4">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -655,7 +657,7 @@
 <div class="nextup">
 <div class="txt">
 <div class="k">Continuar</div>
-<div class="t">Modulo 4.4 — Video Cinematografico no Seedance 2</div>
+<div class="t">Modulo 4.4 — Video Carckhetografico no Seedance 2</div>
 </div>
 <a class="go" href="modulo-4-4.html">Proximo →</a>
 </div>
@@ -663,7 +665,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-4-3#topico-1"></aside>
+<aside data-arckhe-rail="modulo-4-3#topico-1"></aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fonte</div>
           Lesson 12 — <i>Shot Sizes and Framing</i> (Block 4). A tese: <i>“Shot size is not just
@@ -675,7 +677,7 @@
           contexto ou emocao, ritmo, e atencao — quanto mais fechado, menos o olho escapa.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-4-3#topico-2"></aside>
+<aside data-arckhe-rail="modulo-4-3#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Establishing vs wide.</b> O establishing e sobre <i>lugar</i> (geografia, clima, escala do mundo);
@@ -687,7 +689,7 @@
           Sem humano no quadro, o proprio objeto vira o personagem — uma forca da natureza.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-4-3#topico-3"></aside>
+<aside data-arckhe-rail="modulo-4-3#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Medium shot.</b> Da cintura para cima, o plano mais neutro — imita como vemos pessoas no dia
@@ -699,7 +701,7 @@
           minusculo carrega o mundo inteiro. E onde o som (batimento que acelera) vira metade da emocao.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-4-3#topico-4"></aside>
+<aside data-arckhe-rail="modulo-4-3#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Um plano, uma emocao.</b> Cada plano faz um trabalho: amplo da contexto, close da emocao. Pedir os
@@ -712,7 +714,7 @@
           → extreme close.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-4-3#topico-5"></aside>
+<aside data-arckhe-rail="modulo-4-3#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Eyeline.</b> A direcao do olhar de um personagem. Se ele olha a direita, o que ve aparece a esquerda
@@ -728,7 +730,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 4.3 — folio iii</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -738,8 +740,8 @@
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

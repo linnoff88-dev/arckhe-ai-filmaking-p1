@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha6/modulo-6-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha6/modulo-6-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha6/modulo-6-3.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-6-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha6/modulo-6-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha6/modulo-6-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha6/modulo-6-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha6/modulo-6-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha6/modulo-6-3.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-6-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha6/modulo-6-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha6/modulo-6-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:6-3"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:6-3"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Modulo <b>6.3</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 5</span>
+<span data-arckhe-section-counter="">Secao 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -192,7 +194,7 @@
 <p class="kicker">Modulo 6.3 · Trilha 6 · Personagem e Atuacao</p>
 <h1 class="module">Close-ups e Planos <em>Emocionais</em></h1>
 <p class="deck">Um personagem pode chorar, a atuacao pode convencer, o dialogo pode soar emocional —
-          e a cena ainda parecer chapada. O motivo costuma ser um so: a camera nao apoia a emocao. No cinema, a
+          e a cena ainda parecer chapada. O motivo costuma ser um so: a camera nao apoia a emocao. No carckhe, a
           emocao nao e apenas atuada; ela e enquadrada.</p>
 <p class="read-meta">
 <span class="here">Lendo agora</span>
@@ -210,7 +212,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — cinco decisoes de camera</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -222,28 +224,28 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="6-3" data-inema-topic="modulo-6-3#topico-1" data-inema-track="6" id="topico-1">
+<section data-arckhe-module="6-3" data-arckhe-topic="modulo-6-3#topico-1" data-arckhe-track="6" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 5</span><span>·</span><span>O close</span>
 </div>
 <h2 class="head"><span class="num">1.</span>A emocao e enquadrada: o close</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m6-3-t1-p1">Muitos criadores acreditam que a emocao vem
+<p class="lede dropcap" data-arckhe-block="m6-3-t1-p1">Muitos criadores acreditam que a emocao vem
               apenas da atuacao. Na pratica, cenas emocionais falham com frequencia porque <strong>a camera nao
               apoia a emocao.</strong> Um personagem chora, a atuacao convence, o dialogo soa emocional — e
-              a cena, ainda assim, parece plana.<span class="sidenote-ref">1</span> Por que? Porque no cinema a
+              a cena, ainda assim, parece plana.<span class="sidenote-ref">1</span> Por que? Porque no carckhe a
               emocao nao e <em>so</em> atuada: ela e <em>enquadrada</em>. A distancia cria intimidade, a
               composicao cria isolamento, o movimento cria pressao, a perspectiva forma a experiencia. A camera
               nao grava a emocao — ela <em>traduz</em> a emocao. O publico nao deveria apenas <em>ver</em>
               a emocao; deveria <em>senti-la</em>.</p>
-<p data-inema-block="m6-3-t1-p2">O primeiro mecanismo e o <span class="dfn"><details class="dfn"><summary>close-up emocional</summary><span class="body"><b>Close-up emocional</b>: o enquadramento fechado no rosto que torna visiveis detalhes minimos — respiracao, piscar, hesitacao, micro-movimento do olhar. Quanto mais perto, mais o publico sente.</span></details></span>.
+<p data-arckhe-block="m6-3-t1-p2">O primeiro mecanismo e o <span class="dfn"><details class="dfn"><summary>close-up emocional</summary><span class="body"><b>Close-up emocional</b>: o enquadramento fechado no rosto que torna visiveis detalhes minimos — respiracao, piscar, hesitacao, micro-movimento do olhar. Quanto mais perto, mais o publico sente.</span></details></span>.
               Quase nada acontece: um personagem escuta, a respiracao muda um pouco, o foco do olhar desliza,
               aparece um piscar atrasado — e de repente a emocao se torna visivel. Detalhes pequenos viram
               emocao grande, porque o ser humano le emocao instintivamente pelo rosto, e os olhos, a respiracao e
               a hesitacao comunicam mais rapido do que o dialogo. A formula: <strong>detalhe igual a emocao.</strong>
               A ideia-chave: quanto mais perto chegamos, mais sentimos.</p>
 <h3 class="sub">Um exemplo: a mensagem que ela nunca envia</h3>
-<p data-inema-block="m6-3-t1-p3">Uma mulher rele uma mensagem que nunca enviou. Conforme a hesitacao
+<p data-arckhe-block="m6-3-t1-p3">Uma mulher rele uma mensagem que nunca enviou. Conforme a hesitacao
               cresce, a camera se aproxima, revelando a respiracao presa e o titubeio sutil. A mao quase aperta
               “enviar” — e desce. Fisicamente, quase nada muda. Emocionalmente, tudo muda.<span class="sidenote-ref">2</span>
               O close elimina a distracao e faz a emocao sutil <em>ser lida</em>: as vezes o rosto se torna a cena
@@ -298,24 +300,24 @@
 </figure>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="6-3" data-inema-topic="modulo-6-3#topico-2" data-inema-track="6" id="topico-2">
+<section data-arckhe-module="6-3" data-arckhe-topic="modulo-6-3#topico-2" data-arckhe-track="6" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 5</span><span>·</span><span>Espaco negativo</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Espaco negativo: o vazio como emocao</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-3-t2-p1">Se o close aproxima, o segundo mecanismo faz o oposto e
+<p class="lede" data-arckhe-block="m6-3-t2-p1">Se o close aproxima, o segundo mecanismo faz o oposto e
               chega no mesmo lugar: o <strong>espaco negativo</strong>. Um personagem fica sozinho dentro do
               quadro, encolhido por vazio. A sala parece grande demais, o silencio parece pesado demais. Nada
               dramatico acontece — mas a solidao se torna <em>visivel</em>. O vazio cria sentimento.</p>
-<p data-inema-block="m6-3-t2-p2">Por que funciona: reagimos instintivamente ao isolamento visual. O
+<p data-arckhe-block="m6-3-t2-p2">Por que funciona: reagimos instintivamente ao isolamento visual. O
               espaco vazio cria distancia emocional e reflete, em silencio, o estado interno do personagem. As
               vezes o ambiente diz mais do que o personagem.<span class="sidenote-ref">3</span> A formula:
               <strong>isolamento mais espaco igual a distancia emocional.</strong> O espaco vazio pode parecer
               emocao — e essa e a chave para entender que enquadrar nao e so escolher onde fica o rosto, mas
               quanto vazio o cerca.</p>
 <h3 class="sub">Um exemplo: o homem no estacionamento</h3>
-<p data-inema-block="m6-3-t2-p3">Um homem esta sozinho num estacionamento silencioso depois de uma
+<p data-arckhe-block="m6-3-t2-p3">Um homem esta sozinho num estacionamento silencioso depois de uma
               noticia dificil. Em vez de enquadra-lo fechado, a camera fica <em>aberta</em>. Ele quase nao se
               move, mas o quadro comunica em silencio: ele nunca se sentiu tao sozinho. Repare na decisao: o
               instinto pediria um close para “mostrar a emocao”, mas aqui o <em>amplo</em> e que conta
@@ -357,22 +359,22 @@
 </details>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="6-3" data-inema-topic="modulo-6-3#topico-3" data-inema-track="6" id="topico-3">
+<section data-arckhe-module="6-3" data-arckhe-topic="modulo-6-3#topico-3" data-arckhe-track="6" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 5</span><span>·</span><span>Push-in lento</span>
 </div>
 <h2 class="head"><span class="num">3.</span>O push-in lento: movimento vira pressao</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-3-t3-p1">O terceiro mecanismo e o <span class="dfn"><details class="dfn"><summary>push-in lento</summary><span class="body"><b>Push-in lento</b>: a aproximacao gradual da camera em direcao ao personagem, lenta o bastante para nao ser notada conscientemente, mas suficiente para aumentar a tensao emocional ao longo do plano.</span></details></span>:
+<p class="lede" data-arckhe-block="m6-3-t3-p1">O terceiro mecanismo e o <span class="dfn"><details class="dfn"><summary>push-in lento</summary><span class="body"><b>Push-in lento</b>: a aproximacao gradual da camera em direcao ao personagem, lenta o bastante para nao ser notada conscientemente, mas suficiente para aumentar a tensao emocional ao longo do plano.</span></details></span>:
               um movimento de camera quase imperceptivel que, em silencio, aumenta a pressao. O publico pode nao
               perceber o movimento de forma consciente — mas, emocionalmente, a tensao cresce. A formula:
               <strong>movimento lento igual a emocao crescente.</strong></p>
-<p data-inema-block="m6-3-t3-p2">Um exemplo: uma mulher ouve alguem dizer que esta indo embora “por
+<p data-arckhe-block="m6-3-t3-p2">Um exemplo: uma mulher ouve alguem dizer que esta indo embora “por
               bem”. No inicio, o quadro parece emocionalmente distante. Quando a realidade da frase a
               atinge, a camera <em>puxa</em> devagar para mais perto. A expressao dela mal muda — e, ainda
               assim, o peso emocional entra no quadro.<span class="sidenote-ref">4</span> O movimento faz o
               trabalho que o rosto contido nao precisa fazer: ele sublinha o instante em que algo muda por dentro.</p>
-<p data-inema-block="m6-3-t3-p3">A diferenca entre um push-in que funciona e um que distrai e a
+<p data-arckhe-block="m6-3-t3-p3">A diferenca entre um push-in que funciona e um que distrai e a
               <em>velocidade</em> e a <em>motivacao</em>: ele tem que ser lento o bastante para passar
               despercebido e comecar no momento emocional certo — tipicamente quando a realidade chega, nao
               antes. Para o gerador, isso vira instrucao precisa de camera; o prompt abaixo descreve a
@@ -389,24 +391,24 @@
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="6-3" data-inema-topic="modulo-6-3#topico-4" data-inema-track="6" id="topico-4">
+<section data-arckhe-module="6-3" data-arckhe-topic="modulo-6-3#topico-4" data-arckhe-track="6" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 5</span><span>·</span><span>Distancia</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Distancia de camera = distancia emocional</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-3-t4-p1">O quarto mecanismo e uma equacao que vale para toda cena
+<p class="lede" data-arckhe-block="m6-3-t4-p1">O quarto mecanismo e uma equacao que vale para toda cena
               de relacao: o enquadramento muda a relacao. Duas pessoas estao na mesma sala, mas emocionalmente
               distantes — planos amplos criam distancia; planos fechados criam intimidade. A mesma cena pode
               parecer calorosa, fragil, vulneravel ou desconectada, dependendo do enquadramento. Lemos o espaco
               fisico como espaco emocional: a distancia <em>dentro</em> do quadro vira a psicologia da relacao.<span class="sidenote-ref">5</span>
               A formula: <strong>enquadramento igual a relacao.</strong></p>
-<p data-inema-block="m6-3-t4-p2">Um exemplo: um casal senta em silencio depois de uma briga. Em vez de
+<p data-arckhe-block="m6-3-t4-p2">Um exemplo: um casal senta em silencio depois de uma briga. Em vez de
               junta-los num plano fechado, a camera os deixa <em>separados</em> dentro de uma composicao ampla.
               Ninguem fala — mas a relacao ja parece quebrada. A distancia entre os corpos no quadro conta a
               historia antes do dialogo. Distancia dentro do quadro e distancia dentro da emocao.</p>
 <h3 class="sub">O plano sobre o ombro: o publico dentro da relacao</h3>
-<p data-inema-block="m6-3-t4-p3">O mecanismo gemeo e a <span class="dfn"><details class="dfn"><summary>tensao sobre o ombro</summary><span class="body"><b>Plano sobre o ombro</b> (over-the-shoulder): enquadramento em que um ombro do personagem em primeiro plano emoldura o outro. Coloca o publico <i>dentro</i> da relacao, e faz as reacoes minimas pesarem mais.</span></details></span>:
+<p data-arckhe-block="m6-3-t4-p3">O mecanismo gemeo e a <span class="dfn"><details class="dfn"><summary>tensao sobre o ombro</summary><span class="body"><b>Plano sobre o ombro</b> (over-the-shoulder): enquadramento em que um ombro do personagem em primeiro plano emoldura o outro. Coloca o publico <i>dentro</i> da relacao, e faz as reacoes minimas pesarem mais.</span></details></span>:
               um personagem fala, o outro escuta, e a tensao se constroi em silencio entre eles. Um ombro bloqueia
               parcialmente o quadro, o contato de olhos parece fragil, o momento soa intimo ou irresolvido. O
               plano sobre o ombro coloca o publico <em>dentro</em> da relacao — e reacoes pequenas pesam
@@ -454,32 +456,32 @@
 </div>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="6-3" data-inema-topic="modulo-6-3#topico-5" data-inema-track="6" id="topico-5">
+<section data-arckhe-module="6-3" data-arckhe-topic="modulo-6-3#topico-5" data-arckhe-track="6" id="topico-5">
 <div class="section-mark">
 <span class="where">Secao 5 de 5</span><span>·</span><span>POV &amp; decisao</span>
 </div>
 <h2 class="head"><span class="num">5.</span>POV e quando aproximar</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-3-t5-p1">O quinto mecanismo e o <span class="dfn"><details class="dfn"><summary>POV</summary><span class="body"><b>POV</b> (point of view): o plano filmado a partir da perspectiva do personagem, como se o publico visse pelos olhos dele. Troca a observacao pela experiencia direta da emocao.</span></details></span>:
+<p class="lede" data-arckhe-block="m6-3-t5-p1">O quinto mecanismo e o <span class="dfn"><details class="dfn"><summary>POV</summary><span class="body"><b>POV</b> (point of view): o plano filmado a partir da perspectiva do personagem, como se o publico visse pelos olhos dele. Troca a observacao pela experiencia direta da emocao.</span></details></span>:
               o publico para de <em>assistir</em> a emocao e comeca a <em>experimenta-la</em>. Um personagem
               entra num quarto depois de uma noticia, e o mundo parece mais quieto, mais pesado, mais distante. A
               realidade, de repente, parece diferente. Em vez de observar o personagem, o publico vive a emocao
               pela perspectiva dele — o medo fica mais perto, a solidao mais pessoal. A formula:
               <strong>visao subjetiva igual a imersao emocional.</strong> A perspectiva cria empatia.</p>
-<p data-inema-block="m6-3-t5-p2">Um exemplo: um homem entra num apartamento vazio depois de um
+<p data-arckhe-block="m6-3-t5-p2">Um exemplo: um homem entra num apartamento vazio depois de um
               rompimento; a cena comeca pela perspectiva dele, e objetos familiares parecem emocionalmente
               diferentes. Nada de dramatico muda — mas, emocionalmente, tudo parece vazio. O POV e a forma
               mais direta de transferir um estado interno: o publico nao deduz o que o personagem sente, ele
               <em>sente junto</em>.</p>
 <h3 class="sub">O close como decisao, nao como reflexo</h3>
-<p data-inema-block="m6-3-t5-p3">Reunindo os cinco mecanismos — close, espaco negativo, push-in,
+<p data-arckhe-block="m6-3-t5-p3">Reunindo os cinco mecanismos — close, espaco negativo, push-in,
               distancia, POV — a licao maior nao e “use close-ups”, e <em>decida</em> a cada
               plano qual a emocao e que camera a serve. Aproximar e uma escolha cara: quando voce vai ao close,
               elimina o mundo e diz ao publico “more aqui, neste detalhe”. Faca isso quando a emocao
               for interna e couber num rosto. Quando a emocao for solidao, afaste; quando for tensao entre dois,
               va para o sobre-o-ombro; quando quiser que o publico <em>seja</em> o personagem, use o POV.<span class="sidenote-ref">6</span>
               A formula final reune tudo: <strong>enquadramento mais distancia mais movimento mais perspectiva
-              igual a cinema emocional</strong> — ou, mais simples, <em>como a camera sente e como o publico
+              igual a carckhe emocional</strong> — ou, mais simples, <em>como a camera sente e como o publico
               sente.</em></p>
 </div>
 <!-- figura 4: arvore de decisao do plano emocional -->
@@ -516,7 +518,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m6-3-t5-p4">Guarde o modulo como uma frase: <em>emocao no cinema nao e so o que o
+<p data-arckhe-block="m6-3-t5-p4">Guarde o modulo como uma frase: <em>emocao no carckhe nao e so o que o
               personagem sente — e como a camera faz o publico senti-lo.</em> Se a plateia sente a emocao
               <em>antes</em> de o personagem explica-la, o plano esta funcionando. Com a camera agora a servico da
               emocao, a aula final da trilha junta tudo: como estruturar a cena de dialogo inteira — ritmo,
@@ -529,7 +531,7 @@
 <p class="intro">Sem nota, sem placar. Responda de cabeca, depois revele para comparar.</p>
 <details class="q-item">
 <summary><span class="qn">01</span><span>A atuacao convence e o dialogo e emocional, mas a cena parece chapada. O que provavelmente falta?</span><span class="reveal">Revelar</span></summary>
-<div class="ans"><p>A <em>camera nao apoia a emocao</em>. No cinema, a emocao nao e so atuada — e
+<div class="ans"><p>A <em>camera nao apoia a emocao</em>. No carckhe, a emocao nao e so atuada — e
               enquadrada. Faltou traduzir o sentimento em escolha de plano: distancia, composicao, movimento,
               perspectiva. A camera nao grava a emocao, ela a traduz.</p></div>
 </details>
@@ -556,28 +558,28 @@
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:6-3">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:6-3">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 6</div>
-<div class="v" data-inema-meter="trilha:6">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:6">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -594,7 +596,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-6-3#topico-1"></aside>
+<aside data-arckhe-rail="modulo-6-3#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Close-up emocional.</b> O enquadramento fechado que torna visivel o detalhe minimo — respiracao,
@@ -606,7 +608,7 @@
           <i>a emocao nao e so atuada — ela e enquadrada</i>.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-6-3#topico-2"></aside>
+<aside data-arckhe-rail="modulo-6-3#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Espaco negativo.</b> O vazio que cerca a figura no quadro. Isolamento visual vira distancia emocional;
@@ -618,14 +620,14 @@
           vazio)? Nao “close fica bonito?”, mas “de que e feita esta emocao?”.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-6-3#topico-3"></aside>
+<aside data-arckhe-rail="modulo-6-3#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Push-in lento.</b> Aproximacao gradual da camera, imperceptivel, que faz a tensao crescer ao longo
           do plano. Comeca no beat emocional certo. Movimento lento = emocao crescente.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-6-3#topico-4"></aside>
+<aside data-arckhe-rail="modulo-6-3#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Plano sobre o ombro.</b> Um ombro em primeiro plano emoldura o outro personagem. Coloca o publico
@@ -637,7 +639,7 @@
           qualquer fala — a distancia dentro do quadro e a distancia dentro da emocao.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-6-3#topico-5"></aside>
+<aside data-arckhe-rail="modulo-6-3#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>POV.</b> O plano pela perspectiva do personagem. O publico para de assistir a emocao e passa a
@@ -653,7 +655,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 6.3 — folio iii</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -663,8 +665,8 @@
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

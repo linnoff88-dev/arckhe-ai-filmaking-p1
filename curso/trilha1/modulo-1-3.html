@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha1/modulo-1-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha1/modulo-1-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha1/modulo-1-3.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha1/modulo-1-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha1/modulo-1-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha1/modulo-1-3.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha1/modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:1-3"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:1-3"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Modulo <b>1.3</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 5</span>
+<span data-arckhe-section-counter="">Secao 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -210,7 +212,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — cinco movimentos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -222,25 +224,25 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="1-3" data-inema-topic="modulo-1-3#topico-1" data-inema-track="1" id="topico-1">
+<section data-arckhe-module="1-3" data-arckhe-topic="modulo-1-3#topico-1" data-arckhe-track="1" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 5</span><span>·</span><span>Pipeline</span>
 </div>
 <h2 class="head"><span class="num">1.</span>O pipeline e a emocao da cena</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m1-3-t1-p1">No cinema profissional, toda cena comeca muito
+<p class="lede dropcap" data-arckhe-block="m1-3-t1-p1">No carckhe profissional, toda cena comeca muito
               antes da camera rodar. Diretor, diretor de fotografia, designer de producao e artistas de conceito
               colaboram para transformar uma ideia escrita num plano visual. Nesta aula replicamos esse fluxo com
               ferramentas de IA — e o objetivo nao e “gerar imagens”, e <em>simular uma producao
               de filme de verdade</em>, da interpretacao do roteiro aos quadros finais.<span class="sidenote-ref">1</span>
               Ao final, voce vera como um unico criador faz o trabalho de uma equipe inteira de pre-producao.</p>
-<p data-inema-block="m1-3-t1-p2">A producao sempre segue um processo estruturado, e e ele que remove o
-              acaso e o substitui por <em>intencao cinematografica</em>: <strong>roteiro → storyboard →
+<p data-arckhe-block="m1-3-t1-p2">A producao sempre segue um processo estruturado, e e ele que remove o
+              acaso e o substitui por <em>intencao carckhetografica</em>: <strong>roteiro → storyboard →
               personagem → figurino → ambiente → lista de planos → quadros finais.</strong>
               Cada etapa alimenta a seguinte. Vamos seguir essa mesma sequencia no Freepik Spaces, comecando por
               criar um <em>no de texto</em> com a descricao da cena.</p>
 <h3 class="sub">A pergunta que vem antes de qualquer imagem</h3>
-<p data-inema-block="m1-3-t1-p3">Antes de criar qualquer visual, um diretor sempre faz uma pergunta
+<p data-arckhe-block="m1-3-t1-p3">Antes de criar qualquer visual, um diretor sempre faz uma pergunta
               fundamental: <strong>o que o publico deve sentir neste momento?</strong> No nosso exemplo — um
               samurai de uns trinta anos atravessa uma longa ponte de suspensao entre duas montanhas, sob neblina
               e chuva, com a katana na mao, sentindo que algo o observa — as emocoes sao <em>isolamento,
@@ -281,7 +283,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m1-3-t1-p4">Repare que a emocao definida no comeco nao fica para tras — ela
+<p data-arckhe-block="m1-3-t1-p4">Repare que a emocao definida no comeco nao fica para tras — ela
               atravessa o pipeline inteiro. “Isolamento” vira espaco negativo no ceu; “tensao”
               vira uma ponte estreita; “antecipacao” vira a katana pronta e o olhar de alerta. Definir
               o sentimento primeiro e o que costura todas as etapas numa cena coerente, em vez de uma colecao de
@@ -301,21 +303,21 @@
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="1-3" data-inema-topic="modulo-1-3#topico-2" data-inema-track="1" id="topico-2">
+<section data-arckhe-module="1-3" data-arckhe-topic="modulo-1-3#topico-2" data-arckhe-track="1" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 5</span><span>·</span><span>Storyboard</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Storyboard: a primeira linguagem de direcao</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-3-t2-p1">O storyboard e a <em>primeira linguagem de direcao</em>.
+<p class="lede" data-arckhe-block="m1-3-t2-p1">O storyboard e a <em>primeira linguagem de direcao</em>.
               Ele define o enquadramento, a perspectiva de camera, o ritmo visual e a escalada da tensao —
               antes de qualquer imagem detalhada existir. Ate os grandes cineastas usam storyboards para entender
               como a camera se move, onde a tensao aparece e como a cena se desenvolve. No nosso fluxo, usamos um
               no <em>assistente</em> para converter o roteiro num esboco de seis quadros que mostra a progressao
-              cinematografica do momento.<span class="sidenote-ref">2</span></p>
-<p data-inema-block="m1-3-t2-p2">A instrucao dada ao assistente importa: peca para ele <em>agir como um
+              carckhetografica do momento.<span class="sidenote-ref">2</span></p>
+<p data-arckhe-block="m1-3-t2-p2">A instrucao dada ao assistente importa: peca para ele <em>agir como um
               storyboard artist profissional</em>, analisar a cena e criar seis paineis que visualizam a progressao
-              do momento — cada painel um plano diferente, seguindo a escala cinematografica, mantendo o
+              do momento — cada painel um plano diferente, seguindo a escala carckhetografica, mantendo o
               mesmo local e ambiente, com foco em enquadramento, composicao e tensao. Depois, geramos as imagens dos
               paineis (no exemplo, com o modelo Nano Banana Pro). Uma observacao honesta sobre o oficio: o gerador
               raramente acerta tudo de primeira — <em>itere</em>, regenere e va guardando os paineis que melhor
@@ -323,13 +325,13 @@
 </div>
 <!-- prompt pronto do storyboard -->
 <div class="prose">
-<p data-inema-block="m1-3-t2-p3">Este e o prompt de storyboard, pronto para adaptar a sua propria cena:</p>
+<p data-arckhe-block="m1-3-t2-p3">Este e o prompt de storyboard, pronto para adaptar a sua propria cena:</p>
 <div class="codeblock"><span class="c"># Prompt de storyboard — assistente como storyboard artist</span>
 <span class="k">Role:</span> act as a professional storyboard artist.
 <span class="k">Task:</span> analyze the given scene and create a 6-panel storyboard sketch
-that visualizes the cinematic progression of the moment.
+that visualizes the carckhetic progression of the moment.
 <span class="k">Rules:</span>
-- each panel = a different shot that follows the cinematic scale
+- each panel = a different shot that follows the carckhetic scale
 - keep the same location and environment across all panels
 - focus on camera framing, composition and rising tension
 <span class="k">Scene:</span> a lone samurai (~30) crosses a long suspension bridge between
@@ -381,27 +383,27 @@ a hidden threat and scans cautiously.</div>
 </div>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="1-3" data-inema-topic="modulo-1-3#topico-3" data-inema-track="1" id="topico-3">
+<section data-arckhe-module="1-3" data-arckhe-topic="modulo-1-3#topico-3" data-arckhe-track="1" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 5</span><span>·</span><span>Personagem</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Personagem, figurino e adereco</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-3-t3-p1">Na producao tradicional, esta etapa pertence aos
+<p class="lede" data-arckhe-block="m1-3-t3-p1">Na producao tradicional, esta etapa pertence aos
               departamentos de <em>casting</em> e arte de conceito. No nosso fluxo, a IA assume o papel. O
               principio-chave: o personagem deve ser criado num <strong>ambiente de estudio neutro</strong>, para
               isolar o design. O foco e em proporcoes realistas, uma base de roupa plausivel, luz natural e pose
               neutra. Isso cria uma <em>referencia limpa</em> do personagem — que depois pode ser vestida e
               colocada no ambiente.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m1-3-t3-p2">O personagem e o centro da cena, e e por isso que vale insistir num
+<p data-arckhe-block="m1-3-t3-p2">O personagem e o centro da cena, e e por isso que vale insistir num
               rosto crivel, em proporcoes naturais e num figurino convincente: <strong>se o publico acredita no
-              personagem, ele comeca a acreditar na cena.</strong> Em seguida vestimos esse personagem. No cinema,
+              personagem, ele comeca a acreditar na cena.</strong> Em seguida vestimos esse personagem. No carckhe,
               isso e trabalho dos departamentos de figurino e adereco; no nosso pipeline, geramos a roupa e as
               armas como <em>objetos de referencia de estudio separados</em> — no exemplo do samurai: as
               vestes tradicionais, o chapeu kasa e a katana, cada um renderizado em luz de estudio para depois ser
               combinado com o personagem.</p>
 <h3 class="sub">Por que separar tudo</h3>
-<p data-inema-block="m1-3-t3-p3">A separacao nao e burocracia — e a logica padrao dos pipelines
+<p data-arckhe-block="m1-3-t3-p3">A separacao nao e burocracia — e a logica padrao dos pipelines
               profissionais de visualizacao. Construir personagem, figurino e adereco como pecas isoladas e o que
               garante <em>consistencia</em>: o mesmo rosto, a mesma roupa e a mesma katana podem reaparecer em todos
               os seis planos sem deriva. Depois, conectamos os nos de personagem e de figurino ao gerador de imagem,
@@ -409,14 +411,14 @@ a hidden threat and scans cautiously.</div>
 </div>
 <!-- prompt pronto de integração de figurino -->
 <div class="prose">
-<p data-inema-block="m1-3-t3-p4">O prompt de integracao do figurino, mantendo a consistencia:</p>
+<p data-arckhe-block="m1-3-t3-p4">O prompt de integracao do figurino, mantendo a consistencia:</p>
 <div class="codeblock"><span class="c"># Integracao de figurino — vestir o personagem mantendo a identidade</span>
 <span class="k">Task:</span> dress the provided character using the attached reference items.
 <span class="k">Items:</span> use the samurai robe, the kasa hat and the katana exactly
 as referenced.
 <span class="k">Consistency:</span> keep the SAME character — identity, face and proportions
 unchanged.
-<span class="k">Goal:</span> a cinematic look suitable for a film scene; studio-neutral
+<span class="k">Goal:</span> a carckhetic look suitable for a film scene; studio-neutral
 lighting so it can be composited into the environment later.</div>
 </div>
 <!-- figura 3: peças separadas que combinam -->
@@ -459,35 +461,35 @@ lighting so it can be composited into the environment later.</div>
 </details>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="1-3" data-inema-topic="modulo-1-3#topico-4" data-inema-track="1" id="topico-4">
+<section data-arckhe-module="1-3" data-arckhe-topic="modulo-1-3#topico-4" data-arckhe-track="1" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 5</span><span>·</span><span>Ambiente</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Ambiente: escala e tensao</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-3-t4-p1">Em pipelines profissionais de VFX, <em>personagens e
+<p class="lede" data-arckhe-block="m1-3-t4-p1">Em pipelines profissionais de VFX, <em>personagens e
               ambientes sao criados separadamente</em> — pratica padrao na visualizacao profissional. Seguimos
               o mesmo principio: geramos o ambiente como uma peca propria. No exemplo, ele vira uma ponte de
               suspensao de madeira escura entre penhascos, acima de um canyon profundo, com chuva pesada, vento
               forte e neblina se movendo pelo abismo.<span class="sidenote-ref">4</span></p>
-<p data-inema-block="m1-3-t4-p2">O ambiente <strong>define a escala e a tensao dramatica</strong> da
+<p data-arckhe-block="m1-3-t4-p2">O ambiente <strong>define a escala e a tensao dramatica</strong> da
               cena, e cada elemento puxa para um lado. Uma ponte <em>estreita</em> cria vulnerabilidade — nao
-              ha para onde fugir. Um canyon <em>imenso</em> cria escala cinematografica — o personagem fica
+              ha para onde fugir. Um canyon <em>imenso</em> cria escala carckhetografica — o personagem fica
               pequeno diante do mundo. A neblina introduz incerteza — nao se ve o que vem. Juntos, esses
               elementos amplificam o impacto dramatico. Repare como o ambiente <em>encarna</em> a emocao decidida
               la na Secao 1: o isolamento e a tensao deixam de ser palavras e viram geografia.</p>
 </div>
 <!-- prompt pronto de ambiente -->
 <div class="prose">
-<p data-inema-block="m1-3-t4-p3">O prompt de ambiente, derivado do roteiro e do storyboard:</p>
+<p data-arckhe-block="m1-3-t4-p3">O prompt de ambiente, derivado do roteiro e do storyboard:</p>
 <div class="codeblock"><span class="c"># Ambiente — gerado a partir do roteiro e do storyboard</span>
-<span class="k">Task:</span> create a cinematic environment based on the script and storyboard.
+<span class="k">Task:</span> create a carckhetic environment based on the script and storyboard.
 <span class="k">Location:</span> a dark-wood suspension bridge between two cliffs, above a
 deep canyon.
 <span class="k">Atmosphere:</span> heavy rain, strong wind, fog drifting through the canyon.
-<span class="k">Intent:</span> a dramatic, cinematic environment suitable for a film scene —
+<span class="k">Intent:</span> a dramatic, carckhetic environment suitable for a film scene —
 narrow bridge for vulnerability, vast canyon for scale.
-<span class="k">Style:</span> moody cinematic lighting, deep atmospheric perspective.</div>
+<span class="k">Style:</span> moody carckhetic lighting, deep atmospheric perspective.</div>
 </div>
 <!-- figura 4: escala — pequeno x imenso -->
 <figure class="figure">
@@ -526,19 +528,19 @@ narrow bridge for vulnerability, vast canyon for scale.
 </div>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="1-3" data-inema-topic="modulo-1-3#topico-5" data-inema-track="1" id="topico-5">
+<section data-arckhe-module="1-3" data-arckhe-topic="modulo-1-3#topico-5" data-arckhe-track="1" id="topico-5">
 <div class="section-mark">
 <span class="where">Secao 5 de 5</span><span>·</span><span>Planos finais</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Lista de planos e quadros finais</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-3-t5-p1">Com a cena entendida, convertemos o storyboard num
-              <em>plano de cinematografia</em> — a lista de planos. Ela define, para cada plano: o tipo de
+<p class="lede" data-arckhe-block="m1-3-t5-p1">Com a cena entendida, convertemos o storyboard num
+              <em>plano de carckhetografia</em> — a lista de planos. Ela define, para cada plano: o tipo de
               plano, a posicao da camera, a movimentacao da camera e o proposito dramatico. Neste momento, a IA atua
               ao mesmo tempo como <strong>diretora e diretora de fotografia</strong>, ajudando a desenhar como o
               publico vai experimentar a cena. Uma lista de planos e, na pratica, um documento de producao: ela
               determina onde a tensao aparece e como a historia se manifesta visualmente.<span class="sidenote-ref">5</span></p>
-<p data-inema-block="m1-3-t5-p2">Para gera-la, conectamos ao no assistente <em>todos</em> os elementos
+<p data-arckhe-block="m1-3-t5-p2">Para gera-la, conectamos ao no assistente <em>todos</em> os elementos
               ja criados — personagem, ambiente, storyboard — e pedimos uma lista realista de seis
               planos baseada na cena, referenciando cada componente com as mencoes do sistema. Depois vem a
               <strong>separacao dos quadros</strong>: quebramos a lista em imagens individuais, um plano de cada
@@ -546,7 +548,7 @@ narrow bridge for vulnerability, vast canyon for scale.
               <em>itere</em>, regenere e va colecionando as imagens que melhor batem com o layout original,
               prestando atencao a composicao e ao desenho de camera, ate ter o conjunto completo.</p>
 <h3 class="sub">O que voce tem no final</h3>
-<p data-inema-block="m1-3-t5-p3">Ao fim do fluxo, voce tem um roteiro, um storyboard, um personagem
+<p data-arckhe-block="m1-3-t5-p3">Ao fim do fluxo, voce tem um roteiro, um storyboard, um personagem
               desenhado, figurino e adereco, um ambiente, uma lista de planos e os quadros finais — em outras
               palavras, um <strong>pacote completo de pre-producao</strong> de uma cena. Esses quadros nao sao o
               destino: sao a materia-prima da proxima aula. Eles servem para geracao de video por IA, animacao,
@@ -555,10 +557,10 @@ narrow bridge for vulnerability, vast canyon for scale.
 </div>
 <!-- prompt pronto de lista de planos -->
 <div class="prose">
-<p data-inema-block="m1-3-t5-p4">O prompt da lista de planos, com a IA no papel de diretor e DoP:</p>
+<p data-arckhe-block="m1-3-t5-p4">O prompt da lista de planos, com a IA no papel de diretor e DoP:</p>
 <div class="codeblock"><span class="c"># Lista de planos — a IA como diretor + diretor de fotografia</span>
-<span class="k">Role:</span> act as both director and cinematographer.
-<span class="k">Task:</span> produce a realistic 6-shot cinematography shot list for the scene.
+<span class="k">Role:</span> act as both director and carckhetographer.
+<span class="k">Task:</span> produce a realistic 6-shot carckhetography shot list for the scene.
 <span class="k">Reference (use mentions):</span> the character, the environment, the storyboard.
 <span class="k">For each shot, define:</span>
 - shot type (wide / medium / close / detail)
@@ -591,9 +593,9 @@ narrow bridge for vulnerability, vast canyon for scale.
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m1-3-t5-p5">Guarde o modulo em uma frase: <em>uma pessoa, com IA e um pipeline
+<p data-arckhe-block="m1-3-t5-p5">Guarde o modulo em uma frase: <em>uma pessoa, com IA e um pipeline
               estruturado, faz o trabalho de uma equipe inteira de pre-producao — desde que decida a emocao
-              primeiro e itere sem pressa.</em> A tarefa da aula (formato escola de cinema) e justamente esta:
+              primeiro e itere sem pressa.</em> A tarefa da aula (formato escola de carckhe) e justamente esta:
               monte sua propria cena curta com este pipeline e experimente composicao e desenho de camera. Na
               proxima aula, levamos esses quadros ao movimento.</p>
 </div>
@@ -631,28 +633,28 @@ narrow bridge for vulnerability, vast canyon for scale.
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:1-3">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:1-3">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 1</div>
-<div class="v" data-inema-meter="trilha:1">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:1">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -669,7 +671,7 @@ narrow bridge for vulnerability, vast canyon for scale.
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-1-3#topico-1"></aside>
+<aside data-arckhe-rail="modulo-1-3#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Pre-producao.</b> Tudo o que acontece antes de “rodar”: roteiro, storyboard, personagem,
@@ -682,7 +684,7 @@ narrow bridge for vulnerability, vast canyon for scale.
           <div class="src-line">freepik.com · pikaso/spaces</div>
 </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-1-3#topico-2"></aside>
+<aside data-arckhe-rail="modulo-1-3#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Storyboard.</b> A sequencia de quadros que planeja a cena antes das imagens finais —
@@ -694,7 +696,7 @@ narrow bridge for vulnerability, vast canyon for scale.
           errar depois das imagens finais custa tempo e creditos.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-1-3#topico-3"></aside>
+<aside data-arckhe-rail="modulo-1-3#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Referencia de estudio.</b> Personagem ou objeto gerado em fundo neutro e luz controlada, isolado para
@@ -706,7 +708,7 @@ narrow bridge for vulnerability, vast canyon for scale.
           sistema para que o gerador estruture o pedido e mantenha a identidade.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-1-3#topico-4"></aside>
+<aside data-arckhe-rail="modulo-1-3#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Ambiente como dramaturgia.</b> O cenario nao so situa — ele encarna a emocao. Ponte estreita =
@@ -718,7 +720,7 @@ narrow bridge for vulnerability, vast canyon for scale.
           permite compor a cena com controle, plano a plano.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-1-3#topico-5"></aside>
+<aside data-arckhe-rail="modulo-1-3#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Lista de planos (shot list).</b> Documento de producao que define, por plano, tipo, posicao e
@@ -734,7 +736,7 @@ narrow bridge for vulnerability, vast canyon for scale.
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 1.3 — folio iii</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -744,8 +746,8 @@ narrow bridge for vulnerability, vast canyon for scale.
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

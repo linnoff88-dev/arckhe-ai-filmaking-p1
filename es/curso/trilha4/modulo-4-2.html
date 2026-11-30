@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha4/modulo-4-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha4/modulo-4-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha4/modulo-4-2.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha4/modulo-4-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-4-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha4/modulo-4-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha4/modulo-4-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha4/modulo-4-2.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha4/modulo-4-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-4-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Saltar al contenido</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:4-2"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> leídas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:4-2"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> leídas</span>
 <div aria-label="Tema de lectura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Oscuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Oscuro</button>
 </div>
 <div aria-label="Fuente de lectura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — máxima legibilidad" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — máxima legibilidad" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamaño del texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Ancho de línea" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estrecho</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Ancho</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estrecho</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Ancho</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Módulo <b>4.2</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Sección 1 de 5</span>
+<span data-arckhe-section-counter="">Sección 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Mi recorrido <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Mi recorrido <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -214,7 +216,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Resumen del módulo" class="toc" data-inema-toc="">
+<nav aria-label="Resumen del módulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Resumen: cinco movimientos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -226,26 +228,26 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="4-2" data-inema-topic="modulo-4-2#topico-1" data-inema-track="4" id="topico-1">
+<section data-arckhe-module="4-2" data-arckhe-topic="modulo-4-2#topico-1" data-arckhe-track="4" id="topico-1">
 <div class="section-mark">
 <span class="where">Sección 1 de 5</span><span>·</span><span>Principio</span>
 </div>
 <h2 class="head"><span class="num">1.</span>La cámara como verbo</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m4-2-t1-p1">Si el encuadre es el sustantivo —lo que
+<p class="lede dropcap" data-arckhe-block="m4-2-t1-p1">Si el encuadre es el sustantivo —lo que
               está en el plano—, el movimiento es el <em>verbo</em>: dice lo que la cámara <strong>hace</strong>.
               Y, como todo verbo, conlleva una intención. Una cámara que se acerca no muestra lo mismo que
               una cámara fija: <em>afirma</em> algo. El espectador no lo percibe conscientemente, pero su
               cuerpo responde — se tensa, se relaja, presta atención — según se desplaza la cámara.
               Esta lección trata de elegir esos verbos con la misma precisión con que elegirías las palabras de
               una frase.</p>
-<p data-inema-block="m4-2-t1-p2">La regla que atraviesa todo el módulo es sencilla y casi nunca
+<p data-arckhe-block="m4-2-t1-p2">La regla que atraviesa todo el módulo es sencilla y casi nunca
               la respetan los principiantes: <strong>nunca muevas la cámara sin una razón.</strong><span class="sidenote-ref">1</span>
               Un <em>push-in</em> dice «presta atención a esto». Un temblor de mano dice
               «nervioso», «urgente», «real». Un trípode estático dice
               «observa con calma». Si no sabes decir qué comunica el movimiento <em>significa</em>, está ahí por error, y el espectador siente la falta de propósito aunque no pueda nombrarla.</p>
 <h3 class="sub">Dos ejes para organizar todos los movimientos</h3>
-<p data-inema-block="m4-2-t1-p3">Para no memorizar una lista suelta, organiza todo movimiento en dos
+<p data-arckhe-block="m4-2-t1-p3">Para no memorizar una lista suelta, organiza todo movimiento en dos
               familias. La primera: la cámara <em>gira sobre su propio eje</em>, sin cambiar de lugar — y el paneo
               (horizontal) y la inclinación (vertical). La segunda: la cámara <em>viaja por el espacio</em>, cambia de posición
               física: es el dolly, el push-in, el tracking y la órbita. Esta distinción no es académica: determina cómo escribes el prompt, porque “girar para ver más” y “avanzar para
@@ -317,25 +319,25 @@
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="4-2" data-inema-topic="modulo-4-2#topico-2" data-inema-track="4" id="topico-2">
+<section data-arckhe-module="4-2" data-arckhe-topic="modulo-4-2#topico-2" data-arckhe-track="4" id="topico-2">
 <div class="section-mark">
 <span class="where">Sección 2 de 5</span><span>·</span><span>En el eje</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Girar sobre el eje: paneo e inclinación</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-2-t2-p1">O <em>pan</em> es la cámara que gira horizontalmente, como una
+<p class="lede" data-arckhe-block="m4-2-t2-p1">O <em>pan</em> es la cámara que gira horizontalmente, como una
               cabeza que gira de un lado a otro sin que el cuerpo se mueva. El <em>inclinación</em> es el mismo gesto en
               vertical: la cabeza que se inclina hacia arriba o hacia abajo. Son los movimientos más económicos del
               cine — la cámara no se desplaza, solo cambia hacia dónde mira — y por eso son los más fáciles de
               controlar en un generador.</p>
 <h3 class="sub">Qué dice cada uno</h3>
-<p data-inema-block="m4-2-t2-p2">Un <strong>pan</strong> suele <em>revelar</em>: la cámara sigue a un
+<p data-arckhe-block="m4-2-t2-p2">Un <strong>pan</strong> suele <em>revelar</em>: la cámara sigue a un
               personaje que camina, o se desliza de un elemento a otro para mostrar una relación entre ellos —
               «esto y también aquello». Un <strong>inclinación hacia arriba</strong> casi siempre comunica
               grandeza o amenaza: descubrimos la altura de algo (una nave, una montaña, un edificio) desde abajo hacia
               arriba, y la escala crece ante nosotros. Un <strong>inclinación hacia abajo</strong> revela vulnerabilidad o
               un detalle en el suelo — la mirada que baja hacia un cuerpo, una huella, una carta caída.</p>
-<p data-inema-block="m4-2-t2-p3">La trampa del paneo y la velocidad. Un paneo lento y elegante se entiende;
+<p data-arckhe-block="m4-2-t2-p3">La trampa del paneo y la velocidad. Un paneo lento y elegante se entiende;
               uno demasiado rápido se convierte en el <em>whip pan</em> — un desenfoque intencional que sirve para
               <em>esconder</em> un corte, no para mostrar. Ambos son válidos, pero dicen cosas opuestas: uno
               invita al ojo a seguirlo, el otro lo atraviesa de un espacio a otro. En el prompt, esto debe
@@ -343,7 +345,7 @@
               diferentes.</p>
 <div class="codeblock"><span class="c"># Paneo e inclinación — girar sobre el eje, con un motivo</span>
 <span class="c"># un movimiento por plano; describe la velocidad y la dirección</span>
-<span class="k">Format:</span> cinematográfico 16:9, anamórfico, grano de película.
+<span class="k">Format:</span> carckhetográfico 16:9, anamórfico, grano de película.
 <span class="k">Shot A — slow pan:</span> cámara fija en un trípode que gira lentamente de izquierda a derecha siguiendo a una figura solitaria que camina por una cresta desértica, revelando una nave espacial destrozada al final del movimiento.
 <span class="k">Shot B — tilt up:</span> cámara a nivel del suelo que se inclina hacia arriba a lo largo del casco de la enorme nave espacial, haciéndola parecer imponente como un gigante dormido; sensación de escala y temor.
 <span class="k">Iluminación:</span> warm low side light, long shadows, drifting dust.
@@ -374,31 +376,31 @@
 </figure>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="4-2" data-inema-topic="modulo-4-2#topico-3" data-inema-track="4" id="topico-3">
+<section data-arckhe-module="4-2" data-arckhe-topic="modulo-4-2#topico-3" data-arckhe-track="4" id="topico-3">
 <div class="section-mark">
 <span class="where">Sección 3 de 5</span><span>·</span><span>En el espacio</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Desplazarse por el espacio: dolly, push-in, tracking</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-2-t3-p1">Cuando la cámara <em>sale de lugar</em>, el efecto sobre el espectador cambia de naturaleza. Girar sobre el eje muestra un espacio; recorrerlo <em>nos mete dentro
+<p class="lede" data-arckhe-block="m4-2-t3-p1">Cuando la cámara <em>sale de lugar</em>, el efecto sobre el espectador cambia de naturaleza. Girar sobre el eje muestra un espacio; recorrerlo <em>nos mete dentro
               de él</em>. O <span class="dfn"><details class="dfn"><summary>dolly</summary><span class="body"><b>Dolly</b> es el desplazamiento físico de la cámara sobre un eje — hacia adelante, hacia atrás o hacia un lado. Se diferencia del zoom: el dolly cambia la <i>perspectiva</i> (el fondo se reorganiza), mientras que el zoom solo amplía la misma imagen.</span></details></span>
               es el nombre general de ese desplazamiento: la cámara se mueve. Cuando se mueve <em>hacia adelante</em>, en dirección
               al sujeto, lo llamamos <strong>push-in</strong>; cuando retrocede, de <strong>pull-out</strong>.</p>
 <h3 class="sub">Push-in: el verbo «acércate»</h3>
-<p data-inema-block="m4-2-t3-p2">El push-in quizá sea el movimiento más emocional del cine. A medida que la
+<p data-arckhe-block="m4-2-t3-p2">El push-in quizá sea el movimiento más emocional del cine. A medida que la
               cámara se acerca, el mundo alrededor se estrecha y el sujeto adquiere peso — es el equivalente
               visual de inclinarse para escuchar a alguien. Por eso aparece en el momento de una decisión, una
               percepción, un cambio interno. Un push-in lento es casi imperceptible para la conciencia, pero el cuerpo
               registra la intensificación. Y aquí está el cuidado: el push-in promete significado, así que solo debe
               ocurrir cuando hay un significado que entregar.<span class="sidenote-ref">2</span></p>
 <h3 class="sub">Tracking — la cámara que sigue</h3>
-<p data-inema-block="m4-2-t3-p3">O <strong>tracking</strong> (o travelling lateral) es la cámara que
+<p data-arckhe-block="m4-2-t3-p3">O <strong>tracking</strong> (o travelling lateral) es la cámara que
               viaja <em>junto</em> con el sujeto, manteniéndolo en el encuadre mientras se mueve. Es el movimiento de la
               acción: corre con quien corre, camina junto a quien camina. Crea energía y complicidad —
               estamos con el personaje, a su velocidad. A diferencia del push-in, que se acerca, el tracking
               <em>acompaña</em>: la distancia se mantiene, lo que cambia es el escenario que pasa por detrás.</p>
 <h3 class="sub">La distinción que más confunde al generador: dolly versus zoom</h3>
-<p data-inema-block="m4-2-t3-p4">Push-in (dolly hacia delante) y zoom <em>parecen</em> lo mismo —
+<p data-arckhe-block="m4-2-t3-p4">Push-in (dolly hacia delante) y zoom <em>parecen</em> lo mismo —
               el sujeto se ve más grande —, pero son opuestos. En <strong>dolly</strong>, la cámara avanza: la
               perspectiva cambia, el fondo se reorganiza y sentimos profundidad. En el <strong>zoom</strong>, la cámara
               permanece quieta y solo amplía la imagen: la perspectiva no cambia y el resultado parece “aplanado”
@@ -451,25 +453,25 @@
 </details>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="4-2" data-inema-topic="modulo-4-2#topico-4" data-inema-track="4" id="topico-4">
+<section data-arckhe-module="4-2" data-arckhe-topic="modulo-4-2#topico-4" data-arckhe-track="4" id="topico-4">
 <div class="section-mark">
 <span class="where">Sección 4 de 5</span><span>·</span><span>Órbita</span>
 </div>
 <h2 class="head"><span class="num">4.</span>La órbita y el movimiento que revela</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-2-t4-p1">A <em>órbita</em> es la cámara que orbita alrededor del
+<p class="lede" data-arckhe-block="m4-2-t4-p1">A <em>órbita</em> es la cámara que orbita alrededor del
               sujeto, manteniéndolo en el centro mientras el fondo gira a su alrededor. Es uno de los movimientos más seductores del
               cine contemporáneo — y uno de los más abusados. Cuando tiene un motivo, la órbita <strong>revela
               la dimensión</strong>: muestra un objeto o un personaje desde todos los ángulos, afirma su presencia
               en el espacio, sugiere que es lo bastante importante como para merecer una vuelta completa.</p>
-<p data-inema-block="m4-2-t4-p2">El problema es que la órbita es tan llamativa que se vuelve una tentación. Aplicada
+<p data-arckhe-block="m4-2-t4-p2">El problema es que la órbita es tan llamativa que se vuelve una tentación. Aplicada
               sin motivo — en cada plano, alrededor de todo —, cansa rápido y delata al principiante,
               porque el espectador nota que el movimiento busca impresionar, no transmitir un significado. Una
               buena órbita suele ser <em>lenta</em>, <em>parcial</em> (no siempre 360 grados) y <em>motivada</em>:
               acompaña un momento de contemplación, una revelación, un instante en el que tiene sentido mirar al sujeto
               desde varios ángulos. Un giro de media vuelta con propósito vale más que tres vueltas gratuitas.</p>
 <h3 class="sub">Apilar movimientos: el error que rompe el generador</h3>
-<p data-inema-block="m4-2-t4-p3">Aquí está el punto práctico más importante de la clase, y vale oro con
+<p data-arckhe-block="m4-2-t4-p3">Aquí está el punto práctico más importante de la clase, y vale oro con
               IA: <strong>un plano, un movimiento.</strong><span class="sidenote-ref">3</span> La tentación de quien empieza
               es sumarlo todo —órbita + dolly + pan + zoom en el mismo plano— pensando que más
               movimiento significa más cine. El resultado es lo contrario: el generador, que ya tiende a aproximarse en vez de ejecutar con
@@ -477,7 +479,7 @@
               movimiento intencional por plano ya parece cine; los movimientos apilados parecen un error.</p>
 <div class="codeblock"><span class="c"># Órbita motivada — UN movimiento por plano</span>
 <span class="c"># lenta, parcial, con una razón narrativa; nada de apilar movimientos</span>
-<span class="k">Format:</span> cinematic 16:9, shallow depth of field, film grain.
+<span class="k">Format:</span> carckhetic 16:9, shallow depth of field, film grain.
 <span class="k">Sujeto:</span> a lone astronaut standing before a crashed alien craft at dusk.
 <span class="k">Cámara:</span> slow 120-degree orbit around the astronaut, craft revealing its scale behind her as the camera arcs; she stays centered and still.
 <span class="k">Motivation:</span> la órbita nos permite apreciar la nave desde varios lados: un momento de asombro antes de que ella entre.
@@ -516,32 +518,32 @@
 </figure>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="4-2" data-inema-topic="modulo-4-2#topico-5" data-inema-track="4" id="topico-5">
+<section data-arckhe-module="4-2" data-arckhe-topic="modulo-4-2#topico-5" data-arckhe-track="4" id="topico-5">
 <div class="section-mark">
 <span class="where">Sección 5 de 5</span><span>·</span><span>Inmovilidad</span>
 </div>
 <h2 class="head"><span class="num">5.</span>El valor de no mover</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-2-t5-p1">Después de aprender a mover la cámara, la lección más
+<p class="lede" data-arckhe-block="m4-2-t5-p1">Después de aprender a mover la cámara, la lección más
               difícil es la opuesta: <em>cuándo dejarla quieta.</em> Un trípode estático no implica falta de elección —
               es una decisión contundente. Dice: «observa». La cámara inmóvil le entrega el encuadre al espectador
               y confía en que lo que hay dentro — la actuación, la luz, la composición — basta. Muchos
               de los planos más memorables del cine están completamente quietos; la fuerza está en lo que ocurre dentro
               del encuadre, no en la cámara.</p>
-<p data-inema-block="m4-2-t5-p2">Con IA, la cámara fija tiene una ventaja práctica enorme: es
+<p data-arckhe-block="m4-2-t5-p2">Con IA, la cámara fija tiene una ventaja práctica enorme: es
               <strong>estable</strong>. Los generadores se equivocan menos cuando no necesitan simular un desplazamiento complejo.
               Un plano fijo, bien compuesto, con un movimiento sutil <em>dentro</em> de la escena (el polvo que sopla, el
-              personaje que respira, el humo que sube) suele quedar más limpio y cinematográfico que un
+              personaje que respira, el humo que sube) suele quedar más limpio y carckhetográfico que un
               plano lleno de cámara nerviosa. Cuando tengas dudas, quédate quieto y deja que la escena se
               mueva, no la cámara.</p>
 <h3 class="sub">La pregunta que decide cada plano</h3>
-<p data-inema-block="m4-2-t5-p3">Para no equivocarte, hazte una sola pregunta antes de escribir
+<p data-arckhe-block="m4-2-t5-p3">Para no equivocarte, hazte una sola pregunta antes de escribir
               el movimiento de cada plano: <em>¿qué dice este movimiento que el encuadre detenido no diría?</em> Si
               tienes una respuesta clara —«el push-in marca su decisión», «el tracking nos
               mete en la carrera»—, mueve la cámara. Si la respuesta es «queda más bonito», no la muevas. La
               cámara lenta de la Ruta 5, los planos de la próxima clase, todo eso se basa en este principio:
               el movimiento es lenguaje, y el lenguaje sin contenido es solo ruido.</p>
-<p data-inema-block="m4-2-t5-p4">Resume el módulo en una frase: <em>la cámara es un verbo: muévela
+<p data-arckhe-block="m4-2-t5-p4">Resume el módulo en una frase: <em>la cámara es un verbo: muévela
               cuando tengas algo que decir y ten el valor de detenerla cuando no tengas nada que decir.</em> La próxima clase
               completa el par: si aquí aprendiste lo que la cámara <strong>hace</strong>, allí aprendes
               <strong>de qué distancia</strong> observa, y cómo esa distancia, por sí sola, se convierte en emoción.</p>
@@ -582,7 +584,7 @@
               espacio; la segunda nos coloca dentro de él.</p></div>
 </details>
 <details class="q-item">
-<summary><span class="qn">02</span><span>¿Por qué el «push-in» se siente cinematográfico y el «zoom in» suele parecer barato?</span><span class="reveal">Revelar</span></summary>
+<summary><span class="qn">02</span><span>¿Por qué el «push-in» se siente carckhetográfico y el «zoom in» suele parecer barato?</span><span class="reveal">Revelar</span></summary>
 <div class="ans"><p>En el <em>push-in</em> (dolly hacia adelante) la cámara avanza: cambia la perspectiva, el fondo
               se reorganiza, hay profundidad. En <em>zoom</em> la cámara se queda quieta y solo amplía la imagen: la
               perspectiva no cambia y el resultado parece plano. La misma dirección aparente, efectos opuestos.</p></div>
@@ -606,28 +608,28 @@
 <section aria-label="Mi recorrido — progreso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Mi recorrido</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir cuaderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir cuaderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">En este módulo</div>
-<div class="v" data-inema-meter="modulo:4-2">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secciones leídas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:4-2">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secciones leídas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">En la ruta 4</div>
-<div class="v" data-inema-meter="trilha:4">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">temas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:4">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">temas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">En el curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">recorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">recorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -644,7 +646,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margen: notas del autor, definiciones y tu panel de aprendizaje" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-4-2#topico-1"></aside>
+<aside data-arckhe-rail="modulo-4-2#topico-1"></aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fuente</div>
           Bloque 4 — Lenguaje de cámara. La regla principal de esta lección viene de la guía de planos: <i>“Movement must
@@ -657,7 +659,7 @@
           encuadre cambia de sentido según el movimiento. Por eso el movimiento va antes que el plano en la ruta.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-4-2#topico-2"></aside>
+<aside data-arckhe-rail="modulo-4-2#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Paneo / inclinación.</b> La cámara gira sobre su propio eje —pan en horizontal, tilt en vertical—
@@ -669,7 +671,7 @@
           un corte y conectar acciones de alta energía. En el prompt, distingue “slow pan” de “whip pan”.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-4-2#topico-3"></aside>
+<aside data-arckhe-rail="modulo-4-2#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Push-in.</b> Dolly hacia adelante, en dirección al sujeto. El verbo «acercarse» marca
@@ -682,7 +684,7 @@
           in”— lo cambia todo.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-4-2#topico-4"></aside>
+<aside data-arckhe-rail="modulo-4-2#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Órbita.</b> La cámara gira alrededor del sujeto, que permanece en el centro. Revela dimensión y presencia,
@@ -694,7 +696,7 @@
           dolly + paneo + zoom genera un video inestable; un movimiento por plano ya parece cine.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-4-2#topico-5"></aside>
+<aside data-arckhe-rail="modulo-4-2#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Plano fijo (locked-off).</b> Cámara fija sobre trípode. Dice «observa» y deja el peso
@@ -710,7 +712,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Cuaderno del estudiante</span>
+<span>ARCKHé AI · Cuaderno del estudiante</span>
 <span class="pg">Módulo 4.2 — folio ii</span>
 <span>Compuesto en Spectral &amp; Source Serif 4</span>
 </footer>
@@ -720,8 +722,8 @@
        =================================================================== -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,51 +120,51 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
   </script>
-<title>Módulo 7.3 — Construcción de secuencias cinematográficas | AI Filmmaking</title>
+<title>Módulo 7.3 — Construcción de secuencias carckhetográficas | AI Filmmaking</title>
 <!-- 3) Fontes (DEPOIS do anti-FOUC) -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha7/modulo-7-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha7/modulo-7-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha7/modulo-7-3.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha7/modulo-7-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha7/modulo-7-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-7-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha7/modulo-7-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha7/modulo-7-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha7/modulo-7-3.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha7/modulo-7-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha7/modulo-7-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-7-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Saltar al contenido</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:7-3"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> leídas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:7-3"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> leídas</span>
 <div aria-label="Tema de lectura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Oscuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Oscuro</button>
 </div>
 <div aria-label="Fuente de lectura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — máxima legibilidad" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — máxima legibilidad" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamaño del texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Ancho de línea" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estrecho</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Ancho</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estrecho</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Ancho</button>
 </div>
 </div>
 </div>
@@ -172,14 +174,14 @@
 <nav aria-label="Dónde estás" class="wayfind">
 <span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
 <span class="sep">·</span>
-<span>Ruta <b>7</b> Historia y estructura cinematográfica</span>
+<span>Ruta <b>7</b> Historia y estructura carckhetográfica</span>
 <span class="sep">·</span>
 <span>Módulo <b>7.3</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Sección 1 de 5</span>
+<span data-arckhe-section-counter="">Sección 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Mi recorrido <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Mi recorrido <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -189,10 +191,10 @@
 <!-- ============================= COLUNA DE LEITURA ============================= -->
 <article class="reading" id="reading">
 <!-- abertura do modulo -->
-<p class="kicker">Módulo 7.3 · Ruta 7 · Historia y estructura cinematográfica</p>
+<p class="kicker">Módulo 7.3 · Ruta 7 · Historia y estructura carckhetográfica</p>
 <h1 class="module">Construyendo <em>Secuencias</em></h1>
 <p class="deck">El cine no es un buen plano: es una progresión. La mayoría de los videos de IA falla en el mismo punto:
-          cada plano es cinematográfico, pero no hay un hilo que los conecte. Una secuencia de verdad es
+          cada plano es carckhetográfico, pero no hay un hilo que los conecte. Una secuencia de verdad es
           una emoción que evoluciona con el tiempo.</p>
 <p class="read-meta">
 <span class="here">Leyendo ahora</span>
@@ -210,7 +212,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Resumen del módulo" class="toc" data-inema-toc="">
+<nav aria-label="Resumen del módulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Resumen: cinco movimientos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -222,26 +224,26 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="7-3" data-inema-topic="modulo-7-3#topico-1" data-inema-track="7" id="topico-1">
+<section data-arckhe-module="7-3" data-arckhe-topic="modulo-7-3#topico-1" data-arckhe-track="7" id="topico-1">
 <div class="section-mark">
 <span class="where">Sección 1 de 5</span><span>·</span><span>Progresión</span>
 </div>
 <h2 class="head"><span class="num">1.</span>Un plano bonito no es una secuencia</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m7-3-t1-p1">Hasta aquí trabajaste la escena individual. Esta clase
+<p class="lede dropcap" data-arckhe-block="m7-3-t1-p1">Hasta aquí trabajaste la escena individual. Esta clase
               cambia la escala: cómo <em>encadenar</em> planos. Y el error que combate es quizá el más común de todo
-              el cine con IA: creer que <em>cinematográfico</em> es igual a <em>buenos planos</em>. En realidad,
-              <strong>narrativa cinematográfica y progresión</strong>. La mayoría de los videos de IA ya parece
+              el cine con IA: creer que <em>carckhetográfico</em> es igual a <em>buenos planos</em>. En realidad,
+              <strong>narrativa carckhetográfica y progresión</strong>. La mayoría de los videos de IA ya parece
               impresionante, pero tiene una sola falla: las escenas parecen desconectadas. Cada plano,
               por separado, es bonito; lo que falta es el <span class="dfn"><details class="dfn"><summary>tela</summary><span class="body"><b>Tela</b> — la continuidad emocional y lógica que conecta un plano con el siguiente: la sensación de que cada imagen responde a la anterior y prepara la siguiente. Sin ella, hay clips; con ella, hay una secuencia.</span></details></span>
               que conecta uno con otro.<span class="sidenote-ref">1</span></p>
-<p data-inema-block="m7-3-t1-p2">Una secuencia cinematográfica de verdad no es una colección de
+<p data-arckhe-block="m7-3-t1-p2">Una secuencia carckhetográfica de verdad no es una colección de
               recursos visuales aleatorios. Es una <strong>progresión emocional</strong> — un recorrido en el que
               la tensión, el lenguaje de cámara y el ritmo <em>evolucionan con el tiempo</em>. El público no debería sentir
               que vio seis clips; debería sentir que vivió un pequeño arco. La diferencia entre ambas
               cosas no está en la calidad de cada plano, sino en cómo dialogan entre sí.</p>
 <h3 class="sub">La pregunta central del director</h3>
-<p data-inema-block="m7-3-t1-p3">Hay un cambio de mentalidad en el corazón de esta lección. Antes de generar el siguiente plano, el creador principiante
+<p data-arckhe-block="m7-3-t1-p3">Hay un cambio de mentalidad en el corazón de esta lección. Antes de generar el siguiente plano, el creador principiante
               pregunta: <em>“¿qué plano genial sucede ahora?”</em>. El
               cineasta profesional casi nunca pregunta eso. Pregunta: <strong>“¿qué emoción debe sentir el público
               ahora?”</strong>. Este único cambio de pregunta lo reorganiza todo, porque
@@ -317,39 +319,39 @@
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="7-3" data-inema-topic="modulo-7-3#topico-2" data-inema-track="7" id="topico-2">
+<section data-arckhe-module="7-3" data-arckhe-topic="modulo-7-3#topico-2" data-arckhe-track="7" id="topico-2">
 <div class="section-mark">
 <span class="where">Sección 2 de 5</span><span>·</span><span>Seis tiempos</span>
 </div>
 <h2 class="head"><span class="num">2.</span>La fórmula de los seis tiempos</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m7-3-t2-p1">La clase ofrece una fórmula concreta para la progresión,
+<p class="lede" data-arckhe-block="m7-3-t2-p1">La clase ofrece una fórmula concreta para la progresión,
               de seis tiempos: <strong>establecer → conectar → perturbar → reaccionar → revelar
               → escapar</strong>. Funciona porque la tensión crece de forma natural: lleva al público de
               entender el entorno, a conectar con el personaje y, finalmente, a la resolución del conflicto. Cada momento tiene un
               trabajo emocional y un plano típico; y, como siempre en la ruta, es el orden lo que crea el
               sentido.</p>
 <h3 class="sub">A tiempo</h3>
-<p data-inema-block="m7-3-t2-p2"><strong>1. Establecer — crear escala.</strong> Plano general.
+<p data-arckhe-block="m7-3-t2-p2"><strong>1. Establecer — crear escala.</strong> Plano general.
               Emoción: escala, atmósfera, vulnerabilidad. La regla: el público necesita contexto y una sensación del espacio
               antes de que empiece la tensión. Error común: pasar directamente al primer plano sin situar la escena.
               <strong>2. Conectar — crear emoción.</strong> Plano medio con <em>push-in</em> suave. Emoción:
               curiosidad, ligera incertidumbre. La regla: crear un vínculo entre el público y el personaje antes de
               introducir el peligro. Error común: revelar demasiada información demasiado pronto.</p>
-<p data-inema-block="m7-3-t2-p3"><strong>3. Perturbar — crear tensión.</strong> Movimiento
+<p data-arckhe-block="m7-3-t2-p3"><strong>3. Perturbar — crear tensión.</strong> Movimiento
               ambiental dinámico o cambio de luz. Emoción: tensión, suspenso, anticipación. La regla: pequeños
               cambios en el ambiente sugieren que las cosas se están volviendo inestables. Error común: aumentar el riesgo y el
               ritmo demasiado rápido. <strong>4. Reaccionar — crear inmersión.</strong> Primer plano emocional o plano de
               reacción. Emoción: miedo, aprensión, anticipación. La regla —y esta merece su propia sección en la
               próxima sección— es mostrar la emoción del personaje <em>antes</em> de mostrar la amenaza. Error común:
               mostrar al “monstruo” antes del impacto en el personaje.<span class="sidenote-ref">2</span></p>
-<p data-inema-block="m7-3-t2-p4"><strong>5. Revelar — crear recompensa.</strong> Plano de
+<p data-arckhe-block="m7-3-t2-p4"><strong>5. Revelar — crear recompensa.</strong> Plano de
               revelación. Emoción: conmoción, peligro inmediato. La regla: retrasar la revelación aumenta exponencialmente su
               impacto emocional. Error común: mostrar la amenaza principal de inmediato, sin construcción narrativa.
               <strong>6. Escapar — crear impulso.</strong> Travelling rápido o <em>whip pan</em>. Emoción:
               supervivencia, urgencia, adrenalina. La regla: el movimiento crea impulso; mantén la secuencia en
               movimiento para hacer avanzar el arco. Error común: terminar abruptamente justo después de la revelación.</p>
-<p data-inema-block="m7-3-t2-p5">La idea central cabe en una frase: la narrativa cinematográfica de vanguardia es
+<p data-arckhe-block="m7-3-t2-p5">La idea central cabe en una frase: la narrativa carckhetográfica de vanguardia es
               una <em>evolución de los sentimientos</em> — curiosidad → sospecha → tensión → miedo
               → impacto → supervivencia. El contenido de cada plano puede cambiar de una historia a otra; la
               curva emocional, no.</p>
@@ -387,19 +389,19 @@
 </figure>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="7-3" data-inema-topic="modulo-7-3#topico-3" data-inema-track="7" id="topico-3">
+<section data-arckhe-module="7-3" data-arckhe-topic="modulo-7-3#topico-3" data-arckhe-track="7" id="topico-3">
 <div class="section-mark">
 <span class="where">Sección 3 de 5</span><span>·</span><span>Cámara y emoción</span>
 </div>
 <h2 class="head"><span class="num">3.</span>La cámara evoluciona con la emoción</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m7-3-t3-p1">Los seis tiempos vienen con una regla de cámara que es el motor
+<p class="lede" data-arckhe-block="m7-3-t3-p1">Los seis tiempos vienen con una regla de cámara que es el motor
               invisible de la secuencia: <strong>el movimiento de cámara tiene que evolucionar junto con la emoción</strong>. La
               distancia de cámara no es una decisión estética aislada: forma parte de la narrativa. Cuando la
               cámara correcta acompaña la emoción correcta, el público ni siquiera percibe la técnica; solo siente que la escena
               “funciona”.</p>
 <h3 class="sub">La lógica de cámara</h3>
-<p data-inema-block="m7-3-t3-p2">La regla se desglosa en cuatro asociaciones simples. <strong>Planos abiertos
+<p data-arckhe-block="m7-3-t3-p2">La regla se desglosa en cuatro asociaciones simples. <strong>Planos abiertos
               establecen la escala</strong> — son la entrada, el contexto, el aliento antes de la tensión.
               <strong>Los planos medios crean conexión</strong> — se acercan lo suficiente para que el público
               empiece a interesarse por quién está ahí. <strong>Los primeros planos aumentan la tensión</strong> — eliminan el
@@ -407,7 +409,7 @@
               urgencia</strong> — travelling, whip pan, cámara en mano: el cuerpo de la secuencia en fuga. Pasar
               del plano abierto al primer plano y de lo estático a lo dinámico es, en sí mismo, una forma de aumentar la emoción sin cambiar una
               línea del guion.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m7-3-t3-p3">Fíjate en cómo esto encaja exactamente con los seis tiempos: establecer pide
+<p data-arckhe-block="m7-3-t3-p3">Fíjate en cómo esto encaja exactamente con los seis tiempos: establecer pide
               un plano abierto; conectar pide un plano medio con push-in; perturbar pide el cambio en el ambiente; reaccionar pide el primer plano;
               revelar pide el plano de revelación; escapar pide el movimiento rápido. La fórmula y la lógica de cámara
               son lo mismo visto desde dos ángulos: una describe la emoción y la otra describe cómo la
@@ -444,8 +446,8 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m7-3-t3-p4">Ese acoplamiento entre cámara y emoción es lo que escribes en el prompt
-de cada plano de la secuencia. En vez de pedir «un plano cinematográfico», nombras el
+<p data-arckhe-block="m7-3-t3-p4">Ese acoplamiento entre cámara y emoción es lo que escribes en el prompt
+de cada plano de la secuencia. En vez de pedir «un plano carckhetográfico», nombras el
 tiempo, la emoción y el movimiento exactos, y eso es lo que hace que el generador construya una progresión en vez de
 repetir el mismo registro. El prompt de abajo arma la secuencia completa de los seis tiempos, plano a plano.</p>
 <div class="codeblock"><span class="c"># Secuencia de 6 planos — la emoción y la cámara evolucionan juntas</span>
@@ -454,30 +456,30 @@ repetir el mismo registro. El prompt de abajo arma la secuencia completa de los 
 <span class="k">Shot 2 — Connect (medium push-in):</span> plano medio, lento acercamiento al excursionista que observa el valle. Emoción: curiosidad, inquietud sutil.
 <span class="k">Shot 3 — Disrupt (environment):</span> la niebla se espesa de forma antinatural, las aves se dispersan, la luz se atenúa. Movimiento dinámico del entorno. Emoción: tensión, anticipación.
 <span class="k">Shot 4 — React (close-up):</span> primerísimo primer plano de los ojos del excursionista, que se abren más, y de su respiración entrecortada: muestra el miedo ANTES que la amenaza. Emoción: terror.
-<span class="k">Shot 5 — Reveal (reveal shot):</span> cinematic reveal of a massive shape emerging from the fog behind them. Emotion: shock, immediate danger.
+<span class="k">Shot 5 — Reveal (reveal shot):</span> carckhetic reveal of a massive shape emerging from the fog behind them. Emotion: shock, immediate danger.
 <span class="k">Shot 6 — Escape (tracking):</span> fast tracking shot as the hiker runs downhill, motion blur, whip pan. Emotion: survival, adrenaline.
 <span class="k">Regla:</span> la cámara evoluciona con la emoción: de plano abierto a primer plano, de estática a dinámica; reacción antes de la revelación.</div>
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="7-3" data-inema-topic="modulo-7-3#topico-4" data-inema-track="7" id="topico-4">
+<section data-arckhe-module="7-3" data-arckhe-topic="modulo-7-3#topico-4" data-arckhe-track="7" id="topico-4">
 <div class="section-mark">
 <span class="where">Sección 4 de 5</span><span>·</span><span>Primero la reacción</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Reacción antes de la revelación</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m7-3-t4-p1">De todas las reglas de la fórmula, una merece destacarse,
+<p class="lede" data-arckhe-block="m7-3-t4-p1">De todas las reglas de la fórmula, una merece destacarse,
               porque es la que más distingue al aficionado del profesional: <strong>reacción antes de la revelación</strong>.
               Siempre muestra la <em>emoción del personaje</em> antes de mostrar la amenaza. El miedo en el rostro es lo que
               hace que el peligro sea real y pesado para el público — la reacción le enseña al público <em>cómo sentir</em>
               lo que viene a continuación.</p>
-<p data-inema-block="m7-3-t4-p2">La lógica es contraintuitiva, pero poderosa. Si muestras al
+<p data-arckhe-block="m7-3-t4-p2">La lógica es contraintuitiva, pero poderosa. Si muestras al
               «monstruo» primero, el público evalúa: ¿da miedo? ¿está bien hecho? La amenaza se convierte en objeto de
               juicio. Pero si primero muestras al personaje <em>reaccionando</em> — los ojos muy abiertos, la respiración contenida, el cuerpo paralizado — el público <em>hereda</em> esa emoción incluso antes de
               ver la causa. Cuando llega la revelación, cae sobre un terreno emocional ya preparado. El miedo
               del personaje se convierte en el miedo del público.<span class="sidenote-ref">4</span></p>
 <h3 class="sub">Retrasar y amplificar</h3>
-<p data-inema-block="m7-3-t4-p3">La misma lógica rige el tiempo de la revelación: <em>posponer la revelación
+<p data-arckhe-block="m7-3-t4-p3">La misma lógica rige el tiempo de la revelación: <em>posponer la revelación
               aumenta exponencialmente su impacto</em>. Cada segundo que mantienes la amenaza fuera de cuadro —
               mientras crece la reacción— carga el resorte. El error de principiante es apresurarse:
               muestra la amenaza de inmediato, sin construirla, y gasta de una sola vez todo el potencial de impacto. El profesional
@@ -510,7 +512,7 @@ repetir el mismo registro. El prompt de abajo arma la secuencia completa de los 
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m7-3-t4-p4">En términos de prompt, esto significa algo práctico: el plano de
+<p data-arckhe-block="m7-3-t4-p4">En términos de prompt, esto significa algo práctico: el plano de
               <em>reacción</em> (tiempo 4) debe generarse y montarse <strong>antes</strong> del plano de
               <em>revelación</em> (tiempo 5), aunque los crees fuera de orden. En la descripción del plano de reacción,
               concéntrate por completo en el rostro y el cuerpo del personaje — todavía nada de la amenaza. Deja la causa para
@@ -518,29 +520,29 @@ repetir el mismo registro. El prompt de abajo arma la secuencia completa de los 
 </div>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="7-3" data-inema-topic="modulo-7-3#topico-5" data-inema-track="7" id="topico-5">
+<section data-arckhe-module="7-3" data-arckhe-topic="modulo-7-3#topico-5" data-arckhe-track="7" id="topico-5">
 <div class="section-mark">
 <span class="where">Sección 5 de 5</span><span>·</span><span>Costura</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Transiciones, ritmo y continuidad</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m7-3-t5-p1">Los seis tiempos le dan a <em>estructura</em>; queda la
+<p class="lede" data-arckhe-block="m7-3-t5-p1">Los seis tiempos le dan a <em>estructura</em>; queda la
               <em>costura</em> — lo que hace que los planos parezcan una sola película y no clips pegados. Tres elementos hacen ese trabajo: <strong>transición</strong>, <strong>ritmo</strong> e
               <strong>continuidad</strong>. Casi nunca se notan cuando están bien hechos, pero, cuando fallan, el
               público siente de inmediato la costura y la ilusión se rompe.</p>
 <h3 class="sub">Transición — cómo un plano da paso al siguiente</h3>
-<p data-inema-block="m7-3-t5-p2">La transición es el puente entre dos planos. El corte directo mantiene la energía y la claridad, y la transición predeterminada casi siempre es la mejor. El whip pan y el desenfoque de movimiento transmiten urgencia, útiles cuando hay que escapar. Pero la mejor transición suele ser invisible:
+<p data-arckhe-block="m7-3-t5-p2">La transición es el puente entre dos planos. El corte directo mantiene la energía y la claridad, y la transición predeterminada casi siempre es la mejor. El whip pan y el desenfoque de movimiento transmiten urgencia, útiles cuando hay que escapar. Pero la mejor transición suele ser invisible:
               <em>match on action</em>, en la que un movimiento iniciado en un plano se completa en el siguiente, o
               <em>coincidencia emocional</em>, en la que el estado emocional fluye de uno a otro sin sobresaltos. La
               pregunta que debes hacerte: el final de este plano <em>prepara</em> ¿la entrada del siguiente?</p>
 <h3 class="sub">Ritmo: la duración cuenta la historia</h3>
-<p data-inema-block="m7-3-t5-p3">El ritmo es la duración de cada plano y la velocidad del cambio entre ellos
+<p data-arckhe-block="m7-3-t5-p3">El ritmo es la duración de cada plano y la velocidad del cambio entre ellos
               — y es <em>e</em> narrativa. Los planos largos respiran: dan peso, calma, contemplación;
               sirven para establecer y conectar. Los planos cortos aceleran el pulso: los cortes rápidos al perturbar, al
               reaccionar y al escapar impulsan la adrenalina. Aquí reaparece la regla de oro de la lección: <em>variar</em>.
               Todo lo lento aburre; todo lo rápido agota. La secuencia respira cuando alterna —y el pico (la revelación) gana fuerza precisamente por el contraste con lo que vino antes.<span class="sidenote-ref">5</span></p>
 <h3 class="sub">Continuidad — el mismo mundo de principio a fin</h3>
-<p data-inema-block="m7-3-t5-p4">La continuidad es lo que mantiene la ilusión de un espacio único: el mismo
+<p data-arckhe-block="m7-3-t5-p4">La continuidad es lo que mantiene la ilusión de un espacio único: el mismo
               personaje, la misma luz, la misma dirección del movimiento, la misma paleta entre planos. En el cine de
               IA esto es un desafío real: cada generación tiende a reinventar pequeños detalles. Por eso, ancla
               todo lo que puedas: describe al personaje con las mismas palabras en cada plano, fija la fuente y el color de la luz,
@@ -548,8 +550,8 @@ repetir el mismo registro. El prompt de abajo arma la secuencia completa de los 
               derecha). Las rupturas de continuidad —el abrigo que cambia de color, la luz que pasa de cálida a
               fría sin motivo— son lo que más delata una secuencia montada a ciegas.</p>
 <h3 class="sub">La tarea que cierra la clase</h3>
-<p data-inema-block="m7-3-t5-p5">El ejercicio propuesto es directo y vale la pena hacerlo: crea tu propia
-              secuencia cinematográfica de diez segundos con la fórmula: establecer, conectar, perturbar,
+<p data-arckhe-block="m7-3-t5-p5">El ejercicio propuesto es directo y vale la pena hacerlo: crea tu propia
+              secuencia carckhetográfica de diez segundos con la fórmula: establecer, conectar, perturbar,
               reaccionar, revelar, escapar; luego responde tres preguntas, que son el verdadero objetivo del
               módulo. <strong>(1)</strong> ¿Cómo evoluciona la emoción a lo largo de tu secuencia? <strong>(2)</strong> ¿Por
               qué el movimiento de cámara elegido sostiene la narrativa? <strong>(3)</strong> ¿Por qué la secuencia
@@ -585,7 +587,7 @@ repetir el mismo registro. El prompt de abajo arma la secuencia completa de los 
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m7-3-t5-p6">Resume esta lección en una frase: <em>una secuencia no es una suma de
+<p data-arckhe-block="m7-3-t5-p6">Resume esta lección en una frase: <em>una secuencia no es una suma de
               planos — es una emoción que evoluciona, sostenida por una cámara que evoluciona y enlazada por
               la transición, el ritmo y la continuidad.</em> Ya sabes construir la escena (propósito) y encadenarlas
               (secuencia). La última clase lo une todo: cómo tratar una secuencia entera como una obra, desde el primer
@@ -626,28 +628,28 @@ crea el sentido; el contenido de cada plano puede cambiar, la curva no.</p></div
 <section aria-label="Mi recorrido — progreso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Mi recorrido</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir cuaderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir cuaderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">En este módulo</div>
-<div class="v" data-inema-meter="modulo:7-3">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secciones leídas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:7-3">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secciones leídas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">En la ruta 7</div>
-<div class="v" data-inema-meter="trilha:7">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">temas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:7">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">temas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">En el curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">recorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">recorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -656,7 +658,7 @@ crea el sentido; el contenido de cada plano puede cambiar, la curva no.</p></div
 <div class="nextup">
 <div class="txt">
 <div class="k">Continuar</div>
-<div class="t">Módulo 7.4 — El arte de la secuencia cinematográfica</div>
+<div class="t">Módulo 7.4 — El arte de la secuencia carckhetográfica</div>
 </div>
 <a class="go" href="modulo-7-4.html">Siguiente →</a>
 </div>
@@ -664,26 +666,26 @@ crea el sentido; el contenido de cada plano puede cambiar, la curva no.</p></div
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margen: notas del autor, definiciones y tu panel de aprendizaje" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-7-3#topico-1"></aside>
+<aside data-arckhe-rail="modulo-7-3#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Progresión.</b> La evolución de la tensión, la cámara y el ritmo a lo largo del tiempo. Es lo que convierte una secuencia
-          en cinematográfica, y lo que falta cuando planos hermosos parecen desconectados.
+          en carckhetográfica, y lo que falta cuando planos hermosos parecen desconectados.
         </aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fuente</div>
-          Lección 21 del programa <i>AI Filmmaking</i> — “Building Cinematic Sequences”. El cambio de
+          Lección 21 del programa <i>AI Filmmaking</i> — “Building Carckhetic Sequences”. El cambio de
           mentalidad: <i>¿qué emoción debe sentir el público ahora?</i>
 </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-7-3#topico-2"></aside>
+<aside data-arckhe-rail="modulo-7-3#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Los seis tiempos.</b> Establecer (escala), conectar (emoción), perturbar (tensión), reaccionar (inmersión),
 revelar (recompensa), escapar (impulso). La curva: curiosidad → ... → supervivencia.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-7-3#topico-3"></aside>
+<aside data-arckhe-rail="modulo-7-3#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Lógica de cámara.</b> Plano general = escala; plano medio = conexión; primer plano = tensión; movimiento dinámico = urgencia. Pasar del plano general al primer plano y de lo estático a lo dinámico ya aumenta la emoción.
@@ -694,14 +696,14 @@ revelar (recompensa), escapar (impulso). La curva: curiosidad → ... → superv
           cámara la sirve. Equivocarse con la cámara en un tiempo bloquea la progresión.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-7-3#topico-4"></aside>
+<aside data-arckhe-rail="modulo-7-3#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Reacción antes de la revelación.</b> Mostrar la emoción del personaje antes de la amenaza. Su miedo se convierte en el
           miedo del público; mostrar la amenaza primero la convierte en objeto de juicio.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-7-3#topico-5"></aside>
+<aside data-arckhe-rail="modulo-7-3#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Continuidad.</b> Mantener el mismo mundo entre planos: personaje, luz, dirección del movimiento, paleta.
@@ -717,7 +719,7 @@ revelar (recompensa), escapar (impulso). La curva: curiosidad → ... → superv
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Cuaderno del estudiante</span>
+<span>ARCKHé AI · Cuaderno del estudiante</span>
 <span class="pg">Módulo 7.3 — folio iii</span>
 <span>Compuesto en Spectral &amp; Source Serif 4</span>
 </footer>
@@ -727,8 +729,8 @@ revelar (recompensa), escapar (impulso). La curva: curiosidad → ... → superv
        =================================================================== -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

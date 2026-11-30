@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha6/modulo-6-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha6/modulo-6-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha6/modulo-6-2.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha6/modulo-6-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-6-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha6/modulo-6-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha6/modulo-6-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha6/modulo-6-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha6/modulo-6-2.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha6/modulo-6-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-6-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha6/modulo-6-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Skip to content</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:6-2"><span data-inema-meter-frac=""><strong>0</strong> of 5</span></span> read</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:6-2"><span data-arckhe-meter-frac=""><strong>0</strong> of 5</span></span> read</span>
 <div aria-label="Reading theme" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Role</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Dark</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Role</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Dark</button>
 </div>
 <div aria-label="Reading source" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible—maximum legibility" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible—maximum legibility" type="button">Aa↹</button>
 </div>
 <div aria-label="Text size" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Line width" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Narrow</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medium</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Wide</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Narrow</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medium</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Wide</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Module <b>6.2</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Section 1 of 5</span>
+<span data-arckhe-section-counter="">Section 1 of 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        My journey <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        My journey <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -210,7 +212,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Module summary" class="toc" data-inema-toc="">
+<nav aria-label="Module summary" class="toc" data-arckhe-toc="">
 <p class="toc-head">Summary — five mechanisms</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -222,26 +224,26 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="6-2" data-inema-topic="modulo-6-2#topico-1" data-inema-track="6" id="topico-1">
+<section data-arckhe-module="6-2" data-arckhe-topic="modulo-6-2#topico-1" data-arckhe-track="6" id="topico-1">
 <div class="section-mark">
 <span class="where">Section 1 of 5</span><span>·</span><span>Motivation</span>
 </div>
 <h2 class="head"><span class="num">1.</span>Motivation before movement</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m6-2-t1-p1">Many creators believe that a believable AI character
-              comes from realistic graphics, smooth animation, or cinematic lighting. In practice, most
+<p class="lede dropcap" data-arckhe-block="m6-2-t1-p1">Many creators believe that a believable AI character
+              comes from realistic graphics, smooth animation, or carckhetic lighting. In practice, most
               fail for a much simpler reason: <strong>the performance feels emotionally empty.</strong><span class="sidenote-ref">1</span>
               The character looks real, moves correctly, is framed beautifully — and still
-              feels artificial. Why? Because movement alone isn’t performance. In cinema, <em>movement isn’t
+              feels artificial. Why? Because movement alone isn’t performance. In carckhe, <em>movement isn’t
               performance—emotion is performance.</em></p>
-<p data-inema-block="m6-2-t1-p2">Every time the audience sees a character, they unconsciously ask a
+<p data-arckhe-block="m6-2-t1-p2">Every time the audience sees a character, they unconsciously ask a
               question: <em>does this person seem alive?</em> If the answer wavers, emotional immersion disappears. What
               makes a character feel alive isn’t the pixel: it’s emotion, intention, reaction, timing, and behavior. A
               blink becomes emotion, a pause becomes thought, breathing creates tension, attention reveals the truth.
               The first mechanism of all is therefore the most basic and the most overlooked:
               the <span class="dfn"><details class="dfn"><summary>motivation before movement</summary><span class="body"><b>Motivation before movement</b>: every believable gesture starts with an emotional reason. Fear creates hesitation; confidence creates direction; curiosity creates observation. Movement without a reason feels mechanical.</span></details></span>.</p>
 <h3 class="sub">Why this works</h3>
-<p data-inema-block="m6-2-t1-p3">Real people never move at random. Fear causes hesitation; confidence, direct movement; anxiety, uncertainty; curiosity, observation. Human behavior always follows an emotional intention, even in the smallest gestures. Compare: a character enters a room, hesitates at the door, scans the space with their eyes, and subtly adjusts their posture before entering—the movement is convincing because it seems emotionally motivated. The weak AI version has the character walk forward with technically correct animation but no emotional reason behind it—everything seems right, yet still feels disconnected.<span class="sidenote-ref">2</span> The
+<p data-arckhe-block="m6-2-t1-p3">Real people never move at random. Fear causes hesitation; confidence, direct movement; anxiety, uncertainty; curiosity, observation. Human behavior always follows an emotional intention, even in the smallest gestures. Compare: a character enters a room, hesitates at the door, scans the space with their eyes, and subtly adjusts their posture before entering—the movement is convincing because it seems emotionally motivated. The weak AI version has the character walk forward with technically correct animation but no emotional reason behind it—everything seems right, yet still feels disconnected.<span class="sidenote-ref">2</span> The
               formula: <strong>emotion plus intention equals movement.</strong></p>
 </div>
 <!-- recall ativo: pare e preveja -->
@@ -288,7 +290,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m6-2-t1-p4">For the generator, this becomes an instruction: describe the <em>reason</em> before
+<p data-arckhe-block="m6-2-t1-p4">For the generator, this becomes an instruction: describe the <em>reason</em> before
               the action. The prompt below doesn't ask for “character enters the room”; it asks for the hesitation, the
               sweep of the gaze, and the shift in posture that give the movement meaning.</p>
 <div class="codeblock"><span class="c"># Motivation before movement — the emotional reason guides the gesture</span>
@@ -302,23 +304,23 @@
 </div>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="6-2" data-inema-topic="modulo-6-2#topico-2" data-inema-track="6" id="topico-2">
+<section data-arckhe-module="6-2" data-arckhe-topic="modulo-6-2#topico-2" data-arckhe-track="6" id="topico-2">
 <div class="section-mark">
 <span class="where">Section 2 of 5</span><span>·</span><span>Micro &amp; eyes</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Micro acting and the eyes</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-2-t2-p1">The second mechanism is <strong>micro-performance</strong>:
+<p class="lede" data-arckhe-block="m6-2-t2-p1">The second mechanism is <strong>micro-performance</strong>:
               small details create emotional truth. Eye contact, blinking rhythm, jaw tension,
               breathing, hesitation — minimal behavior often says more than a page of dialogue.
               A character says “I’m fine,” but the detail betrays them: the glance away for half a second, the
               swallowing. The formula is simple: <strong>small movement equals big emotion.</strong></p>
 <h3 class="sub">Eyes create humanity</h3>
-<p data-inema-block="m6-2-t2-p2">The twin mechanism is <strong>eye performance</strong>. Almost
+<p data-arckhe-block="m6-2-t2-p2">The twin mechanism is <strong>eye performance</strong>. Almost
               nothing happens physically: a character simply listens, but something feels emotionally alive. The focus
               shifts subtly, attention moves naturally, a slight hesitation appears in the eyes—and
               suddenly the audience feels that <em>what that person is thinking</em>, present, alive. The weak version of AI delivers a realistic face with emotionally empty eyes: no inner thought, no focus, no psychological intent behind the expression—and the illusion breaks.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m6-2-t2-p3">Why it works: we instinctively seek out the eyes in search of emotional truth, because the eyes reveal attention, attention reveals thought, and thought creates the sense of an inner life. We look at the face and ask—what does this person feel? What are they hiding? What are they thinking? Even a subtle eye movement can make a character believable; a dead stare feels artificial right away. <em>When the eyes look alive, the character seems alive.</em> The formula:
+<p data-arckhe-block="m6-2-t2-p3">Why it works: we instinctively seek out the eyes in search of emotional truth, because the eyes reveal attention, attention reveals thought, and thought creates the sense of an inner life. We look at the face and ask—what does this person feel? What are they hiding? What are they thinking? Even a subtle eye movement can make a character believable; a dead stare feels artificial right away. <em>When the eyes look alive, the character seems alive.</em> The formula:
               <strong>eyes equal inner thought.</strong></p>
 </div>
 <!-- figura 2: micro-sinais do rosto -->
@@ -356,7 +358,7 @@
 <p>The happy path above is enough. This layer is a useful warning about the opposite mistake.</p>
 <p>If the micro-performance fails because of <em>lack</em> of detail (dead eyes, neutral face), the opposite mistake
                 is just as common: AI performance often uses <strong>too much movement</strong>.
-                Excessive gestures make the performance seem exaggerated and emotionally confusing—the character is gesturing all the time, and the audience doesn’t know where to look. Real cinematic behavior is
+                Excessive gestures make the performance seem exaggerated and emotionally confusing—the character is gesturing all the time, and the audience doesn’t know where to look. Real carckhetic behavior is
                 <em>controlled, intentional, and emotionally specific</em>. The less-is-more rule applies: one right detail
                 (a single glance away) communicates more than ten generic gestures. When writing the prompt,
                 ask for <em>one</em> one clear signal per beat, not a choreography of tics.</p>
@@ -364,23 +366,23 @@
 </details>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="6-2" data-inema-topic="modulo-6-2#topico-3" data-inema-track="6" id="topico-3">
+<section data-arckhe-module="6-2" data-arckhe-topic="modulo-6-2#topico-3" data-arckhe-track="6" id="topico-3">
 <div class="section-mark">
 <span class="where">Section 3 of 5</span><span>·</span><span>Timing</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Emotional timing: emotion takes time</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-2-t3-p1">The third mechanism and the <strong>emotional timing</strong>,
+<p class="lede" data-arckhe-block="m6-2-t3-p1">The third mechanism and the <strong>emotional timing</strong>,
               and perhaps it’s what most distinguishes the believable from the mechanical. Real emotion takes time. A character gets
               terrible news—the weak AI performance reacts <em>at the right moment</em>: immediate sadness,
               immediate shock, immediate tears. Technically, the emotion is there; emotionally, the moment feels false.</p>
-<p data-inema-block="m6-2-t3-p2">Cinematic performance works differently. The character
+<p data-arckhe-block="m6-2-t3-p2">Carckhetic performance works differently. The character
               <em>freezes</em>. Breathing changes. Silence falls. He blinks and looks away. The emotion comes in
               <em>gradually</em>, instead of arriving instantly—and suddenly the audience feels something real. The performance is convincing because the emotion seems <span class="dfn"><details class="dfn"><summary>processed</summary><span class="body"><b>Processed emotion</b>: the reaction that passes through the character before it’s expressed — the freeze, the delay, the silence. The opposite of emotion “switched on,” which appears fully formed in the first frame.</span></details></span>,
               not portrayed.<span class="sidenote-ref">4</span> People process shock before
               expressing it: fear creates hesitation, pain often leads to silence. Emotional realism often comes from the <em>delay</em>.</p>
-<p data-inema-block="m6-2-t3-p3">Sometimes the emotional pause becomes more powerful than the reaction itself,
-              because the audience fills the silence with its imagination. In cinema, <em>processing the emotion
+<p data-arckhe-block="m6-2-t3-p3">Sometimes the emotional pause becomes more powerful than the reaction itself,
+              because the audience fills the silence with its imagination. In carckhe, <em>processing the emotion
               becomes the emotion</em>. The formula: <strong>pauses plus delay equals human performance.</strong> For the
               generator, this means explicitly asking for the beats in time—the freeze, the breath that
               changes, the delay before the reaction—instead of asking for “she cries.”</p>
@@ -408,13 +410,13 @@
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="6-2" data-inema-topic="modulo-6-2#topico-4" data-inema-track="6" id="topico-4">
+<section data-arckhe-module="6-2" data-arckhe-topic="modulo-6-2#topico-4" data-arckhe-track="6" id="topico-4">
 <div class="section-mark">
 <span class="where">Section 4 of 5</span><span>·</span><span>Body &amp; rhythm</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Body language and performance rhythm</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-2-t4-p1">The fourth mechanism: the body reveals psychology. A
+<p class="lede" data-arckhe-block="m6-2-t4-p1">The fourth mechanism: the body reveals psychology. A
               character says “so good to see you,” but body language changes everything. A confident person
               sits leaning forward, back relaxed, posture firm. A nervous person avoids eye contact
               and subtly shifts their weight. A distressed person barely moves, but the tension shows in their hands and
@@ -422,16 +424,16 @@
               The dialogue stays identical; the emotion changes completely.<span class="sidenote-ref">5</span> Words
               can lie; posture can't. The formula: <strong>posture equals psychology.</strong></p>
 <h3 class="sub">Stillness creates power — the rhythm of performance</h3>
-<p data-inema-block="m6-2-t4-p2">The fifth mechanism is <strong>performance rhythm</strong>, and it
+<p data-arckhe-block="m6-2-t4-p2">The fifth mechanism is <strong>performance rhythm</strong>, and it
               corrects the most visible mistake in AI scenes: constant motion. Many beginner clips
               <em>never stop</em> — the characters walk, gesture, react, and speak nonstop, everything active
-              all the time. The result feels noisy because uninterrupted movement destroys emotional focus. Cinematic
+              all the time. The result feels noisy because uninterrupted movement destroys emotional focus. Carckhetic
               performance follows rhythm: stillness creates attention, and movement gains meaning
               precisely because <em>interrupts</em> the stillness.</p>
-<p data-inema-block="m6-2-t4-p3">Emotional pauses create pressure; small reactions suddenly
+<p data-arckhe-block="m6-2-t4-p3">Emotional pauses create pressure; small reactions suddenly
               seem important. A dangerous character may move very little; a confident one tends to stay still;
               a nervous one fidgets subtly. Emotional pacing changes how the audience reads the behavior. The
-              formula that completes the mechanism: <strong>stillness plus movement plus stillness equals cinematic rhythm.</strong> Meaning doesn’t come from always moving—it comes from moving <em>at the right
+              formula that completes the mechanism: <strong>stillness plus movement plus stillness equals carckhetic rhythm.</strong> Meaning doesn’t come from always moving—it comes from moving <em>at the right
               time</em>.</p>
 </div>
 <!-- figura 3: ritmo quietude-movimento-quietude -->
@@ -440,7 +442,7 @@
 <svg aria-label="Diagram of a performance timeline: two flat stretches of stillness frame a peak of movement; compared with a line of constant movement that becomes noisy and unfocused." class="diagram" role="img" viewbox="0 0 720 200">
 <line class="rule-stroke" stroke-width="1" x1="20" x2="700" y1="120" y2="120"></line>
 <text class="faint" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1.2" x="30" y="140">TIME →</text>
-<!-- linha cinematografica -->
+<!-- linha carckhetografica -->
 <path class="accent-stroke" d="M40 96 L220 96 C 280 96, 300 36, 360 36 C 420 36, 440 96, 500 96 L680 96" fill="none" stroke-width="2.4"></path>
 <text class="ink-soft" font-family="Source Serif 4, serif" font-size="10.5" text-anchor="middle" x="130" y="86">stillness</text>
 <text class="ink" font-family="Spectral, serif" font-size="12" font-style="italic" text-anchor="middle" x="360" y="28">movement</text>
@@ -453,30 +455,30 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m6-2-t4-p4">Bringing the five together: <em>emotion plus micro-acting plus timing plus
-              body language plus eye performance equals a believable character.</em> Or, even more simply— <strong>if the character feels something, the audience feels something.</strong> Cinematic performance isn't about movement; it's about inner emotion made visible through behavior. But one problem is unique to AI, and none of the five rules can solve it alone: maintaining the <em>same</em> character between shots.</p>
+<p data-arckhe-block="m6-2-t4-p4">Bringing the five together: <em>emotion plus micro-acting plus timing plus
+              body language plus eye performance equals a believable character.</em> Or, even more simply— <strong>if the character feels something, the audience feels something.</strong> Carckhetic performance isn't about movement; it's about inner emotion made visible through behavior. But one problem is unique to AI, and none of the five rules can solve it alone: maintaining the <em>same</em> character between shots.</p>
 </div>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="6-2" data-inema-topic="modulo-6-2#topico-5" data-inema-track="6" id="topico-5">
+<section data-arckhe-module="6-2" data-arckhe-topic="modulo-6-2#topico-5" data-arckhe-track="6" id="topico-5">
 <div class="section-mark">
 <span class="where">Section 5 of 5</span><span>·</span><span>Consistency</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Consistent identity across shots</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-2-t5-p1">One convincing performance in a single clip isn’t enough:
-              cinema happens across multiple shots, and the audience needs to recognize that it’s the <em>same</em> person from one
+<p class="lede" data-arckhe-block="m6-2-t5-p1">One convincing performance in a single clip isn’t enough:
+              carckhe happens across multiple shots, and the audience needs to recognize that it’s the <em>same</em> person from one
               cut to the next. This is where AI’s typical weakness lies — the <span class="dfn"><details class="dfn"><summary>identity drift</summary><span class="body"><b>Identity drift</b> (identity drift): the generator's tendency to change a face, age, hair color, clothing, or features from one generation to another, breaking the sense that it's the same character.</span></details></span>:
               the face changes subtly, the age shifts, the clothes change color, and the illusion of continuity breaks.
               A character who looks different in every shot destroys the dialogue scene before the acting
               even matters.</p>
 <h3 class="sub">Anchor identity before emotion</h3>
-<p data-inema-block="m6-2-t5-p2">The discipline is to treat identity as a constant that travels with the
+<p data-arckhe-block="m6-2-t5-p2">The discipline is to treat identity as a constant that travels with the
               character through every shot. Lock in a <strong>reference portrait</strong> and describe the same defining traits in every prompt — age, face shape, hair color and cut, skin tone, marks, outfit, palette — and let only what <em>should</em> vary: the emotion, the
               pose, the framing, the scene lighting. Where the tool offers it, use <em>image reference</em> or
               <em>character reference</em> from the same portrait; keep a textual “character sheet”
               and paste the same identity block at the start of every generation.<span class="sidenote-ref">6</span></p>
-<p data-inema-block="m6-2-t5-p3">The practical rule: <em>what defines who the character is never changes between shots; only what they feel and how the camera sees them changes.</em> The prompt below deliberately separates
+<p data-arckhe-block="m6-2-t5-p3">The practical rule: <em>what defines who the character is never changes between shots; only what they feel and how the camera sees them changes.</em> The prompt below deliberately separates
               these two layers — a fixed identity block, reused for every shot, and
               a variable performance and camera block.</p>
 <div class="codeblock"><span class="c"># Character consistency between shots — FIXED block + VARIABLE block</span>
@@ -524,7 +526,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m6-2-t5-p4">Capture the module in one sentence: <em>an AI character is convincing
+<p data-arckhe-block="m6-2-t5-p4">Capture the module in one sentence: <em>an AI character is convincing
               when they feel before they move, show emotion in the details, let time do its work — and remain the
               same from one shot to the next.</em> With the performance and consistency in place, the next lesson
               moves the camera closer: how close-ups and emotional shots turn that subtle performance into something the
@@ -551,7 +553,7 @@
 <summary><span class="qn">03</span><span>Why does “moving all the time” weaken a performance?</span><span class="reveal">Reveal</span></summary>
 <div class="ans"><p>Because constant movement destroys emotional focus — it becomes noisy. The
               meaning comes from the <em>rhythm</em>: stillness creates attention, and movement carries weight because it interrupts the
-              stillness. Stillness plus movement plus stillness equals cinematic rhythm.</p></div>
+              stillness. Stillness plus movement plus stillness equals carckhetic rhythm.</p></div>
 </details>
 <details class="q-item">
 <summary><span class="qn">04</span><span>What discipline keeps the same character consistent across multiple shots?</span><span class="reveal">Reveal</span></summary>
@@ -565,28 +567,28 @@
 <section aria-label="My journey — consolidated progress" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> My journey</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Open notebook →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Open notebook →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">In this module</div>
-<div class="v" data-inema-meter="modulo:6-2">
-<span data-inema-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">sections read</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:6-2">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">sections read</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">In track 6</div>
-<div class="v" data-inema-meter="trilha:6">
-<span data-inema-meter-frac=""><strong>0</strong> of 19</span> <span class="nm">topics</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:6">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 19</span> <span class="nm">topics</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">In the course</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> of 138</span> <span class="nm">covered</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 138</span> <span class="nm">covered</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -603,7 +605,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margin: author notes, definitions, and your learning dashboard" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-6-2#topico-1"></aside>
+<aside data-arckhe-rail="modulo-6-2#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Motivation before movement.</b> Every believable gesture begins with an emotional reason. Fear creates
@@ -612,10 +614,10 @@
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Source</div>
           Lesson 17 of the program <i>AI Filmmaking</i> — “AI Character Performance.” The thesis:
-          <i>in cinema, movement isn’t performance; emotion is performance</i>.
+          <i>in carckhe, movement isn’t performance; emotion is performance</i>.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-6-2#topico-2"></aside>
+<aside data-arckhe-rail="modulo-6-2#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Micro-acting.</b> The smallest cue — a glance away, the rhythm of a blink, tension in the
@@ -627,14 +629,14 @@
           sense of inner life. Dead eyes break the illusion instantly.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-6-2#topico-3"></aside>
+<aside data-arckhe-rail="modulo-6-2#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Emotional timing.</b> The emotion comes in gradually—freeze, breathe, delay—instead
           of arriving at full intensity. Processing the emotion becomes the emotion. A pause plus a delay equals a human performance.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-6-2#topico-4"></aside>
+<aside data-arckhe-rail="modulo-6-2#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Performance rhythm.</b> Stillness → movement → stillness. Movement carries weight because
@@ -645,7 +647,7 @@
           The body betrays the words: the same dialogue changes meaning depending on posture. A confident person leans forward; a nervous person shifts their weight; a broken person hunches. Posture = psychology.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-6-2#topico-5"></aside>
+<aside data-arckhe-rail="modulo-6-2#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Identity drift.</b> The generator’s tendency to change a face, age, hair, or outfit between
@@ -660,7 +662,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Student Notebook</span>
+<span>ARCKHé AI · Student Notebook</span>
 <span class="pg">Module 6.2 — folio ii</span>
 <span>Set in Spectral &amp; Source Serif 4</span>
 </footer>
@@ -670,8 +672,8 @@
        =================================================================== -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

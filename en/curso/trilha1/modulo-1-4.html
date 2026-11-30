@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha1/modulo-1-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha1/modulo-1-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha1/modulo-1-4.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha1/modulo-1-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha1/modulo-1-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha1/modulo-1-4.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Skip to content</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:1-4"><span data-inema-meter-frac=""><strong>0</strong> of 5</span></span> read</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:1-4"><span data-arckhe-meter-frac=""><strong>0</strong> of 5</span></span> read</span>
 <div aria-label="Reading theme" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Role</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Dark</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Role</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Dark</button>
 </div>
 <div aria-label="Reading source" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible—maximum legibility" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible—maximum legibility" type="button">Aa↹</button>
 </div>
 <div aria-label="Text size" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Line width" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Narrow</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medium</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Wide</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Narrow</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medium</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Wide</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Module <b>1.4</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Section 1 of 5</span>
+<span data-arckhe-section-counter="">Section 1 of 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        My journey <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        My journey <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -192,7 +194,7 @@
 <p class="kicker">Module 1.4 · Track 1 · Fundamentals (Light)</p>
 <h1 class="module">From the Frame to <em>Movement</em></h1>
 <p class="deck">The point where the project stops being a series of images and starts to feel like a film.
-          AI doesn’t “make it cinematic” on its own — it executes what you describe. And almost
+          AI doesn’t “make it carckhetic” on its own — it executes what you describe. And almost
           every weak result comes from unclear camera direction, not a bad idea.</p>
 <p class="read-meta">
 <span class="here">Reading now</span>
@@ -210,7 +212,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Module summary" class="toc" data-inema-toc="">
+<nav aria-label="Module summary" class="toc" data-arckhe-toc="">
 <p class="toc-head">Summary — five movements</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -222,21 +224,21 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="1-4" data-inema-topic="modulo-1-4#topico-1" data-inema-track="1" id="topico-1">
+<section data-arckhe-module="1-4" data-arckhe-topic="modulo-1-4#topico-1" data-arckhe-track="1" id="topico-1">
 <div class="section-mark">
 <span class="where">Section 1 of 5</span><span>·</span><span>Sequence</span>
 </div>
 <h2 class="head"><span class="num">1.</span>Sequence first: order is the story</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m1-4-t1-p1">You’re not generating random clips. You’re
+<p class="lede dropcap" data-arckhe-block="m1-4-t1-p1">You’re not generating random clips. You’re
               building a <em>controlled sequence</em>, where each shot connects, flows, and supports the story—and this is where the project truly starts to look like a film.<span class="sidenote-ref">1</span>
               Before animating anything, we return to the storyboard and organize all the shots in the <strong>correct narrative order</strong>. This is the order that defines the flow. If the sequence is wrong, the entire video
               will feel disconnected — no matter how good each clip is on its own.</p>
-<p data-inema-block="m1-4-t1-p2">At this point, you already have three things ready from Module 1.3: a
+<p data-arckhe-block="m1-4-t1-p2">At this point, you already have three things ready from Module 1.3: a
               sequence of shots, structured prompts, and a working pipeline. Now everything comes down to a single
               question: <strong>how clearly you describe the movement.</strong> Most weak results
               don’t come from bad ideas—they come from unclear camera direction. AI doesn’t make things
-              cinematic on its own; it <em>executes</em> what you say. That’s why this lesson spends time on the grammar of movement before pressing “generate.”</p>
+              carckhetic on its own; it <em>executes</em> what you say. That’s why this lesson spends time on the grammar of movement before pressing “generate.”</p>
 </div>
 <!-- figura 1: ordem certa x errada -->
 <figure class="figure">
@@ -286,20 +288,20 @@
 </div>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="1-4" data-inema-topic="modulo-1-4#topico-2" data-inema-track="1" id="topico-2">
+<section data-arckhe-module="1-4" data-arckhe-topic="modulo-1-4#topico-2" data-arckhe-track="1" id="topico-2">
 <div class="section-mark">
 <span class="where">Section 2 of 5</span><span>·</span><span>Shot-by-shot prompt</span>
 </div>
 <h2 class="head"><span class="num">2.</span>One animation prompt per shot</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-4-t2-p1">With the sequence in place, we add a node to
+<p class="lede" data-arckhe-block="m1-4-t2-p1">With the sequence in place, we add a node to
               <em>assistant</em> to generate the video prompts from the script, and then a <em>list node</em>
               that creates an animation prompt <strong>separated for each shot</strong>. This is the most critical stage
               of the pipeline: the overall quality of the final video depends on how detailed and well-crafted these
               prompts are. The rule is blunt and true — <strong>better prompts, better video.</strong> You
               can generate the prompts in an external assistant or within the node itself; choose what works for
               you.<span class="sidenote-ref">2</span></p>
-<p data-inema-block="m1-4-t2-p2">The simple structure of a good animation prompt—which the next
+<p data-arckhe-block="m1-4-t2-p2">The simple structure of a good animation prompt—which the next
               section explains—is <strong>subject + setting + camera movement + style</strong>. Think of
               each shot as a combination of just three things: <em>where the camera is</em>, <em>how it
               moves</em> e <em>what the subject does</em>. If these three are clear, the result works. A
@@ -308,7 +310,7 @@
 </div>
 <!-- prompt pronto: estrutura por plano -->
 <div class="prose">
-<p data-inema-block="m1-4-t2-p3">A ready-to-use animation prompt, in the structure that always works:</p>
+<p data-arckhe-block="m1-4-t2-p3">A ready-to-use animation prompt, in the structure that always works:</p>
 <div class="codeblock"><span class="c"># Animation prompt for each shot — subject + environment + camera + style</span>
 lone samurai walking across a rainy suspension bridge,
 <span class="c"># environment</span>
@@ -316,7 +318,7 @@ heavy fog drifting through the canyon, wind moving his robe,
 <span class="c"># camera (ONE clear movement)</span>
 slow tracking shot following him from the side,
 <span class="c"># style (ONE style)</span>
-steadycam, cinematic lighting, shallow depth of field</div>
+steadycam, carckhetic lighting, shallow depth of field</div>
 </div>
 <details class="go-deeper">
 <summary><span class="chev">▸</span> Going deeper: why the prompt carries so much weight here
@@ -331,24 +333,24 @@ steadycam, cinematic lighting, shallow depth of field</div>
 </details>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="1-4" data-inema-topic="modulo-1-4#topico-3" data-inema-track="1" id="topico-3">
+<section data-arckhe-module="1-4" data-arckhe-topic="modulo-1-4#topico-3" data-arckhe-track="1" id="topico-3">
 <div class="section-mark">
 <span class="where">Section 3 of 5</span><span>·</span><span>Camera</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Camera movement: the practical guide</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-4-t3-p1">You don’t need complex prompts — you need
-              <em>clear direction</em>. If the camera movement is intentional, the video already feels cinematic.
+<p class="lede" data-arckhe-block="m1-4-t3-p1">You don’t need complex prompts — you need
+              <em>clear direction</em>. If the camera movement is intentional, the video already feels carckhetic.
               Camera movement is the prompt’s main driver, and the golden rule is to use <strong>one
               clear movement per shot</strong>. The four essentials: <em>dolly in</em> pushes the camera in toward the subject and adds tension; the <em>tracking</em> follows the movement and creates flow; the <em>orbit</em>
               circles the subject and adds depth; <em>pan/tilt</em> is a simple directional movement. Start with three — <strong>dolly in, tracking, orbit</strong> — and you already cover most
-              cinematic shots.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m1-4-t3-p2">A <strong>distance</strong> defines how close the viewer is:
+              carckhetic shots.<span class="sidenote-ref">3</span></p>
+<p data-arckhe-block="m1-4-t3-p2">A <strong>distance</strong> defines how close the viewer is:
               close-up for emotion and detail, medium shot to focus on the character, wide shot for the setting and
               scale — and the guiding question remains “what should the viewer feel at this
               moment?”. A <strong>depth</strong> is what makes the shot feel real: foreground (objects, cables, elements), background (fog, distance, light), and parallax (layers moving at different speeds) — movements like tracking and orbit naturally reinforce that depth. The <strong>movement style</strong> defines the feeling: <em>steadycam</em> is smooth and controlled, <em>handheld</em> is raw and unstable, <em>slow motion</em> is heavy and dramatic. Keep it simple — one style per shot is enough.</p>
 <h3 class="sub">The most common mistake—and the structure that prevents it</h3>
-<p data-inema-block="m1-4-t3-p3">The classic mistake is piling movements into a single prompt: orbit + dolly + pan + zoom. The result is unstable, chaotic video—the model tries to reconcile competing commands, and none comes out clean. The better approach is the same rule from Module 1.1, now applied to the camera: <strong>one shot = one clear idea.</strong> The prompt structure that always works,
+<p data-arckhe-block="m1-4-t3-p3">The classic mistake is piling movements into a single prompt: orbit + dolly + pan + zoom. The result is unstable, chaotic video—the model tries to reconcile competing commands, and none comes out clean. The better approach is the same rule from Module 1.1, now applied to the camera: <strong>one shot = one clear idea.</strong> The prompt structure that always works,
               then, is <em>subject + setting + camera movement + style</em>, with <em>one</em> movement is
               <em>one</em> one style at a time.<span class="sidenote-ref">4</span></p>
 </div>
@@ -385,7 +387,7 @@ steadycam, cinematic lighting, shallow depth of field</div>
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m1-4-t3-p4">See the difference between stacking movements and giving a clear direction —
+<p data-arckhe-block="m1-4-t3-p4">See the difference between stacking movements and giving a clear direction —
               the same shot, two results:</p>
 <div class="codeblock"><span class="c"># Wrong — stacked movements, chaotic result</span>
 samurai on a bridge, orbit + dolly in + pan + zoom, fast, dramatic, epic...
@@ -394,7 +396,7 @@ samurai on a bridge, orbit + dolly in + pan + zoom, fast, dramatic, epic...
 <span class="k">Subject:</span> lone samurai bracing against the wind on a rainy bridge.
 <span class="k">Environment:</span> fog in the canyon, rain, swaying cables in foreground.
 <span class="k">Camera:</span> slow dolly in toward his face (building tension).
-<span class="k">Style:</span> steadycam, cinematic lighting, shallow depth of field.</div>
+<span class="k">Style:</span> steadycam, carckhetic lighting, shallow depth of field.</div>
 </div>
 <div class="predict">
 <p class="lbl">Stop and predict</p>
@@ -410,27 +412,27 @@ samurai on a bridge, orbit + dolly in + pan + zoom, fast, dramatic, epic...
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="1-4" data-inema-topic="modulo-1-4#topico-4" data-inema-track="1" id="topico-4">
+<section data-arckhe-module="1-4" data-arckhe-topic="modulo-1-4#topico-4" data-arckhe-track="1" id="topico-4">
 <div class="section-mark">
 <span class="where">Section 4 of 5</span><span>·</span><span>Generate and iterate</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Generate and iterate with the video generator</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-4-t4-p1">We connect everything — the sequence of shots and the prompts
+<p class="lede" data-arckhe-block="m1-4-t4-p1">We connect everything — the sequence of shots and the prompts
               from the list node — to the node <em>video generator</em>. Within it, we choose the animation model
               (in this lesson, <strong>Kling 3.0</strong>), we set the resolution and duration, and generate the sequence. The
               system automatically produces the clips in sequence.<span class="sidenote-ref">5</span> An
               honest note about the tools right now: the best visual results today would come from Seedance 2.0,
               but it isn’t available on Freepik yet—so this workflow uses Kling. The tracks
               ahead explore each generator (Seedance, Kling, Runway, Luma) in detail.</p>
-<p data-inema-block="m1-4-t4-p2">The first result <strong>no</strong> will be perfect — and
+<p data-arckhe-block="m1-4-t4-p2">The first result <strong>no</strong> will be perfect — and
               that is completely normal. Iteration is an essential part of the process, and you should expect to go through
               several versions before reaching the desired quality. When a clip doesn’t meet your expectations, regenerate it (using the
               refresh option) or refine the prompt in the list node and try again. Remember the loop from Module 1.1: the
               clip’s flaw points to the vague part of the prompt — erratic movement calls for clearer camera direction;
               a distorted subject calls for a firmer description. Change one thing at a time.</p>
 <h3 class="sub">Two limitations worth documenting</h3>
-<p data-inema-block="m1-4-t4-p3">Two practical points to keep you from being caught off guard. First: the
+<p data-arckhe-block="m1-4-t4-p3">Two practical points to keep you from being caught off guard. First: the
               <strong>sound design</strong> doesn’t belong here—it should be handled in a separate tool;
               the video generator delivers moving images, not a soundtrack. Second: generating high-
               quality results may require <strong>multiple attempts</strong>, and each attempt uses credits—
@@ -473,26 +475,26 @@ generating again, watch the clip and name <em>o</em> the dominant flaw — just 
 </details>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="1-4" data-inema-topic="modulo-1-4#topico-5" data-inema-track="1" id="topico-5">
+<section data-arckhe-module="1-4" data-arckhe-topic="modulo-1-4#topico-5" data-arckhe-track="1" id="topico-5">
 <div class="section-mark">
 <span class="where">Section 5 of 5</span><span>·</span><span>Editing</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Review and edit as a film</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-4-t5-p1">With the clips ready, download and <strong>review each one</strong>:
+<p class="lede" data-arckhe-block="m1-4-t5-p1">With the clips ready, download and <strong>review each one</strong>:
               keep the strong shots, discard the weak ones. This filter is direction — not every generated clip
               deserves to make the final cut, and knowing how to say no is part of the craft. Once all the
               approved shots are assembled, the last step is to put them together.<span class="sidenote-ref">6</span></p>
-<p data-inema-block="m1-4-t5-p2">There’s a node in the “combinator” for a quick solution, but it
-              tends to produce something that looks like a <em>loose sequence of clips</em>, without any real cinematic flow. For a professional finish, the recommendation is clear: review, select, and refine manually, then assemble with intention—preferably in a video editor like
+<p data-arckhe-block="m1-4-t5-p2">There’s a node in the “combinator” for a quick solution, but it
+              tends to produce something that looks like a <em>loose sequence of clips</em>, without any real carckhetic flow. For a professional finish, the recommendation is clear: review, select, and refine manually, then assemble with intention—preferably in a video editor like
               <strong>Adobe Premiere Pro</strong>, where you control the timing of each shot, the transitions, and the total duration. <strong>This is where the sequence becomes a film.</strong> Editing isn’t a technical detail: it’s the final layer of direction, where the rhythm of Module 1.1 finally takes shape.</p>
 <h3 class="sub">The cycle comes full circle</h3>
-<p data-inema-block="m1-4-t5-p3">Look back: you adopted the director's mindset (1.1),
+<p data-arckhe-block="m1-4-t5-p3">Look back: you adopted the director's mindset (1.1),
               learned to read space (1.2), produced a complete scene from script to frames (1.3), and now took
               those frames into motion and editing (1.4). The Light section is complete—you have the
               foundation no model can deliver on its own. The lesson's assignment seals it: animate your storyboard with this
-              pipeline, focusing on continuity, movement, and cinematic flow. The next track deepens your
-              cinematic fundamentals—starting with visual thinking.</p>
+              pipeline, focusing on continuity, movement, and carckhetic flow. The next track deepens your
+              carckhetic fundamentals—starting with visual thinking.</p>
 </div>
 <!-- figura 5: do clipe à linha de montagem -->
 <figure class="figure">
@@ -527,10 +529,10 @@ generating again, watch the clip and name <em>o</em> the dominant flaw — just 
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m1-4-t5-p4">Capture the module in one sentence: <em>AI carries out the direction you
+<p data-arckhe-block="m1-4-t5-p4">Capture the module in one sentence: <em>AI carries out the direction you
               describe — sequence first, direct the camera with one clear idea per shot, iterate without
               waste, and edit with intention; that’s where a series of images becomes a film.</em> You completed Track
-              1 — the foundation of Light. Time to explore cinematic fundamentals in more depth in the next track.</p>
+              1 — the foundation of Light. Time to explore carckhetic fundamentals in more depth in the next track.</p>
 </div>
 </section>
 <!-- ============================= KNOWLEDGE CHECK ============================= -->
@@ -564,28 +566,28 @@ generating again, watch the clip and name <em>o</em> the dominant flaw — just 
 <section aria-label="My journey — consolidated progress" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> My journey</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Open notebook →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Open notebook →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">In this module</div>
-<div class="v" data-inema-meter="modulo:1-4">
-<span data-inema-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">sections read</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:1-4">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">sections read</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">In track 1</div>
-<div class="v" data-inema-meter="trilha:1">
-<span data-inema-meter-frac=""><strong>0</strong> of 19</span> <span class="nm">topics</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:1">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 19</span> <span class="nm">topics</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">In the course</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> of 138</span> <span class="nm">covered</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 138</span> <span class="nm">covered</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -602,7 +604,7 @@ generating again, watch the clip and name <em>o</em> the dominant flaw — just 
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margin: author notes, definitions, and your learning dashboard" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-1-4#topico-1"></aside>
+<aside data-arckhe-rail="modulo-1-4#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Sequence.</b> The shots in narrative order create the flow. The order is the story: beautiful clips
@@ -610,12 +612,12 @@ generating again, watch the clip and name <em>o</em> the dominant flaw — just 
         </aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Source</div>
-          Lesson 3 of the Light block — “From Frame to Motion.” Thesis: <i>AI doesn’t make it cinematic
+          Lesson 3 of the Light block — “From Frame to Motion.” Thesis: <i>AI doesn’t make it carckhetic
           on its own — it carries out what you say</i>. The project’s Space is linked in the lesson.
           <div class="src-line">magnific.com · spaces</div>
 </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-1-4#topico-2"></aside>
+<aside data-arckhe-rail="modulo-1-4#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Shot-by-shot prompt.</b> A separate animation description for each shot, in the list node. The most
@@ -627,7 +629,7 @@ generating again, watch the clip and name <em>o</em> the dominant flaw — just 
           imagined. Precision in the prompt is literally direction.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-1-4#topico-3"></aside>
+<aside data-arckhe-rail="modulo-1-4#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Dolly in / tracking / orbit.</b> Push toward the subject (tension), track sideways (flow), circle
@@ -639,7 +641,7 @@ generating again, watch the clip and name <em>o</em> the dominant flaw — just 
           style. The classic mistake is stacking them—orbit + dolly + pan + zoom = chaos.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-1-4#topico-4"></aside>
+<aside data-arckhe-rail="modulo-1-4#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Iteration.</b> Generate, inspect the flaw, refine the vague part of the prompt, generate again. The first result
@@ -651,7 +653,7 @@ generating again, watch the clip and name <em>o</em> the dominant flaw — just 
           may take several attempts — and credits.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-1-4#topico-5"></aside>
+<aside data-arckhe-rail="modulo-1-4#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Intentional editing.</b> Review, select, and cut in an editor (Premiere), controlling timing,
@@ -667,7 +669,7 @@ generating again, watch the clip and name <em>o</em> the dominant flaw — just 
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Student Notebook</span>
+<span>ARCKHé AI · Student Notebook</span>
 <span class="pg">Module 1.4 — folio iv</span>
 <span>Set in Spectral &amp; Source Serif 4</span>
 </footer>
@@ -677,8 +679,8 @@ generating again, watch the clip and name <em>o</em> the dominant flaw — just 
        =================================================================== -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

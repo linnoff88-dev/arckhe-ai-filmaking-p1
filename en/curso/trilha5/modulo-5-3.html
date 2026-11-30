@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha5/modulo-5-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha5/modulo-5-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha5/modulo-5-3.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-5-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha5/modulo-5-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha5/modulo-5-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha5/modulo-5-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha5/modulo-5-3.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-5-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha5/modulo-5-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Skip to content</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:5-3"><span data-inema-meter-frac=""><strong>0</strong> of 5</span></span> read</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:5-3"><span data-arckhe-meter-frac=""><strong>0</strong> of 5</span></span> read</span>
 <div aria-label="Reading theme" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Role</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Dark</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Role</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Dark</button>
 </div>
 <div aria-label="Reading source" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible—maximum legibility" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible—maximum legibility" type="button">Aa↹</button>
 </div>
 <div aria-label="Text size" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Line width" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Narrow</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medium</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Wide</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Narrow</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medium</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Wide</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Module <b>5.3</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Section 1 of 5</span>
+<span data-arckhe-section-counter="">Section 1 of 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        My journey <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        My journey <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -190,7 +192,7 @@
 <article class="reading" id="reading">
 <!-- abertura do modulo -->
 <p class="kicker">Module 5.3 · Track 5 · VFX and Action</p>
-<h1 class="module">Systems of <em>Particles</em> in Cinema</h1>
+<h1 class="module">Systems of <em>Particles</em> in Carckhe</h1>
 <p class="deck">Smoke, sparks, dust, rain: the real world is never perfectly still. Particles
           bring that breath back to a dead digital frame — and, in AI, they’re the secret tool that
           hides the model’s flaws before anyone notices.</p>
@@ -214,7 +216,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Module summary" class="toc" data-inema-toc="">
+<nav aria-label="Module summary" class="toc" data-arckhe-toc="">
 <p class="toc-head">Summary — five movements</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -226,30 +228,30 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="5-3" data-inema-topic="modulo-5-3#topico-1" data-inema-track="5" id="topico-1">
+<section data-arckhe-module="5-3" data-arckhe-topic="modulo-5-3#topico-1" data-arckhe-track="5" id="topico-1">
 <div class="section-mark">
 <span class="where">Section 1 of 5</span><span>·</span><span>Atmosphere</span>
 </div>
 <h2 class="head"><span class="num">1.</span>The breathing room in the frame</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m5-3-t1-p1">Start with a simple, radical observation:
+<p class="lede dropcap" data-arckhe-block="m5-3-t1-p1">Start with a simple, radical observation:
               <em>the real world is never perfectly static.</em><span class="sidenote-ref">1</span> Even the
               most still environment contains micro-movement — dust floating in the air, smoke rising in the distance,
               steam, drifting particles, atmospheric instability. The eye registers this all the time without
               realizing it. And when this micro-movement <em>disappears</em>, the digital image
               immediately starts to look synthetic. A technically perfect but completely still frame feels false—and it’s
               hard to say why until you name what’s missing: breathing.</p>
-<p data-inema-block="m5-3-t1-p2">Particles are not simply “visual effects.” In
-              cinematic language, they function as environmental action, atmospheric realism, emotional texture, and
+<p data-arckhe-block="m5-3-t1-p2">Particles are not simply “visual effects.” In
+              carckhetic language, they function as environmental action, atmospheric realism, emotional texture, and
               visual continuity. They shape how the space <em>feels</em>, how light behaves, how action
               is perceived within the frame. Think of them as the layer that transforms a sterile digital screen into a
               living, breathing frame. Without particles, the scene is flat; with them, it gains presence.</p>
 <h3 class="sub">What particles create</h3>
-<p data-inema-block="m5-3-t1-p3">The lesson lists five contributions, and they’re worth remembering. <strong>Atmosphere:</strong>
+<p data-arckhe-block="m5-3-t1-p3">The lesson lists five contributions, and they’re worth remembering. <strong>Atmosphere:</strong>
               the mood, tone, and texture of a place. <strong>Movement:</strong> the feeling of speed, wind, and
               dynamic energy. <strong>Realism:</strong> the micro-details that mirror the physical world.
               <strong>Depth:</strong> layered compositions that separate foreground and background—the
-              smoke or wind that creates distance between the layers. It's the <strong>cinematic energy:</strong> the
+              smoke or wind that creates distance between the layers. It's the <strong>carckhetic energy:</strong> the
               organic “breathing” of a static scene. The essential environmental elements are
               few and familiar: smoke and fog, dust in beams of light, sparks and embers, rain and debris,
               atmospheric haze.</p>
@@ -290,7 +292,7 @@
 <p class="lbl">Stop and predict</p>
 <p>You generate two identical frames of an abandoned hallway: same light, same geometry, same
               composition. In one, you add floating dust in the beams and a light haze in the background. Why does that
-              frame immediately feel more “cinematic” — even though nothing is actually moving?</p>
+              frame immediately feel more “carckhetic” — even though nothing is actually moving?</p>
 <details>
 <summary>See one possible answer</summary>
 <p class="answer">Because the particle brings back two things the brain expects from the real world:
@@ -306,21 +308,21 @@
 <div class="inner">
 <p>Optional layer—connects this lesson to the spatial depth covered in Track 1.</p>
 <p>The most underrated contribution of the particle isn’t atmosphere—it’s <strong>depth</strong>.
-                We saw at the foundation of the course that what separates a flat frame from one that feels like cinema is the relationship between foreground, midground, and background. Particles are an inexpensive, powerful way to build that relationship: a layer of dust near the camera, a mid-distance haze, and distant wind create three planes of depth where there was only one. The eye reads the distance between them, and the space gains volume. That’s why fog and smoke appear so often in prestige cinema—not for mystery, but for <em>spatial architecture</em>.</p>
+                We saw at the foundation of the course that what separates a flat frame from one that feels like carckhe is the relationship between foreground, midground, and background. Particles are an inexpensive, powerful way to build that relationship: a layer of dust near the camera, a mid-distance haze, and distant wind create three planes of depth where there was only one. The eye reads the distance between them, and the space gains volume. That’s why fog and smoke appear so often in prestige carckhe—not for mystery, but for <em>spatial architecture</em>.</p>
 </div>
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="5-3" data-inema-topic="modulo-5-3#topico-2" data-inema-track="5" id="topico-2">
+<section data-arckhe-module="5-3" data-arckhe-topic="modulo-5-3#topico-2" data-arckhe-track="5" id="topico-2">
 <div class="section-mark">
 <span class="where">Section 2 of 5</span><span>·</span><span>Behavior</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Behavior-driven systems</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-3-t2-p1">To use particles with intention, it helps to understand what
+<p class="lede" data-arckhe-block="m5-3-t2-p1">To use particles with intention, it helps to understand what
               they <em>are</em>, technically. A particle system simulates micro-dynamic elements—fire, smoke, sparks, rain, dust, embers, atmospheric chaos—and their behavior is governed by a handful of forces: emitters, velocity, turbulence, gravity, collisions, force simulation, and procedural randomness. You don’t draw each particle; you define the <em>rules</em> the
               one they all follow.</p>
-<p data-inema-block="m5-3-t2-p2">Here’s the central idea: particles are <strong>behavior-driven systems</strong>, not objects animated by hand.<span class="sidenote-ref">2</span> Instead of
+<p data-arckhe-block="m5-3-t2-p2">Here’s the central idea: particles are <strong>behavior-driven systems</strong>, not objects animated by hand.<span class="sidenote-ref">2</span> Instead of
               controlling each element individually, the artist controls the logic of movement and its interaction with the
               environment. This is exactly <em>procedural unpredictability</em> that creates realism — remember
               the previous lesson: chaos looks real, perfection looks fake. Particles are the purest form of this
@@ -328,8 +330,8 @@
               can hand-animate a thousand convincing sparks; but a system with the right forces generates them all, and
               each one is different.</p>
 <h3 class="sub">Why this works so well with AI</h3>
-<p data-inema-block="m5-3-t2-p3">This “behavior-based” nature is what makes the
-              particle the perfect ally of AI cinema. Building a real particle simulation requires
+<p data-arckhe-block="m5-3-t2-p3">This “behavior-based” nature is what makes the
+              particle the perfect ally of AI carckhe. Building a real particle simulation requires
               heavy software, rigs, and hours of computing — the expensive territory of traditional CGI. AI generates the
               <em>visual</em> of this behavior from a movement description: you ask for “dense smoke in turbulence, embers rising, dust drifting” and the model approximates the physics. You
               control the logic (density, wind direction, behavior) with words, and the tool delivers the perceived
@@ -379,20 +381,20 @@
 </details>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="5-3" data-inema-topic="modulo-5-3#topico-3" data-inema-track="5" id="topico-3">
+<section data-arckhe-module="5-3" data-arckhe-topic="modulo-5-3#topico-3" data-arckhe-track="5" id="topico-3">
 <div class="section-mark">
 <span class="where">Section 3 of 5</span><span>·</span><span>Disguise</span>
 </div>
 <h2 class="head"><span class="num">3.</span>The particle hides AI’s flaws</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-3-t3-p1">This is the section that justifies the lesson’s subtitle
+<p class="lede" data-arckhe-block="m5-3-t3-p1">This is the section that justifies the lesson’s subtitle
               — “the secret tool of the AI filmmaker.” AI-generated video still suffers from
               familiar growing pains: unpredictable morphing, anatomical inconsistency, temporal instability,
               flickering edges, geometric incoherence. Direct transformations expose these artifacts,
               because the model tries to maintain impossible continuity between radically different shapes. And
               this is where particles do something brilliant: they <strong>hide the imperfections through atmospheric
               movement.</strong></p>
-<p data-inema-block="m5-3-t3-p2">Instead of struggling for a mathematically perfect transformation—
+<p data-arckhe-block="m5-3-t3-p2">Instead of struggling for a mathematically perfect transformation—
               a battle AI loses—the professional filmmaker uses physics to fool the eye.<span class="sidenote-ref">3</span>
               There are four movements. <strong>Concealing the topology:</strong> dense smoke hides the exact moment
               when the shape changes. <strong>Soften the edges:</strong> atmospheric haze diffuses unstable,
@@ -401,11 +403,11 @@
               attention:</strong> kinetic turbulence draws the eye to the movement of the environment, instead of to the
               flaw in the subject.</p>
 <h3 class="sub">The praise of transitional abstraction</h3>
-<p data-inema-block="m5-3-t3-p3">The technical term for this is <span class="dfn"><details class="dfn"><summary>transitional abstraction</summary><span class="body"><b>Transitional abstraction</b> is the technique of covering an unstable transformation with an atmospheric layer (smoke, shadow, dissolve) during the section where the form changes. Instead of showing the clean morph — which exposes artifacts — you make it temporarily abstract, and the eye accepts it.</span></details></span>:
+<p data-arckhe-block="m5-3-t3-p3">The technical term for this is <span class="dfn"><details class="dfn"><summary>transitional abstraction</summary><span class="body"><b>Transitional abstraction</b> is the technique of covering an unstable transformation with an atmospheric layer (smoke, shadow, dissolve) during the section where the form changes. Instead of showing the clean morph — which exposes artifacts — you make it temporarily abstract, and the eye accepts it.</span></details></span>:
               during the transformation, the shape becomes <em>temporarily unstable</em> on purpose. The audience
               stops focusing on the anatomy and starts following the movement, the energy, the environmental behavior. This
               drastically reduces production complexity — no detailed rigs or simulations —
-              while preserving cinematic realism. That’s the modern logic of AI VFX: don’t fix the flaw, but
+              while preserving carckhetic realism. That’s the modern logic of AI VFX: don’t fix the flaw, but
               <em>cover it with atmosphere</em> until it becomes part of the language.</p>
 </div>
 <!-- figura 3: a particula como disfarce -->
@@ -448,15 +450,15 @@
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="5-3" data-inema-topic="modulo-5-3#topico-4" data-inema-track="5" id="topico-4">
+<section data-arckhe-module="5-3" data-arckhe-topic="modulo-5-3#topico-4" data-arckhe-track="5" id="topico-4">
 <div class="section-mark">
 <span class="where">Section 4 of 5</span><span>·</span><span>Concepts</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Four particle concepts</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-3-t4-p1">The lesson names four professional VFX concepts that
+<p class="lede" data-arckhe-block="m5-3-t4-p1">The lesson names four professional VFX concepts that
               structure particle-driven scenes. They’re worth knowing because they become <em>prompt vocabulary</em>: asking for the right concept is more effective than asking for “more smoke”.</p>
-<p data-inema-block="m5-3-t4-p2"><strong>Transitional occlusion:</strong> use a burst of particles
+<p data-arckhe-block="m5-3-t4-p2"><strong>Transitional occlusion:</strong> use a burst of particles
               to mask transformation artifacts during the action — the smoke jet that covers the change.
               <strong>Volumetric integration:</strong> let the particles capture and scatter light
               naturally within the three-dimensional space, creating atmospheric depth — the beam of light
@@ -464,9 +466,9 @@
               smoothing:</strong> use continuous movement (falling snow, drifting dust) to counterbalance AI frame
               jitter — the constant flow hides the model's flicker. <strong>Kinetic
               layers:</strong> combine multiple systems at different speeds (fog + spark) to
-              build cinematic depth and richness of movement.</p>
+              build carckhetic depth and richness of movement.</p>
 <h3 class="sub">How to prompt for</h3>
-<p data-inema-block="m5-3-t4-p3">A professional particle prompt doesn’t just describe the character and action
+<p data-arckhe-block="m5-3-t4-p3">A professional particle prompt doesn’t just describe the character and action
               — it describes atmospheric conditions, motion behavior, turbulence, environmental interaction,
               volumetric lighting, and energy flow. The best prompts explicitly specify: volumetric light and rays,
               atmospheric density, turbulence and wind direction, the motion behavior of the
@@ -480,8 +482,8 @@
 <span class="k">turbulence_wind:</span> slow left-to-right air current; embers rising and curling in the draft.
 <span class="k">kinetic_layering:</span> near dust fast, mid haze slow, distant smoke barely moving — three depth layers.
 <span class="k">temporal_smoothing:</span> continuous falling particles to mask frame flicker.
-<span class="k">style:</span> cinematic, photoreal, deep shadows, volumetric, no flat CGI.</div>
-<p data-inema-block="m5-3-t4-p4">Notice that this prompt is itself a block-based prompt—each
+<span class="k">style:</span> carckhetic, photoreal, deep shadows, volumetric, no flat CGI.</div>
+<p data-arckhe-block="m5-3-t4-p4">Notice that this prompt is itself a block-based prompt—each
               field isolates a decision, as Module 5.1 taught. Particles aren’t one more item on the list:
               they run through the entire scene, from lighting to depth. That’s exactly why they’re the most
               efficient substitute for expensive CGI: one well-crafted atmospheric sentence delivers what would cost hours of
@@ -508,17 +510,17 @@
 </figure>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="5-3" data-inema-topic="modulo-5-3#topico-5" data-inema-track="5" id="topico-5">
+<section data-arckhe-module="5-3" data-arckhe-topic="modulo-5-3#topico-5" data-arckhe-track="5" id="topico-5">
 <div class="section-mark">
 <span class="where">Section 5 of 5</span><span>·</span><span>Case</span>
 </div>
 <h2 class="head"><span class="num">5.</span>The transformation: woman into cat</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-3-t5-p1">The lesson ends with a case that proves everything that came before:
+<p class="lede" data-arckhe-block="m5-3-t5-p1">The lesson ends with a case that proves everything that came before:
               a woman transforming into a black cat. A direct morph between human and feline anatomy
               <em>should</em> be a nightmare for AI — proportions, silhouettes, bone structure, and movement language change far too aggressively. Done cleanly, the result would look artificial,
               almost comical. And yet the scene works beautifully. Why?</p>
-<p data-inema-block="m5-3-t5-p2">Because it doesn’t attempt a clean transformation — it
+<p data-arckhe-block="m5-3-t5-p2">Because it doesn’t attempt a clean transformation — it
               <strong>sets the mood</strong>.<span class="sidenote-ref">5</span> Shadow particles
               absorb the human silhouette. Smoke masks changing proportions. Dissolving fur blends the
               transition into the air. Volumetric lighting defines the shape of the smoke cloud. The body seems
@@ -528,16 +530,16 @@
               inject kinetic energy and — most importantly — guide the eye away from the
               instability and toward the atmosphere.</p>
 <h3 class="sub">The final principle</h3>
-<p data-inema-block="m5-3-t5-p3">Take one sentence from this lesson that changes how you see AI VFX: <em>in
-              AI cinema, particles aren’t decoration—they’re a functional tool that replaces expensive, complex CGI
-              with cinematic atmosphere and movement.</em> They solve the medium’s central problem —
+<p data-arckhe-block="m5-3-t5-p3">Take one sentence from this lesson that changes how you see AI VFX: <em>in
+              AI carckhe, particles aren’t decoration—they’re a functional tool that replaces expensive, complex CGI
+              with carckhetic atmosphere and movement.</em> They solve the medium’s central problem —
               the model’s imperfections — not by sweeping them under the rug, but by turning them
-              into language. The flaw becomes smoke; the smoke becomes atmosphere; the atmosphere becomes cinema.</p>
-<p data-inema-block="m5-3-t5-p4">The instructor’s assignment is the perfect test: create a 10-second
+              into language. The flaw becomes smoke; the smoke becomes atmosphere; the atmosphere becomes carckhe.</p>
+<p data-arckhe-block="m5-3-t5-p4">The instructor’s assignment is the perfect test: create a 10-second
               transformation scene—human into smoke, metal into liquid, whatever you want—integrating
               heavy particle systems (embers, dust, haze) and strong backlighting, using particles to
               hide the AI’s morphing artifacts. The goal isn’t a perfect transformation; it’s the <em>illusion</em>
-              cinematic. The next and final lesson in the track takes all of this — effect, timing, atmosphere
+              carckhetic. The next and final lesson in the track takes all of this — effect, timing, atmosphere
               — and sets it in motion in the action scene.</p>
 </div>
 <!-- figura 5: a dissolucao em energia -->
@@ -604,28 +606,28 @@
 <section aria-label="My journey — consolidated progress" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> My journey</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Open notebook →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Open notebook →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">In this module</div>
-<div class="v" data-inema-meter="modulo:5-3">
-<span data-inema-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">sections read</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:5-3">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">sections read</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">In track 5</div>
-<div class="v" data-inema-meter="trilha:5">
-<span data-inema-meter-frac=""><strong>0</strong> of 19</span> <span class="nm">topics</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:5">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 19</span> <span class="nm">topics</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">In the course</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> of 138</span> <span class="nm">covered</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 138</span> <span class="nm">covered</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -642,26 +644,26 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margin: author notes, definitions, and your learning dashboard" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-5-3#topico-1"></aside>
+<aside data-arckhe-rail="modulo-5-3#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Frame breathing.</b> The subtle ambient movement—dust, vapor, haze—that exists even in the stillest scenes. Its absence immediately makes a digital image look synthetic.
         </aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Source</div>
-          Lesson 15 of the program <i>AI Filmmaking</i> — “Particle Systems in Cinema”. Particles =
+          Lesson 15 of the program <i>AI Filmmaking</i> — “Particle Systems in Carckhe”. Particles =
           atmosphere, movement, realism, depth, and energy in a static scene.
           <div class="src-line">Block 5 · VFX &amp; Action</div>
 </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-5-3#topico-2"></aside>
+<aside data-arckhe-rail="modulo-5-3#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Behavior-driven system.</b> Particles generated by rules (emitter, velocity, turbulence,
           gravity), not positioned by hand. Procedural unpredictability is what creates realism.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-5-3#topico-3"></aside>
+<aside data-arckhe-rail="modulo-5-3#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Transitional abstraction.</b> Cover an unstable transformation with atmosphere (smoke, shadow,
@@ -670,11 +672,11 @@
         </aside>
 <aside class="sidenote" data-kind="fundo">
 <div class="tag">Going deeper</div>
-          It’s the same principle as in the previous lessons: use the <i>the language of cinema</i> (atmosphere, shot changes)
+          It’s the same principle as in the previous lessons: use the <i>the language of carckhe</i> (atmosphere, shot changes)
           to cover the limits of AI instead of fighting them.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-5-3#topico-4"></aside>
+<aside data-arckhe-rail="modulo-5-3#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Volumetric integration.</b> Let the particles capture and scatter light within the 3D space —
@@ -686,7 +688,7 @@
           smoke.”
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-5-3#topico-5"></aside>
+<aside data-arckhe-rail="modulo-5-3#topico-5"></aside>
 <aside class="sidenote" data-kind="fundo" style="margin-bottom:0">
 <div class="tag">Going deeper</div>
           In the woman → cat transformation, particles aren’t decoration: they carry the illusion. The body dissolves into
@@ -697,7 +699,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Student Notebook</span>
+<span>ARCKHé AI · Student Notebook</span>
 <span class="pg">Module 5.3 — folio iii</span>
 <span>Set in Spectral &amp; Source Serif 4</span>
 </footer>
@@ -707,8 +709,8 @@
        =================================================================== -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

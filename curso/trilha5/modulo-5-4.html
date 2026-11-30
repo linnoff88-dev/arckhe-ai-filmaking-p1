@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha5/modulo-5-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha5/modulo-5-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha5/modulo-5-4.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha5/modulo-5-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha5/modulo-5-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha5/modulo-5-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha5/modulo-5-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha5/modulo-5-4.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha5/modulo-5-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha5/modulo-5-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:5-4"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:5-4"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Modulo <b>5.4</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 5</span>
+<span data-arckhe-section-counter="">Secao 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -214,7 +216,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — cinco movimentos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -226,27 +228,27 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="5-4" data-inema-topic="modulo-5-4#topico-1" data-inema-track="5" id="topico-1">
+<section data-arckhe-module="5-4" data-arckhe-topic="modulo-5-4#topico-1" data-arckhe-track="5" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 5</span><span>·</span><span>Equacao</span>
 </div>
 <h2 class="head"><span class="num">1.</span>A equacao da acao</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m5-4-t1-p1">Comece corrigindo o mal-entendido que arruina a
+<p class="lede dropcap" data-arckhe-block="m5-4-t1-p1">Comece corrigindo o mal-entendido que arruina a
               maioria das cenas de acao geradas por IA: <em>acao nao e movimento.</em><span class="sidenote-ref">1</span>
               Movimento sozinho cansa — carros correndo, explosoes pipocando, camera tremendo. Uma cena de
               acao forte e feita de quatro ingredientes em equacao: <strong>perigo + movimento + antecipacao +
               recompensa</strong>. Falta um, e a cena vira ruido. O espectador precisa sentir que ha algo em jogo
               (perigo), ver esse algo se desenrolar (movimento), nao saber como termina (antecipacao) e receber
               uma resolucao (recompensa).</p>
-<p data-inema-block="m5-4-t1-p2">Ha um teste unico que mede se voce acertou. A boa cena de acao planta
+<p data-arckhe-block="m5-4-t1-p2">Ha um teste unico que mede se voce acertou. A boa cena de acao planta
               uma pergunta na cabeca do publico e a mantem viva: <em>“como isto vai acabar?”</em>
               Enquanto essa pergunta arde, a cena prende. No instante em que o espectador deixa de se importar com
               o desfecho — porque ja viu, porque nada esta em risco, porque o caos virou paisagem — a
               acao morreu, por mais movimento que tenha na tela. Antecipacao e o motor; a recompensa so importa
               porque houve pergunta antes.</p>
 <h3 class="sub">As tres marcas de uma boa cena</h3>
-<p data-inema-block="m5-4-t1-p3">A aula resume o que toda cena de acao memoravel compartilha. Ela e
+<p data-arckhe-block="m5-4-t1-p3">A aula resume o que toda cena de acao memoravel compartilha. Ela e
               <strong>facil de entender visualmente</strong> — voce sabe, a cada instante, o que esta
               acontecendo e onde. Ela e <strong>emocionalmente clara</strong> — voce sabe por quem torcer e o
               que ele teme. E ela <strong>escala a tensao a cada segundo</strong> — nao se mantem num platô
@@ -307,22 +309,22 @@
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="5-4" data-inema-topic="modulo-5-4#topico-2" data-inema-track="5" id="topico-2">
+<section data-arckhe-module="5-4" data-arckhe-topic="modulo-5-4#topico-2" data-arckhe-track="5" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 5</span><span>·</span><span>Mecanicas</span>
 </div>
 <h2 class="head"><span class="num">2.</span>As cinco mecanicas</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-4-t2-p1">A aula disseca cinco mecanicas de acao de blockbuster.
+<p class="lede" data-arckhe-block="m5-4-t2-p1">A aula disseca cinco mecanicas de acao de blockbuster.
               Cada uma e uma <em>formula</em> — uma combinacao de ingredientes que produz um efeito
               previsivel.<span class="sidenote-ref">2</span> Pense nelas como receitas: nao para copiar, mas para
               entender por que funcionam, e poder construir as suas.</p>
-<p data-inema-block="m5-4-t2-p2"><strong>1. Transformacao em voo</strong> (transformacao + escala). Um
+<p data-arckhe-block="m5-4-t2-p2"><strong>1. Transformacao em voo</strong> (transformacao + escala). Um
               carro dispara de uma ponte que desaba e, no ar, se transforma numa maquina voadora. Funciona porque
               <em>quebra a expectativa</em>: o publico espera um crash e recebe surpresa e revelacao de poder. E o
               movimento vertical — cair que vira voar — soa emocionalmente maior que o horizontal.
               <span class="dfn"><details class="dfn"><summary>Perigo + surpresa + mudanca de escala = espetaculo.</summary><span class="body">Esta e a formula da primeira mecanica. Cada mecanica da aula vem com uma equacao assim: nao e mistica, e uma combinacao deliberada de gatilhos perceptivos que produz uma resposta especifica no espectador.</span></details></span></p>
-<p data-inema-block="m5-4-t2-p3"><strong>2. Perseguicao realista na cidade</strong> (quase-acidente).
+<p data-arckhe-block="m5-4-t2-p3"><strong>2. Perseguicao realista na cidade</strong> (quase-acidente).
               Um muscle car quase perde o controle e escapa por um vao apertado no transito. Funciona porque
               <em>boa acao parece quase fora de controle</em> — o publico nao gosta de perfeicao, gosta de
               quase-falha. <strong>3. Capotamento do SUV</strong> (catastrofe controlada). O veiculo bate, capota
@@ -361,27 +363,27 @@
 </figure>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="5-4" data-inema-topic="modulo-5-4#topico-3" data-inema-track="5" id="topico-3">
+<section data-arckhe-module="5-4" data-arckhe-topic="modulo-5-4#topico-3" data-arckhe-track="5" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 5</span><span>·</span><span>Quase-falha</span>
 </div>
 <h2 class="head"><span class="num">3.</span>O segredo: “quase falhou”</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-4-t3-p1">Repare no que as cinco mecanicas tem em comum: nenhuma e
+<p class="lede" data-arckhe-block="m5-4-t3-p1">Repare no que as cinco mecanicas tem em comum: nenhuma e
               sobre sucesso fluido. Todas giram em torno da <em>beira do fracasso</em>. O carro <em>quase</em> bate.
               O corredor <em>quase</em> cai. O SUV <em>parece</em> destruido antes de seguir. O resgate acontece
               <em>segundos antes</em> do desastre. Esse e o segredo que a aula condensa numa regra de ouro: se o
               publico genuinamente pensa <strong>“ele quase nao conseguiu”</strong>, a cena
               funciona.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m5-4-t3-p2">A razao e psicologica. O publico nao gosta de perfeicao —
+<p data-arckhe-block="m5-4-t3-p2">A razao e psicologica. O publico nao gosta de perfeicao —
               perfeicao e previsivel, e previsibilidade mata a antecipacao. O que prende e ver alguem resolver um
               problema sob pressao extrema, com o resultado em duvida ate o ultimo instante. Por isso a perseguicao
               boa parece <em>menos</em> controlada, nao mais: o quase-acidente e que faz o espectador parar de
               perguntar “quem e mais rapido?” e comecar a perguntar “como ele ainda esta
               vivo?”. A imperfeicao aparente nao e falha de execucao — e o coracao da tensao.</p>
 <h3 class="sub">Perigo sem trauma</h3>
-<p data-inema-block="m5-4-t3-p3">Ha uma sutileza que a mecanica do capotamento revela: o publico quer
-              perigo, mas nao quer trauma. Um acidente de carro de cinema funciona porque parece perigoso e, ao
+<p data-arckhe-block="m5-4-t3-p3">Ha uma sutileza que a mecanica do capotamento revela: o publico quer
+              perigo, mas nao quer trauma. Um acidente de carro de carckhe funciona porque parece perigoso e, ao
               mesmo tempo, emocionalmente seguro — ninguem e visivelmente ferido, o espectador experimenta o
               medo sem o custo.<span class="sidenote-ref">4</span> E por isso que crashes de estudio sao
               inesqueciveis: eles entregam adrenalina pura (impacto + caos + sobrevivencia) sem cobrar o preco
@@ -427,19 +429,19 @@
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="5-4" data-inema-topic="modulo-5-4#topico-4" data-inema-track="5" id="topico-4">
+<section data-arckhe-module="5-4" data-arckhe-topic="modulo-5-4#topico-4" data-arckhe-track="5" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 5</span><span>·</span><span>Clareza</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Clareza no caos</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-4-t4-p1">Aqui entra o que a aula nao diz em voz alta, mas que e o
+<p class="lede" data-arckhe-block="m5-4-t4-p1">Aqui entra o que a aula nao diz em voz alta, mas que e o
               ponto mais importante para quem gera acao com IA: o caos so funciona se for <em>legivel</em>. As cenas
               memoraveis sao faceis de entender visualmente — a cada instante voce sabe onde tudo esta,
               quem persegue quem, de onde vem o perigo. Sem essa <strong>geografia espacial</strong>, a acao vira
               uma sopa de movimento: muita coisa acontecendo, nada compreensivel. E o erro classico do iniciante
               com IA, que confunde “mais caos” com “mais acao”.</p>
-<p data-inema-block="m5-4-t4-p2">Lembre da Trilha 1: <em>escala sem clareza e barulho; clareza com
+<p data-arckhe-block="m5-4-t4-p2">Lembre da Trilha 1: <em>escala sem clareza e barulho; clareza com
               escala e epico.</em> A cena de acao e o lugar onde essa regra mais cobra seu preco. Hollywood gasta
               fortunas justamente para manter a geografia clara no meio da destruicao — onde esta o heroi,
               para onde ele vai, o que o ameaca, qual a distancia ate a saida.<span class="sidenote-ref">5</span>
@@ -456,9 +458,9 @@
 <span class="k">camera:</span> wide establishing the geography, then a tracking medium — hold each shot long enough to read.
 <span class="k">pacing:</span> tension escalates each second; cut on action, keep orientation between shots.
 <span class="k">atmosphere:</span> dust and debris (particles) for weight, without hiding the spatial layout.
-<span class="k">style:</span> cinematic, legible chaos, photoreal, high stakes.</div>
+<span class="k">style:</span> carckhetic, legible chaos, photoreal, high stakes.</div>
 <h3 class="sub">Particula e slow-mo a servico da clareza</h3>
-<p data-inema-block="m5-4-t4-p3">Repare como a aula final reune a trilha inteira. A atmosfera de
+<p data-arckhe-block="m5-4-t4-p3">Repare como a aula final reune a trilha inteira. A atmosfera de
               particulas (Modulo 5.3) da peso ao impacto — mas o prompt avisa: <em>sem esconder o layout
               espacial</em>. O slow-mo (Modulo 5.2) marca o pico do resgate — mas so funciona porque vinha
               rapido antes. O VFX (Modulo 5.1) e decisao, nao botao — cada efeito pergunta “isto ajuda
@@ -499,37 +501,37 @@
 </figure>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="5-4" data-inema-topic="modulo-5-4#topico-5" data-inema-track="5" id="topico-5">
+<section data-arckhe-module="5-4" data-arckhe-topic="modulo-5-4#topico-5" data-arckhe-track="5" id="topico-5">
 <div class="section-mark">
 <span class="where">Secao 5 de 5</span><span>·</span><span>Sintese</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Uma ideia visual por cena</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-4-t5-p1">A aula fecha com uma regra de ouro que tambem fecha a
+<p class="lede" data-arckhe-block="m5-4-t5-p1">A aula fecha com uma regra de ouro que tambem fecha a
               trilha: <strong>uma ideia visual forte = uma grande cena de acao.</strong><span class="sidenote-ref">6</span>
               Cada uma das cinco mecanicas e <em>uma</em> ideia limpa — o carro que vira aviao, a ponte que
               desaba durante o resgate. Nenhuma tenta cinco coisas ao mesmo tempo. A tentacao do iniciante e
               empilhar: transformacao <em>e</em> perseguicao <em>e</em> capotamento <em>e</em> parkour numa cena
               so. O resultado e confusao — a sopa de movimento da secao anterior. A disciplina e o oposto:
               escolha uma ideia, e execute-a com clareza.</p>
-<p data-inema-block="m5-4-t5-p2">A formula final que a aula oferece resume tudo: <em>risco + movimento
-              + quase-falha = acao cinematografica.</em> Ou, ainda mais enxuto: a quase-falha e a acao. Repare que
+<p data-arckhe-block="m5-4-t5-p2">A formula final que a aula oferece resume tudo: <em>risco + movimento
+              + quase-falha = acao carckhetografica.</em> Ou, ainda mais enxuto: a quase-falha e a acao. Repare que
               essa formula nao menciona efeito, explosao ou escala — ela e sobre <em>estrutura de tensao</em>.
               Voce pode ter o maior orcamento de VFX do mundo e nenhuma acao, se faltar a quase-falha; e pode ter
               uma cena minima e poderosa, se acertar a estrutura. Mais uma vez, a tese do curso: o efeito serve a
               percepcao, nunca o contrario.</p>
 <h3 class="sub">O fechamento da trilha</h3>
-<p data-inema-block="m5-4-t5-p3">Olhe para tras nos quatro modulos. O 5.1 estabeleceu que efeito nao e
+<p data-arckhe-block="m5-4-t5-p3">Olhe para tras nos quatro modulos. O 5.1 estabeleceu que efeito nao e
               realismo, e que todo efeito e uma decisao a servico da percepcao. O 5.2 mostrou a camera lenta como a
               frase “isto importa”, dependente de contraste. O 5.3 revelou as particulas como a
               atmosfera que devolve vida e esconde os limites da IA. E o 5.4 reuniu tudo na cena de acao —
               onde clareza, geografia e quase-falha decidem se o caos vira epico ou ruido. O fio nunca mudou:
               <em>voce nao dirige efeitos; dirige a atencao de quem assiste, e o efeito e so um dos instrumentos.</em></p>
-<p data-inema-block="m5-4-t5-p4">A tarefa do instrutor sela o aprendizado: crie tres cenas de acao
+<p data-arckhe-block="m5-4-t5-p4">A tarefa do instrutor sela o aprendizado: crie tres cenas de acao
               originais, de cerca de cinco segundos cada, e para cada uma escreva o visual (o que o publico ve), a
               mecanica usada e a logica (por que funciona como acao). E o exercicio que transforma as cinco formulas
               em vocabulario seu. Daqui a trilha vira de pagina: do espetaculo do corpo — VFX, slow-mo,
-              particula, acao — para o territorio mais intimo do cinema, o personagem e a atuacao. O efeito
+              particula, acao — para o territorio mais intimo do carckhe, o personagem e a atuacao. O efeito
               impressiona; mas e o rosto humano que faz o publico se importar.</p>
 </div>
 <!-- figura 5: uma ideia x ideias empilhadas -->
@@ -589,28 +591,28 @@
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:5-4">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:5-4">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 5</div>
-<div class="v" data-inema-meter="trilha:5">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:5">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -627,7 +629,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-5-4#topico-1"></aside>
+<aside data-arckhe-rail="modulo-5-4#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Equacao da acao.</b> Perigo + movimento + antecipacao + recompensa. Falta um ingrediente e a cena vira
@@ -640,14 +642,14 @@
           <div class="src-line">Bloco 5 · VFX &amp; Action</div>
 </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-5-4#topico-2"></aside>
+<aside data-arckhe-rail="modulo-5-4#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Mecanica de acao.</b> Uma formula que combina gatilhos perceptivos para um efeito previsivel —
           ex.: perigo + surpresa + escala = espetaculo. Cinco delas estruturam a aula.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-5-4#topico-3"></aside>
+<aside data-arckhe-rail="modulo-5-4#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Quase-falha.</b> A beira do fracasso onde a tensao e maxima. Regra de ouro: se o publico pensa
@@ -655,11 +657,11 @@
         </aside>
 <aside class="sidenote" data-kind="fundo">
 <div class="tag">Indo mais fundo</div>
-          O capotamento ensina o limite: o publico quer perigo, nao trauma. Crash de cinema funciona por parecer
+          O capotamento ensina o limite: o publico quer perigo, nao trauma. Crash de carckhe funciona por parecer
           perigoso e emocionalmente seguro — medo sem o custo. Adrenalina sem tragedia.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-5-4#topico-4"></aside>
+<aside data-arckhe-rail="modulo-5-4#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Geografia espacial.</b> A clareza, a cada instante, sobre onde tudo esta: quem persegue quem, de onde
@@ -671,7 +673,7 @@
           isso mais cobra: particula e slow-mo entram a servico da clareza, nunca contra ela.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-5-4#topico-5"></aside>
+<aside data-arckhe-rail="modulo-5-4#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Uma ideia visual.</b> A regra de ouro: uma ideia forte = uma grande cena. Empilhar mecanicas confunde;
@@ -687,7 +689,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 5.4 — folio iv</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -697,8 +699,8 @@
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

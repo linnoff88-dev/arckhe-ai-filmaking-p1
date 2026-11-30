@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,51 +120,51 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
   </script>
-<title>Módulo 7.4 — El arte de la secuencia cinematográfica | AI Filmmaking</title>
+<title>Módulo 7.4 — El arte de la secuencia carckhetográfica | AI Filmmaking</title>
 <!-- 3) Fontes (DEPOIS do anti-FOUC) -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha7/modulo-7-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha7/modulo-7-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha7/modulo-7-4.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha7/modulo-7-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha7/modulo-7-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-7-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha7/modulo-7-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha7/modulo-7-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha7/modulo-7-4.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha7/modulo-7-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha7/modulo-7-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-7-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Saltar al contenido</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:7-4"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> leídas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:7-4"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> leídas</span>
 <div aria-label="Tema de lectura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Oscuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Oscuro</button>
 </div>
 <div aria-label="Fuente de lectura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — máxima legibilidad" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — máxima legibilidad" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamaño del texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Ancho de línea" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estrecho</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Ancho</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estrecho</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Ancho</button>
 </div>
 </div>
 </div>
@@ -172,14 +174,14 @@
 <nav aria-label="Dónde estás" class="wayfind">
 <span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
 <span class="sep">·</span>
-<span>Ruta <b>7</b> Historia y estructura cinematográfica</span>
+<span>Ruta <b>7</b> Historia y estructura carckhetográfica</span>
 <span class="sep">·</span>
 <span>Módulo <b>7.4</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Sección 1 de 5</span>
+<span data-arckhe-section-counter="">Sección 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Mi recorrido <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Mi recorrido <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -189,7 +191,7 @@
 <!-- ============================= COLUNA DE LEITURA ============================= -->
 <article class="reading" id="reading">
 <!-- abertura do modulo -->
-<p class="kicker">Módulo 7.4 · Ruta 7 · Historia y estructura cinematográfica</p>
+<p class="kicker">Módulo 7.4 · Ruta 7 · Historia y estructura carckhetográfica</p>
 <h1 class="module">El arte de la <em>Secuencia</em></h1>
 <p class="deck">El cierre del curso. Aquí todo se une: propósito, fórmula, cámara, ritmo y continuidad
           dejan de ser piezas sueltas y se convierten en un método: tratar una secuencia entera, del primer
@@ -210,7 +212,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Resumen del módulo" class="toc" data-inema-toc="">
+<nav aria-label="Resumen del módulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Resumen: cinco movimientos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -222,26 +224,26 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="7-4" data-inema-topic="modulo-7-4#topico-1" data-inema-track="7" id="topico-1">
+<section data-arckhe-module="7-4" data-arckhe-topic="modulo-7-4#topico-1" data-arckhe-track="7" id="topico-1">
 <div class="section-mark">
 <span class="where">Sección 1 de 5</span><span>·</span><span>El método</span>
 </div>
 <h2 class="head"><span class="num">1.</span>De la fórmula al método: juntarlo todo</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m7-4-t1-p1">Esta es la última lección del curso y su tarea es
+<p class="lede dropcap" data-arckhe-block="m7-4-t1-p1">Esta es la última lección del curso y su tarea es
 diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar</strong> los que ya
               tienes. Sabes que la historia visual es cambio emocional (7.1), que toda escena necesita un propósito
               (7.2) y que una secuencia es una progresión de seis tiempos con la cámara evolucionando a la par (7.3). Falta
               el paso que transforma ese conocimiento en práctica: <em>el arte de la secuencia</em> — unir propósito, ritmo, continuidad e intención en una secuencia <strong>entera</strong>, tratada como una
               obra, y no como una suma de planos aislados.<span class="sidenote-ref">1</span></p>
-<p data-inema-block="m7-4-t1-p2">La diferencia entre saber la fórmula y <em>dominar</em> la secuencia está
+<p data-arckhe-block="m7-4-t1-p2">La diferencia entre saber la fórmula y <em>dominar</em> la secuencia está
               en cómo trabajas. Quien memorizó los seis tiempos aún puede producir una secuencia mecánica —
               técnicamente correcta, emocionalmente fría. El dominio aparece cuando la fórmula deja de ser una
               lista de verificación y se convierte en un <strong>método</strong>: una forma de pensar la obra de principio a fin, en la que cada
               decisión de plano sirve a una intención que definiste antes de generar cualquier cosa. La fórmula es el
               esqueleto; el método es cómo le das cuerpo.</p>
 <h3 class="sub">Las tres capas que vuelven, ahora juntas</h3>
-<p data-inema-block="m7-4-t1-p3">Tres capas del curso reaparecen aquí, y esta vez operan al mismo
+<p data-arckhe-block="m7-4-t1-p3">Tres capas del curso reaparecen aquí, y esta vez operan al mismo
               tiempo en una única secuencia. La <strong>intención</strong> — la emoción que quieres que el público
               sienta, la pregunta central de la secuencia, y lo que viene primero y lo rige todo. La <strong>ritmo</strong>
               — la duración de los planos y la velocidad del cambio, y cómo esculpes esa intención en el
@@ -317,26 +319,26 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="7-4" data-inema-topic="modulo-7-4#topico-2" data-inema-track="7" id="topico-2">
+<section data-arckhe-module="7-4" data-arckhe-topic="modulo-7-4#topico-2" data-arckhe-track="7" id="topico-2">
 <div class="section-mark">
 <span class="where">Sección 2 de 5</span><span>·</span><span>El plano antes</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Planear toda la secuencia de antemano</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m7-4-t2-p1">La regla de oro del cierre también es la más ignorada:
+<p class="lede" data-arckhe-block="m7-4-t2-p1">La regla de oro del cierre también es la más ignorada:
               <strong>planea toda la secuencia antes de generar el primer plano</strong>. La IA hace tentador el
               camino opuesto: generar un plano, que te guste, generar otro, ir “descubriendo” la secuencia
               sobre la marcha. Este proceso casi siempre produce el mismo resultado: una colección de imágenes bonitas que
               no forman una curva. Sin un mapa de toda la emoción, cada plano se optimiza por sí mismo —y el conjunto
               se queda sin dirección.</p>
-<p data-inema-block="m7-4-t2-p2">Planear de antemano no tiene que ser complicado. Puede ser una simple
+<p data-arckhe-block="m7-4-t2-p2">Planear de antemano no tiene que ser complicado. Puede ser una simple
               <span class="dfn"><details class="dfn"><summary>lista de planes</summary><span class="body"><b>Lista de planos</b> (shot list) — el mapa escrito de la secuencia: cada línea es un plano, con su función en la curva (el tiempo), la emoción objetivo, el tipo de plano y el movimiento de cámara. Es el guion de generación antes de cualquier generación.</span></details></span>
               de una línea por plano, donde cada línea define cuatro cosas: el <em>tiempo</em> que ocupa en la
               fórmula (¿plantear?, ¿reaccionar?), la <em>emoción objetivo</em>, o <em>tipo de plano</em> e o <em>movimiento
               de cámara</em>. Con esta lista lista, ves toda la curva emocional desde arriba y notas los huecos (una escalada que no escala, dos primeros planos seguidos sin respiro) <em>antes</em> de gastar una
               generación. El plano es barato; rehacer diez clips es caro.<span class="sidenote-ref">2</span></p>
 <h3 class="sub">De la emoción a la lista — en este orden</h3>
-<p data-inema-block="m7-4-t2-p3">El método invierte el orden del principiante. Empieza por el <strong>curva
+<p data-arckhe-block="m7-4-t2-p3">El método invierte el orden del principiante. Empieza por el <strong>curva
               emocional</strong> que quieres (por ejemplo: calma → curiosidad → tensión → miedo
               → alivio). Solo después decide qué <strong>tiempos</strong> de la fórmula logran esa curva. Solo
               después elige el <strong>plano y la cámara</strong> de cada momento. Y solo entonces, con el mapa completo,
@@ -381,7 +383,7 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m7-4-t2-p4">En la práctica, este plan se convierte en un bloque de prompts: uno por plano,
+<p data-arckhe-block="m7-4-t2-p4">En la práctica, este plan se convierte en un bloque de prompts: uno por plano,
               todos escritos antes de generar el primero y todos siguiendo la misma curva. El prompt de abajo es un
               ejemplo de un plan de secuencia completo: una huida bajo la lluvia en cuatro planos, con la emoción, el tiempo, el
               tipo de plano y la cámara definidos línea por línea, listos para generar en orden.</p>
@@ -396,20 +398,20 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
 </div>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="7-4" data-inema-topic="modulo-7-4#topico-3" data-inema-track="7" id="topico-3">
+<section data-arckhe-module="7-4" data-arckhe-topic="modulo-7-4#topico-3" data-arckhe-track="7" id="topico-3">
 <div class="section-mark">
 <span class="where">Sección 3 de 5</span><span>·</span><span>Consistencia</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Consistencia entre clips</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m7-4-t3-p1">El mayor enemigo práctico de la secuencia de IA tiene nombre:
+<p class="lede" data-arckhe-block="m7-4-t3-p1">El mayor enemigo práctico de la secuencia de IA tiene nombre:
               <strong>inconsistencia</strong>. Cada plano se genera de forma independiente, y el modelo reinventa
               detalles en cada generación: el tono del abrigo cambia, el rostro cambia sutilmente, la luz pasa de cálida
               a fría, la dirección del movimiento se invierte. Cada plano por separado puede ser perfecto; juntos, la
               ruptura de continuidad delata que se montaron a ciegas, y la ilusión de una obra única
               se desmorona.</p>
 <h3 class="sub">Qué anclar — y cómo</h3>
-<p data-inema-block="m7-4-t3-p2">La defensa consiste en anclar deliberadamente lo que debe permanecer igual.
+<p data-arckhe-block="m7-4-t3-p2">La defensa consiste en anclar deliberadamente lo que debe permanecer igual.
               <strong>Personaje:</strong> descríbelo con las <em>las mismas palabras exactas</em> en todos los prompts
               (“abrigo oscuro, cabello corto, cicatriz en la mejilla izquierda”) y, cuando la herramienta lo permita, usa una
               imagen o una semilla de referencia para fijar el rostro. <strong>Luz:</strong> repite la fuente, la dirección
@@ -417,7 +419,7 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
               fija los colores dominantes de la escena. <strong>Dirección del movimiento:</strong> si el personaje huye hacia la
               derecha, sigue yendo hacia la derecha — invertir la dirección confunde la geografía y parece
               un error de montaje.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m7-4-t3-p3">También se aplica una regla de sentido común de las clases anteriores:
+<p data-arckhe-block="m7-4-t3-p3">También se aplica una regla de sentido común de las clases anteriores:
               <em>simplifica lo que debe permanecer constante</em>. Cuantos más elementos móviles tiene una secuencia,
               más puntos de falla de continuidad aparecen. Los escenarios y personajes más simples son más
               fáciles de mantener coherentes a lo largo de varios planos — y la coherencia, aquí, vale más que la
@@ -455,26 +457,26 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m7-4-t3-p4">Fíjate en la línea “Continuity
+<p data-arckhe-block="m7-4-t3-p4">Fíjate en la línea “Continuity
               lock” del prompt de la sección anterior: existe precisamente para eso. Incluir este bloque de anclas —idéntico—
               en todos los planos de la secuencia es uno de los hábitos más sencillos y eficaces del cine con IA. No es
               glamuroso, pero es lo que hace que cuatro generaciones independientes parezcan un único mundo filmado.</p>
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="7-4" data-inema-topic="modulo-7-4#topico-4" data-inema-track="7" id="topico-4">
+<section data-arckhe-module="7-4" data-arckhe-topic="modulo-7-4#topico-4" data-arckhe-track="7" id="topico-4">
 <div class="section-mark">
 <span class="where">Sección 4 de 5</span><span>·</span><span>Montaje</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Ritmo en el montaje: la emoción final</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m7-4-t4-p1">Los planos generados todavía no son la secuencia. La
+<p class="lede" data-arckhe-block="m7-4-t4-p1">Los planos generados todavía no son la secuencia. La
               <strong>montaje</strong> — el orden, la duración de cada corte, los puntos de entrada y salida
               y dónde finalmente se esculpe la emoción. Dos editores con los mismos clips pueden producir
               secuencias que se sienten completamente distintas. Aquí el ritmo que planificaste en la lista se convierte en
               una decisión concreta: cuánto tiempo permanece cada plano en pantalla y qué tan rápido se suceden.</p>
 <h3 class="sub">Cortar donde lo pide la emoción</h3>
-<p data-inema-block="m7-4-t4-p2">El instinto correcto en el montaje es cortar a favor de la curva. En los momentos de
+<p data-arckhe-block="m7-4-t4-p2">El instinto correcto en el montaje es cortar a favor de la curva. En los momentos de
               respiro —establecer, conectar, resolver— deja los planos <em>largos</em>: el público
               necesita tiempo para asimilar la escala, crear un vínculo, asentar la emoción. En los momentos de presión
               —perturbar, reaccionar, escapar— <em>acelera</em>: los cortes más cortos elevan el pulso y
@@ -482,7 +484,7 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
               porque los planos que lo rodean cambiaron de ritmo. <em>Si todo tiene el mismo ritmo, no hay un pico</em> —
               y ruido parejo.<span class="sidenote-ref">4</span></p>
 <h3 class="sub">Cortar es el acto final de la dirección</h3>
-<p data-inema-block="m7-4-t4-p3">Conviene recordar dos disciplinas que atravesaron el curso, ahora aplicadas
+<p data-arckhe-block="m7-4-t4-p3">Conviene recordar dos disciplinas que atravesaron el curso, ahora aplicadas
               al corte. La primera: <em>no termines abruptamente justo después de la revelación</em> — el tiempo para escapar, o un plano de asentamiento, le da al público un lugar donde dejar reposar la emoción. El segundo, el
               <strong>prueba del silencio</strong> de nuevo: mira el corte final sin sonido. Si la secuencia todavía cuenta la
               historia — si la curva emocional llega completa a través de la imagen y el ritmo — el montaje
@@ -517,26 +519,26 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m7-4-t4-p4">Por eso el ritmo aparece en la lista de planos <em>e</em> en el montaje: se
+<p data-arckhe-block="m7-4-t4-p4">Por eso el ritmo aparece en la lista de planos <em>e</em> en el montaje: se
               planifica antes (qué planos respiran, cuáles se aceleran) y se ejecuta después (la duración real de cada
               corte). Cuando ambos dialogan — cuando la curva que dibujaste en el papel coincide con la curva que surge
               en el corte — la secuencia deja de parecer una generación y empieza a parecer cine.</p>
 </div>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="7-4" data-inema-topic="modulo-7-4#topico-5" data-inema-track="7" id="topico-5">
+<section data-arckhe-module="7-4" data-arckhe-topic="modulo-7-4#topico-5" data-arckhe-track="7" id="topico-5">
 <div class="section-mark">
 <span class="where">Sección 5 de 5</span><span>·</span><span>El cierre</span>
 </div>
 <h2 class="head"><span class="num">5.</span>La decisión final — y el cierre del curso</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m7-4-t5-p1">Queda la decisión más difícil de toda secuencia: saber
+<p class="lede" data-arckhe-block="m7-4-t5-p1">Queda la decisión más difícil de toda secuencia: saber
               cuándo está <strong>lista</strong>. La generación con IA invita al ciclo infinito: siempre puedes
               rehacer un plano, mejorar una transición, buscar una versión un poco más bonita. Pero el criterio para darlo por terminado no es estético, sino <em>emocional</em>: la secuencia está lista cuando la curva
               emocional que planeaste llega completa al público. Ni antes — ni, algo importante, después.
               Pulir más allá de ese punto rara vez añade sentido; solo retrasa la entrega.</p>
 <h3 class="sub">La lista de verificación final de la secuencia</h3>
-<p data-inema-block="m7-4-t5-p2">Antes de dar por terminada una secuencia, responde estas preguntas
+<p data-arckhe-block="m7-4-t5-p2">Antes de dar por terminada una secuencia, responde estas preguntas
               — condensan toda la ruta. <strong>(1)</strong> La emoción <em>cambia</em> del primer
               plano al último? (7.1) <strong>(2)</strong> Cada plano tiene un propósito: ¿podría quitarse alguno sin
               perder nada? (7.2) <strong>(3)</strong> La cámara <em>evoluciona</em> con la emoción? (7.3) <strong>(4)</strong>
@@ -544,14 +546,14 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
               prueba del silencio? ¿Se entiende la historia sin sonido? Si las cinco respuestas son sí, la secuencia está
               lista. Donde haya un no, ahí está el último trabajo por hacer.<span class="sidenote-ref">5</span></p>
 <h3 class="sub">Lo que te llevas del curso</h3>
-<p data-inema-block="m7-4-t5-p3">Y aquí termina el curso. Empezaste en la Trilha 1 con una tesis: la
+<p data-arckhe-block="m7-4-t5-p3">Y aquí termina el curso. Empezaste en la Trilha 1 con una tesis: la
               herramienta no crea intención, ejecuta dirección — el impacto es control de la percepción, no
               efecto. Recorriste la luz y la composición, montaste un pipeline de herramientas, aprendiste el lenguaje de
               cámara, los VFX y la acción, la actuación y el diálogo. Y llegaste al núcleo: la historia. Todo esto converge
               en una sola competencia — <strong>pensar como director</strong>. No generar imágenes bonitas, sino
               construir <em>cambio emocional</em>: dar propósito a cada escena, progresión a cada secuencia,
               intención a cada plano.</p>
-<p data-inema-block="m7-4-t5-p4">Lleva una sola pregunta como brújula, la misma que abrió esta ruta y
+<p data-arckhe-block="m7-4-t5-p4">Lleva una sola pregunta como brújula, la misma que abrió esta ruta y
               que ahora cierra el curso: <em>¿qué cambió emocionalmente?</em> Sirve para un plano, para una escena,
               para una secuencia entera — y para todo lo que crees de ahora en adelante. Las herramientas van a
               cambiar; los modelos serán más poderosos cada mes. Esa pregunta no cambia. Mientras la hagas
@@ -586,7 +588,7 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m7-4-t5-p5">Resume este módulo —y este curso— en una frase: <em>una
+<p data-arckhe-block="m7-4-t5-p5">Resume este módulo —y este curso— en una frase: <em>una
               secuencia está lista cuando el cambio emocional que planeaste llega íntegro al público; y la única
               pregunta que lo rige todo, del plano a la obra, es qué cambió.</em> Ya no necesitas un presupuesto de
               estudio. Necesitas una intención clara y la disciplina para ejecutarla. El curso terminó; el trabajo de
@@ -627,28 +629,28 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
 <section aria-label="Mi recorrido — progreso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Mi recorrido</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir cuaderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir cuaderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">En este módulo</div>
-<div class="v" data-inema-meter="modulo:7-4">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secciones leídas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:7-4">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secciones leídas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">En la ruta 7</div>
-<div class="v" data-inema-meter="trilha:7">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">temas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:7">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">temas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">En el curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">recorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">recorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -665,7 +667,7 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margen: notas del autor, definiciones y tu panel de aprendizaje" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-7-4#topico-1"></aside>
+<aside data-arckhe-rail="modulo-7-4#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>El arte de la secuencia.</b> Unir propósito, fórmula, cámara, ritmo y continuidad en una secuencia
@@ -673,11 +675,11 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
         </aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fuente</div>
-          Lección 22 del programa <i>AI Filmmaking</i> — “The Art of Cinematic Sequencing in AI”.
+          Lección 22 del programa <i>AI Filmmaking</i> — “The Art of Carckhetic Sequencing in AI”.
           El cierre del bloque de historia y estructura — y del curso.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-7-4#topico-2"></aside>
+<aside data-arckhe-rail="modulo-7-4#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Lista de planos.</b> El mapa escrito de la secuencia: por plano, el tiempo en la fórmula, la emoción objetivo, el tipo
@@ -689,21 +691,21 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
           emoción ahora?” aplicada a toda la secuencia de una sola vez.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-7-4#topico-3"></aside>
+<aside data-arckhe-rail="modulo-7-4#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Bloqueo de continuidad.</b> Un bloque de anclas —personaje, luz, paleta, dirección—
           repetido de forma idéntica en cada prompt. Hace que generaciones independientes parezcan un solo mundo filmado.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-7-4#topico-4"></aside>
+<aside data-arckhe-rail="modulo-7-4#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Ritmo de montaje.</b> La duración de cada corte. Larga durante las pausas (establecer, conectar, resolver),
           corta bajo presión (perturbar, reaccionar, escapar). El pico gana fuerza gracias al contraste.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-7-4#topico-5"></aside>
+<aside data-arckhe-rail="modulo-7-4#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Listo.</b> Criterio emocional, no estético: la secuencia está lista cuando la curva emocional
@@ -719,7 +721,7 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Cuaderno del estudiante</span>
+<span>ARCKHé AI · Cuaderno del estudiante</span>
 <span class="pg">Módulo 7.4 — folio iv · fin del curso</span>
 <span>Compuesto en Spectral &amp; Source Serif 4</span>
 </footer>
@@ -729,8 +731,8 @@ diferente a la de las otras: no introducir un concepto nuevo, sino <strong>atar<
        =================================================================== -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,51 +120,51 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
   </script>
-<title>Modulo 1.2 — Controle Espacial Cinematografico | AI Filmmaking</title>
+<title>Modulo 1.2 — Controle Espacial Carckhetografico | AI Filmmaking</title>
 <!-- 3) Fontes (DEPOIS do anti-FOUC) -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha1/modulo-1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha1/modulo-1-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha1/modulo-1-2.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha1/modulo-1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha1/modulo-1-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha1/modulo-1-2.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:1-2"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:1-2"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Modulo <b>1.2</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 5</span>
+<span data-arckhe-section-counter="">Secao 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -190,8 +192,8 @@
 <article class="reading" id="reading">
 <!-- abertura do modulo -->
 <p class="kicker">Modulo 1.2 · Trilha 1 · Fundamentos (Luz)</p>
-<h1 class="module">Controle Espacial <em>Cinematografico</em></h1>
-<p class="deck">Cinema nao e fazer imagens bonitas — e controlar espaco, atencao e emocao. Todo
+<h1 class="module">Controle Espacial <em>Carckhetografico</em></h1>
+<p class="deck">Carckhe nao e fazer imagens bonitas — e controlar espaco, atencao e emocao. Todo
           quadro profissional responde, num instante, a tres perguntas: onde olhamos, o que sentimos, onde
           estamos no espaco.</p>
 <p class="read-meta">
@@ -206,11 +208,11 @@
 <li>Por que <b>composicao e hierarquia</b>, nao decoracao — e como o peso visual decide o que o olho ve primeiro.</li>
 <li>Como o <b>blocking</b>, a linha do olhar e a regra dos 180° transformam posicao em poder, tensao e clareza.</li>
 <li>Os <b>sistemas de enquadramento</b> — regra dos tercos, simetria, diagonais, linhas-guia, espaco negativo — e o que cada um faz sentir.</li>
-<li>Como a <b>profundidade em tres camadas</b> separa o quadro chapado do cinema, e como a gramatica de planos conduz a emocao.</li>
+<li>Como a <b>profundidade em tres camadas</b> separa o quadro chapado do carckhe, e como a gramatica de planos conduz a emocao.</li>
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — cinco movimentos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -222,26 +224,26 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="1-2" data-inema-topic="modulo-1-2#topico-1" data-inema-track="1" id="topico-1">
+<section data-arckhe-module="1-2" data-arckhe-topic="modulo-1-2#topico-1" data-arckhe-track="1" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 5</span><span>·</span><span>Hierarquia</span>
 </div>
 <h2 class="head"><span class="num">1.</span>Composicao e hierarquia, nao decoracao</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m1-2-t1-p1">Composicao e a <em>arquitetura do
+<p class="lede dropcap" data-arckhe-block="m1-2-t1-p1">Composicao e a <em>arquitetura do
               quadro</em>.<span class="sidenote-ref">1</span> Nao e o arranjo bonito dos elementos — e a
               organizacao intencional do <em>peso visual</em> dentro do enquadramento. Todo quadro profissional
               contem tres coisas: um ponto focal dominante, elementos secundarios que o apoiam e um espaco
               negativo controlado. Quando essa hierarquia e clara, o espectador sente clareza e emocao. Quando ela
               colapsa, a imagem vira ruido — bonita, talvez, mas sem direcao.</p>
-<p data-inema-block="m1-2-t1-p2">O peso visual nao e misterio: ele e controlado por brilho e contraste,
+<p data-arckhe-block="m1-2-t1-p2">O peso visual nao e misterio: ele e controlado por brilho e contraste,
               por tamanho e escala, por movimento, pela dominancia de cor e pela posicao no quadro. Um ponto claro
               sobre fundo escuro puxa o olho; um elemento grande pesa mais que um pequeno; o que se move vence o
               que esta parado. <strong>Composicao forte controla a atencao</strong> — ela cria o tom
               emocional, guia o foco narrativo e constroi o ritmo da cena. Nada num quadro profissional e
               acidental: personagens, objetos, luz, vazio e movimento sao todos colocados com intencao.</p>
 <h3 class="sub">Um centro de gravidade, sempre</h3>
-<p data-inema-block="m1-2-t1-p3">A regra que organiza tudo: cada quadro deve ter <em>um</em> ponto
+<p data-arckhe-block="m1-2-t1-p3">A regra que organiza tudo: cada quadro deve ter <em>um</em> ponto
               focal dominante, e todo o resto o apoia, o equilibra, o emoldura ou o contrasta. Quando dois
               elementos competem pelo mesmo peso, o olho hesita — e a hesitacao e exatamente a sensacao de
               imagem amadora. Antes de gerar ou aprovar um quadro, pergunte: <strong>se eu olhasse por meio
@@ -303,25 +305,25 @@
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="1-2" data-inema-topic="modulo-1-2#topico-2" data-inema-track="1" id="topico-2">
+<section data-arckhe-module="1-2" data-arckhe-topic="modulo-1-2#topico-2" data-arckhe-track="1" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 5</span><span>·</span><span>Blocking</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Blocking, linha do olhar e a regra dos 180°</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-2-t2-p1">Composicao sem blocking e fotografia. O <span class="dfn"><details class="dfn"><summary>blocking</summary><span class="body"><b>Blocking</b> e a posicao e a movimentacao dos personagens dentro do quadro, em profundidade. Vem do teatro: e a coreografia que define quem ocupa qual lugar e como isso muda ao longo da cena.</span></details></span>
-              e o que transforma imagem em cinema. Ele controla a posicao dos personagens em profundidade, forma
+<p class="lede" data-arckhe-block="m1-2-t2-p1">Composicao sem blocking e fotografia. O <span class="dfn"><details class="dfn"><summary>blocking</summary><span class="body"><b>Blocking</b> e a posicao e a movimentacao dos personagens dentro do quadro, em profundidade. Vem do teatro: e a coreografia que define quem ocupa qual lugar e como isso muda ao longo da cena.</span></details></span>
+              e o que transforma imagem em carckhe. Ele controla a posicao dos personagens em profundidade, forma
               dinamicas de poder pela distancia, cria tensao pela proximidade e mantem a clareza narrativa pela
               logica espacial. Os principios sao simples: <strong>dominancia</strong> se expressa por posicao mais
               alta, presenca maior e gravidade central; <strong>vulnerabilidade</strong>, por posicao mais baixa,
               isolamento e distancia.<span class="sidenote-ref">2</span></p>
-<p data-inema-block="m1-2-t2-p2">A regra de ouro do movimento dentro do quadro: ele deve sempre
+<p data-arckhe-block="m1-2-t2-p2">A regra de ouro do movimento dentro do quadro: ele deve sempre
               <em>mudar</em> algo — o poder, a emocao, a relacao. Movimento que existe so para impressionar
               enfraquece a cena. Se um personagem se aproxima, a tensao muda; se recua, a relacao muda. Quando o
               deslocamento nao altera nada, ele e ruido — exatamente o tipo de “camera mexendo a toa”
               que faz um plano parecer gratuito.</p>
 <h3 class="sub">A linha do olhar e a regra dos 180°</h3>
-<p data-inema-block="m1-2-t2-p3">Para onde os personagens olham define as relacoes emocionais — a
+<p data-arckhe-block="m1-2-t2-p3">Para onde os personagens olham define as relacoes emocionais — a
               <em>linha do olhar</em> e a geometria invisivel da cena, comunicando conflito, intimidade, medo,
               controle e conexao. Uma regra profissional permanece constante: <strong>a historia emocional viaja
               pelo olhar antes do dialogo.</strong> Uma vez estabelecida a relacao direcional, nasce o
@@ -355,7 +357,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m1-2-t2-p4">Quando voce escreve um prompt de cena com mais de um personagem, vale
+<p data-arckhe-block="m1-2-t2-p4">Quando voce escreve um prompt de cena com mais de um personagem, vale
               fixar essas relacoes em palavras — o gerador respeita instrucoes espaciais explicitas. O
               prompt abaixo descreve poder por blocking e mantem o eixo coerente.</p>
 <div class="codeblock"><span class="c"># Receita de blocking — poder e eixo definidos no prompt</span>
@@ -365,7 +367,7 @@ the rival is lower and pushed to frame-left edge, isolated, vulnerable.
 <span class="k">Eyeline:</span> they hold direct eye contact across the frame (left-to-right axis).
 <span class="k">Camera:</span> stay on one side of the line — medium shot, leader frame-right,
 rival frame-left, eyelines crossing.
-<span class="k">Style:</span> low-key cinematic lighting, deep shadows, shallow depth of field.</div>
+<span class="k">Style:</span> low-key carckhetic lighting, deep shadows, shallow depth of field.</div>
 </div>
 <details class="go-deeper">
 <summary><span class="chev">▸</span> Indo mais fundo: quando quebrar a regra dos 180° vira ferramenta
@@ -383,18 +385,18 @@ rival frame-left, eyelines crossing.
 </details>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="1-2" data-inema-topic="modulo-1-2#topico-3" data-inema-track="1" id="topico-3">
+<section data-arckhe-module="1-2" data-arckhe-topic="modulo-1-2#topico-3" data-arckhe-track="1" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 5</span><span>·</span><span>Enquadramento</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Os sistemas de enquadramento</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-2-t3-p1">Os sistemas de composicao nao existem para a beleza —
+<p class="lede" data-arckhe-block="m1-2-t3-p1">Os sistemas de composicao nao existem para a beleza —
               existem para a <em>emocao</em>. Cada um organiza o quadro de um jeito e, com isso, produz uma
               sensacao diferente. Conhece-los e ganhar um vocabulario: em vez de gerar imagens aleatorias, voce
               escolhe a estrutura que serve ao que a cena precisa sentir.</p>
 <h3 class="sub">Cinco estruturas e o que cada uma faz sentir</h3>
-<p data-inema-block="m1-2-t3-p2">A <strong>regra dos tercos</strong> divide o quadro em tres faixas
+<p data-arckhe-block="m1-2-t3-p2">A <strong>regra dos tercos</strong> divide o quadro em tres faixas
               horizontais e verticais e poe o sujeito sobre uma linha ou interseccao; ela evita o centro estatico
               e cria energia dinamica — e o equilibrio “vivo”, otimo para dialogo, paisagem e
               momentos emocionais. A <strong>simetria</strong> centraliza o sujeito e espelha os lados: gera
@@ -402,7 +404,7 @@ rival frame-left, eyelines crossing.
               soar formal ou opressiva, ideal para cenas de poder e controle. As <strong>diagonais</strong>
               introduzem energia, instabilidade e transformacao; expressam conflito e escalada — perfeitas
               para acao e pontos de virada.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m1-2-t3-p3">As <strong>linhas-guia</strong> — corredores, escadas,
+<p data-arckhe-block="m1-2-t3-p3">As <strong>linhas-guia</strong> — corredores, escadas,
               arquitetura, perspectiva — conduzem o olho ate o sujeito sem forcar a atencao, tornando-o
               dominante de modo natural; servem a revelacoes, ao enquadramento heroico e ao foco narrativo. E o
               <strong>espaco negativo</strong> nao e escuridao vazia: muita area escura ou aberta em volta de um
@@ -443,9 +445,9 @@ rival frame-left, eyelines crossing.
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m1-2-t3-p4">A proxima trilha mostra esses sistemas controlados diretamente por
+<p data-arckhe-block="m1-2-t3-p4">A proxima trilha mostra esses sistemas controlados diretamente por
               prompt de imagem — com exemplos como um monstro espaguete colossal ou um super-heroi a contraluz,
-              o texto guia a regra dos tercos, a profundidade espacial, a luz cinematografica e a atmosfera. Por ora,
+              o texto guia a regra dos tercos, a profundidade espacial, a luz carckhetografica e a atmosfera. Por ora,
               o ganho ja e concreto: ao nomear a estrutura no prompt, voce deixa de gerar quadros aleatorios e passa
               a compor frases visuais intencionais.</p>
 </div>
@@ -463,32 +465,32 @@ rival frame-left, eyelines crossing.
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="1-2" data-inema-topic="modulo-1-2#topico-4" data-inema-track="1" id="topico-4">
+<section data-arckhe-module="1-2" data-arckhe-topic="modulo-1-2#topico-4" data-arckhe-track="1" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 5</span><span>·</span><span>Profundidade</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Profundidade em tres camadas</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-2-t4-p1">Cinema e uma historia em tres dimensoes. Quadros chapados
-              parecem “conteudo”; quadros com camadas parecem cinema. O design espacial profissional
+<p class="lede" data-arckhe-block="m1-2-t4-p1">Carckhe e uma historia em tres dimensoes. Quadros chapados
+              parecem “conteudo”; quadros com camadas parecem carckhe. O design espacial profissional
               sempre usa profundidade, e ela se organiza em tres planos: o <strong>primeiro plano</strong> puxa o
               espectador emocionalmente para dentro da cena, o <strong>meio</strong> sustenta a acao narrativa e
               o <strong>fundo</strong> da escala, mundo e consequencia. Essa estrutura em camadas e o que cria
               realismo e riqueza visual.</p>
-<p data-inema-block="m1-2-t4-p2">A profundidade <em>nao</em> e desfoque de fundo. Ela se constroi por
+<p data-arckhe-block="m1-2-t4-p2">A profundidade <em>nao</em> e desfoque de fundo. Ela se constroi por
               organizacao: formas que se sobrepoem, linhas de perspectiva que recuam, contraste de escala entre
               perto e longe, separacao de luz motivada, particulas atmosfericas (neblina, poeira, chuva) e
               movimento em camadas diferentes — o paralaxe.<span class="sidenote-ref">4</span> O borrao
               sozinho nao cria profundidade; a <em>organizacao</em> cria. Se a composicao diz ao espectador
               <em>o que importa</em>, a profundidade diz <em>onde ele esta</em>.</p>
 <h3 class="sub">Sem uma, a outra falha</h3>
-<p data-inema-block="m1-2-t4-p3">Composicao e profundidade sao inseparaveis. Sem composicao, a
+<p data-arckhe-block="m1-2-t4-p3">Composicao e profundidade sao inseparaveis. Sem composicao, a
               profundidade vira caos — muitas camadas sem hierarquia, so confusao. Sem profundidade, a
-              composicao fica fraca — bonita, mas chapada. A imagem cinematografica real exige as duas:
+              composicao fica fraca — bonita, mas chapada. A imagem carckhetografica real exige as duas:
               uma para dizer onde olhar, outra para dizer onde se esta. Imagine um personagem sozinho numa ponte
               ao por do sol, colocado na regra dos tercos, com espaco negativo no ceu criando isolamento, as linhas
               da ponte guiando a atencao e montanhas ao fundo dando profundidade. Num unico quadro sentimos espaco,
-              emocao, direcao e historia. Isso e design cinematografico.</p>
+              emocao, direcao e historia. Isso e design carckhetografico.</p>
 </div>
 <!-- figura 4: tres camadas de profundidade -->
 <figure class="figure">
@@ -529,30 +531,30 @@ rival frame-left, eyelines crossing.
 </details>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="1-2" data-inema-topic="modulo-1-2#topico-5" data-inema-track="1" id="topico-5">
+<section data-arckhe-module="1-2" data-arckhe-topic="modulo-1-2#topico-5" data-arckhe-track="1" id="topico-5">
 <div class="section-mark">
 <span class="where">Secao 5 de 5</span><span>·</span><span>Planos</span>
 </div>
 <h2 class="head"><span class="num">5.</span>A gramatica dos planos</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-2-t5-p1">O cinema respira em distancia. Uma cena costuma fluir do
+<p class="lede" data-arckhe-block="m1-2-t5-p1">O carckhe respira em distancia. Uma cena costuma fluir do
               plano amplo ao medio, ao close-up, ao detalhe e de volta ao amplo — e cada distancia entrega
               uma coisa. O <strong>amplo</strong> introduz o espaco e o contexto emocional. O <strong>medio</strong>
               revela a interacao e a progressao. O <strong>close-up</strong> entrega a emocao interna. O
               <strong>detalhe</strong> enfatiza o significado. E o retorno ao amplo mostra a consequencia. A
-              distancia, em cinema, e igual a intensidade emocional: quanto mais perto, mais intenso.</p>
-<p data-inema-block="m1-2-t5-p2">Dai uma regra que evita o erro mais comum do iniciante:
+              distancia, em carckhe, e igual a intensidade emocional: quanto mais perto, mais intenso.</p>
+<p data-arckhe-block="m1-2-t5-p2">Dai uma regra que evita o erro mais comum do iniciante:
               <strong>close-ups precisam ser conquistados pela historia, nao usados para decorar.</strong> Aproximar
               a camera so faz sentido se a intensidade emocional aumentar de fato; um close gratuito gasta a carta
               mais forte do baralho sem motivo. Cada plano deve adicionar informacao ou sentimento — se nao
               adiciona nenhum dos dois, ele nao deveria existir. E, em toda a sequencia, a clareza espacial precisa
               permanecer intacta: o publico nunca deve se perder de onde esta.<span class="sidenote-ref">5</span></p>
 <h3 class="sub">Quando tudo se alinha</h3>
-<p data-inema-block="m1-2-t5-p3">Quando composicao, blocking, luz e psicologia da lente se alinham, o
-              publico nao apenas <em>ve</em> a cena — ele a <em>sente</em>. Quadros bonitos nao criam cinema;
+<p data-arckhe-block="m1-2-t5-p3">Quando composicao, blocking, luz e psicologia da lente se alinham, o
+              publico nao apenas <em>ve</em> a cena — ele a <em>sente</em>. Quadros bonitos nao criam carckhe;
               historia espacial cria. E o teste final de qualquer quadro continua sendo o mesmo das tres perguntas:
               num instante, onde o espectador deve olhar, o que ele deve sentir, onde ele esta no espaco. Se o
-              quadro responde as tres, ele e cinematografico — com ou sem efeito.</p>
+              quadro responde as tres, ele e carckhetografico — com ou sem efeito.</p>
 </div>
 <!-- figura 5: escada de planos -->
 <figure class="figure">
@@ -585,9 +587,9 @@ rival frame-left, eyelines crossing.
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m1-2-t5-p4">Guarde o modulo em uma frase: <em>composicao diz onde olhar,
+<p data-arckhe-block="m1-2-t5-p4">Guarde o modulo em uma frase: <em>composicao diz onde olhar,
               profundidade diz onde se esta, e a distancia dos planos diz o quanto sentir — juntas, formam a
-              gramatica espacial do cinema.</em> Agora voce tem a mentalidade (1.1) e a leitura do espaco (1.2). A
+              gramatica espacial do carckhe.</em> Agora voce tem a mentalidade (1.1) e a leitura do espaco (1.2). A
               proxima aula sai da teoria e poe a mao na massa: produzir uma cena inteira, do roteiro aos quadros
               finais.</p>
 </div>
@@ -625,28 +627,28 @@ rival frame-left, eyelines crossing.
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:1-2">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:1-2">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 1</div>
-<div class="v" data-inema-meter="trilha:1">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:1">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -663,7 +665,7 @@ rival frame-left, eyelines crossing.
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-1-2#topico-1"></aside>
+<aside data-arckhe-rail="modulo-1-2#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Peso visual.</b> A forca com que um elemento atrai o olho, somada de brilho, contraste, tamanho,
@@ -671,11 +673,11 @@ rival frame-left, eyelines crossing.
         </aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fonte</div>
-          Licao 1 do bloco Luz — “Controle Espacial Cinematografico”. Premissa: <i>todo quadro
+          Licao 1 do bloco Luz — “Controle Espacial Carckhetografico”. Premissa: <i>todo quadro
           profissional responde, num instante, onde olhamos, o que sentimos e onde estamos no espaco</i>.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-1-2#topico-2"></aside>
+<aside data-arckhe-rail="modulo-1-2#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Linha do olhar.</b> A geometria invisivel formada por para onde os personagens olham. Carrega conflito,
@@ -687,7 +689,7 @@ rival frame-left, eyelines crossing.
           isolamento + distancia. Poder vira geometria — e o blocking que escreve isso no quadro.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-1-2#topico-3"></aside>
+<aside data-arckhe-rail="modulo-1-2#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Espaco negativo.</b> Area vazia ou escura em volta do sujeito. Nao e “sobra”: comunica
@@ -699,7 +701,7 @@ rival frame-left, eyelines crossing.
           linhas-guia = revelacao; vazio = isolamento. Escolha a sensacao, nao a beleza.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-1-2#topico-4"></aside>
+<aside data-arckhe-rail="modulo-1-2#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Paralaxe.</b> Camadas em profundidades diferentes que se deslocam em velocidades diferentes quando a
@@ -711,7 +713,7 @@ rival frame-left, eyelines crossing.
           vulnerabilidade. A escolha responde a uma motivacao da cena, nunca ao acaso.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-1-2#topico-5"></aside>
+<aside data-arckhe-rail="modulo-1-2#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Gramatica de planos.</b> A sequencia amplo → medio → close → detalhe → amplo. Cada
@@ -719,15 +721,15 @@ rival frame-left, eyelines crossing.
         </aside>
 <aside class="sidenote" data-kind="fonte" style="margin-bottom:0">
 <div class="tag">Fonte</div>
-          A sintese da licao: <i>quadros bonitos nao criam cinema — historia espacial cria</i>. Composicao e
-          profundidade sao inseparaveis; a imagem cinematografica real exige as duas.
+          A sintese da licao: <i>quadros bonitos nao criam carckhe — historia espacial cria</i>. Composicao e
+          profundidade sao inseparaveis; a imagem carckhetografica real exige as duas.
         </aside>
 </aside>
 </div>
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 1.2 — folio ii</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -737,8 +739,8 @@ rival frame-left, eyelines crossing.
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

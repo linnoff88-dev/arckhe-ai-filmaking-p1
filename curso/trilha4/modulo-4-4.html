@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,51 +120,51 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
   </script>
-<title>Modulo 4.4 — Video Cinematografico no Seedance 2 | AI Filmmaking</title>
+<title>Modulo 4.4 — Video Carckhetografico no Seedance 2 | AI Filmmaking</title>
 <!-- 3) Fontes (DEPOIS do anti-FOUC) -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha4/modulo-4-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha4/modulo-4-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha4/modulo-4-4.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha4/modulo-4-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha4/modulo-4-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha4/modulo-4-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha4/modulo-4-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha4/modulo-4-4.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha4/modulo-4-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha4/modulo-4-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:4-4"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:4-4"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Modulo <b>4.4</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 5</span>
+<span data-arckhe-section-counter="">Secao 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -190,7 +192,7 @@
 <article class="reading" id="reading">
 <!-- abertura do modulo -->
 <p class="kicker">Modulo 4.4 · Trilha 4 · Linguagem de Camera</p>
-<h1 class="module">Video Cinematografico no Seedance 2: dirigir, nao <em>gerar</em></h1>
+<h1 class="module">Video Carckhetografico no Seedance 2: dirigir, nao <em>gerar</em></h1>
 <p class="deck">A sintese pratica da trilha. Toda a linguagem de camera entra, agora, num gerador real —
           com storyboard, trava de identidade e prompts em YAML. A IA nao pensa: ela interpreta estrutura. E o
           objetivo nunca e gerar — e controlar.</p>
@@ -214,7 +216,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — cinco movimentos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -226,25 +228,25 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="4-4" data-inema-topic="modulo-4-4#topico-1" data-inema-track="4" id="topico-1">
+<section data-arckhe-module="4-4" data-arckhe-topic="modulo-4-4#topico-1" data-arckhe-track="4" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 5</span><span>·</span><span>Principio</span>
 </div>
 <h2 class="head"><span class="num">1.</span>A IA interpreta estrutura, nao desejo</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m4-4-t1-p1">Toda a linguagem das tres aulas anteriores —
+<p class="lede dropcap" data-arckhe-block="m4-4-t1-p1">Toda a linguagem das tres aulas anteriores —
               os pilares, o movimento, os planos — precisa, em algum momento, descer ao gerador. E aqui
               aparece o principio que organiza esta aula inteira: <em>a IA nao pensa — ela interpreta
               estrutura.</em><span class="sidenote-ref">1</span> O Seedance nao “entende” a sua cena
               como um colaborador humano entenderia; ele faz uma analise mecanica do texto e procura blocos
               claros. Quanto mais estruturada a sua descricao, mais previsivel o resultado.</p>
-<p data-inema-block="m4-4-t1-p2">Isso reorienta o que e um bom prompt. Um paragrafo longo e bonito,
+<p data-arckhe-block="m4-4-t1-p2">Isso reorienta o que e um bom prompt. Um paragrafo longo e bonito,
               cheio de adjetivos, e exatamente o tipo de entrada que confunde o modelo: ele nao sabe o que e
               camera, o que e acao, o que e luz, e mistura tudo. A solucao nao e escrever mais — e escrever
               <strong>organizado</strong>. Por isso a aula adota o YAML: nao por estetica de programador, mas
               porque ele e um <em>sistema de controle</em>. Cada coisa no seu campo, sem ambiguidade.</p>
 <h3 class="sub">O objetivo e controle, nao geracao</h3>
-<p data-inema-block="m4-4-t1-p3">Repita isto como mantra do modulo: <strong>o objetivo nao e gerar
+<p data-arckhe-block="m4-4-t1-p3">Repita isto como mantra do modulo: <strong>o objetivo nao e gerar
               video — e controla-lo como um cineasta.</strong> Gerar e facil; qualquer um digita uma frase e
               recebe um clipe. Controlar e o trabalho do diretor: decidir a sequencia, travar a identidade,
               estruturar cada bloco de tempo, prever as transicoes. A diferenca entre um amador e um diretor com
@@ -306,25 +308,25 @@
 </figure>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="4-4" data-inema-topic="modulo-4-4#topico-2" data-inema-track="4" id="topico-2">
+<section data-arckhe-module="4-4" data-arckhe-topic="modulo-4-4#topico-2" data-arckhe-track="4" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 5</span><span>·</span><span>Storyboard</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Storyboard de seis planos</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-4-t2-p1">Antes de escrever uma linha de prompt, desenhe a
+<p class="lede" data-arckhe-block="m4-4-t2-p1">Antes de escrever uma linha de prompt, desenhe a
               sequencia. O <strong>storyboard</strong> — aqui, seis planos — nao e formalidade: sem
               ele, o modelo comeca a <em>improvisar</em> e quebra a continuidade visual entre os planos.<span class="sidenote-ref">2</span>
               Com ele, voce da a cena um esqueleto que a IA pode seguir, em vez de inventar.</p>
 <h3 class="sub">Seis planos que ja contam uma historia</h3>
-<p data-inema-block="m4-4-t2-p2">A sequencia-exemplo segue um motociclista — estilizado, com
+<p data-arckhe-block="m4-4-t2-p2">A sequencia-exemplo segue um motociclista — estilizado, com
               silhueta forte e proporcoes consistentes — e seus seis planos formam uma curva narrativa
               completa: um <em>drone</em> de cima da estrada (escala), um <em>plano geral</em> com o piloto
               ganhando velocidade (velocidade), um <em>plano medio</em> durante uma curva (controle), um
               <em>close-up</em> (emocao), um plano de <em>acao</em> com o salto (acao) e um <em>plano geral</em> de
               por do sol fechando (alivio). Repare: cada plano usa um tamanho diferente, de proposito, exatamente
               como voce aprendeu na aula anterior.</p>
-<p data-inema-block="m4-4-t2-p3">Essa ordem nao e aleatoria. Ela e a estrutura cinematografica em
+<p data-arckhe-block="m4-4-t2-p3">Essa ordem nao e aleatoria. Ela e a estrutura carckhetografica em
               estado puro: <strong>escala → velocidade → emocao → acao → alivio.</strong>
               Primeiro entendemos o mundo, depois sentimos a velocidade, depois nos conectamos com o personagem,
               depois vemos habilidade e risco, e por fim sentimos a liberacao. Uma boa sequencia <em>flui</em>
@@ -378,25 +380,25 @@
 </details>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="4-4" data-inema-topic="modulo-4-4#topico-3" data-inema-track="4" id="topico-3">
+<section data-arckhe-module="4-4" data-arckhe-topic="modulo-4-4#topico-3" data-arckhe-track="4" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 5</span><span>·</span><span>Identidade</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Travar a identidade do personagem</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-4-t3-p1">O segundo pilar pratico e a <strong>trava de
+<p class="lede" data-arckhe-block="m4-4-t3-p1">O segundo pilar pratico e a <strong>trava de
               identidade</strong>. Voce ja viu, no Modulo 4.1, que o Seedance oscila rostos; a solucao aqui e
               ainda mais direta. Suba a imagem do storyboard (ou da ficha de personagem) como referencia e, no
               prompt, <em>trave explicitamente</em> a identidade — instrua o modelo a casar com aquela
               referencia, com bloqueio estrito.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m4-4-t3-p2">A instrucao tem uma forma reconhecivel:
+<p data-arckhe-block="m4-4-t3-p2">A instrucao tem uma forma reconhecivel:
               <code>base: "matching reference @image1 with strict identity lock"</code>. Isso diz ao gerador para
               manter exatamente o mesmo rosto, capacete, traje, proporcoes e cores ao longo de todos os planos.
               Vale travar tambem o <em>ambiente</em> — a estrada, as montanhas, a luz — para que o
               cenario nao mude de plano para plano. Essa unica etapa elimina os tres fantasmas mais comuns do
               video de IA: o <em>drift</em> de identidade, a mudanca de estilo e os redesenhos aleatorios.</p>
 <h3 class="sub">Por que isso vem antes do YAML</h3>
-<p data-inema-block="m4-4-t3-p3">A ordem importa: trava primeiro, estrutura depois. De nada adianta um
+<p data-arckhe-block="m4-4-t3-p3">A ordem importa: trava primeiro, estrutura depois. De nada adianta um
               YAML impecavel se, no plano 4, o personagem virou outra pessoa. A trava de identidade e a fundacao
               da continuidade — ela garante <em>quem</em> esta na cena; o YAML governa <em>o que</em>
               acontece com essa pessoa. Sem a primeira, a segunda constroi sobre areia. Com as duas, voce tem um
@@ -442,25 +444,25 @@
 </figure>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="4-4" data-inema-topic="modulo-4-4#topico-4" data-inema-track="4" id="topico-4">
+<section data-arckhe-module="4-4" data-arckhe-topic="modulo-4-4#topico-4" data-arckhe-track="4" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 5</span><span>·</span><span>YAML</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Escrever em YAML — as regras</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-4-t4-p1">O <span class="dfn"><details class="dfn"><summary>YAML</summary><span class="body"><b>YAML</b> e um jeito de escrever instrucoes em blocos rotulados — cada informacao numa linha <code>chave: valor</code>. No contexto de prompts, ele organiza a cena em campos (camera, action, lighting, transitions) para que o modelo saiba exatamente o que pertence a onde.</span></details></span>
+<p class="lede" data-arckhe-block="m4-4-t4-p1">O <span class="dfn"><details class="dfn"><summary>YAML</summary><span class="body"><b>YAML</b> e um jeito de escrever instrucoes em blocos rotulados — cada informacao numa linha <code>chave: valor</code>. No contexto de prompts, ele organiza a cena em campos (camera, action, lighting, transitions) para que o modelo saiba exatamente o que pertence a onde.</span></details></span>
               e a forma de transformar o storyboard em instrucao que a IA executa. Em vez de um paragrafo, voce
               quebra a cena em blocos: personagem, camera, acao, luz, som, transicoes. Como o Seedance interpreta
               estrutura, o YAML <em>remove a ambiguidade</em> e ajuda o modelo a entender exatamente o que
               pertence a onde. Mas o YAML so funciona se voce respeitar algumas regras — e elas resumem
               toda a linguagem de camera da trilha.</p>
 <h3 class="sub">As seis regras essenciais</h3>
-<p data-inema-block="m4-4-t4-p2"><strong>Uma funcao por campo.</strong> Camera nao e acao; nao misture.
+<p data-arckhe-block="m4-4-t4-p2"><strong>Uma funcao por campo.</strong> Camera nao e acao; nao misture.
               <strong>Descreva movimento fisico, nao ideia abstrata.</strong> Nao escreva “ela corre
               rapido”; escreva “os pes comprimem, o corpo se inclina, o cenario acelera” —
               o modelo entende fisica, nao adjetivos. <strong>Mantenha a camera simples e controlada</strong> —
               um movimento por plano, como voce aprendeu no 4.2.</p>
-<p data-inema-block="m4-4-t4-p3"><strong>Sempre inclua luz</strong> em cada plano; mesmo uma frase
+<p data-arckhe-block="m4-4-t4-p3"><strong>Sempre inclua luz</strong> em cada plano; mesmo uma frase
               curta como “warm side light” melhora muito o resultado. <strong>Defina blocos de
               tempo</strong> claros — <code>00_02</code>, <code>02_04</code>, <code>04_06</code> —
               para que cada segundo seja descrito, sem lacunas. <strong>Escreva as transicoes explicitamente</strong>,
@@ -511,18 +513,18 @@
 </figure>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="4-4" data-inema-topic="modulo-4-4#topico-5" data-inema-track="4" id="topico-5">
+<section data-arckhe-module="4-4" data-arckhe-topic="modulo-4-4#topico-5" data-arckhe-track="4" id="topico-5">
 <div class="section-mark">
 <span class="where">Secao 5 de 5</span><span>·</span><span>Transicoes</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Transicoes, limites e iteracao</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m4-4-t5-p1">As <strong>transicoes</strong> sao a cola que mantem a
-              sequencia inteira. No cinema, elas nao sao efeitos — sao ferramentas de narrativa, e controlam
+<p class="lede" data-arckhe-block="m4-4-t5-p1">As <strong>transicoes</strong> sao a cola que mantem a
+              sequencia inteira. No carckhe, elas nao sao efeitos — sao ferramentas de narrativa, e controlam
               tres coisas: ritmo, emocao e atencao.<span class="sidenote-ref">5</span> Quatro delas estruturam a
               cena-exemplo, e cada uma tem um proposito distinto.</p>
 <h3 class="sub">Quatro transicoes, quatro propositos</h3>
-<p data-inema-block="m4-4-t5-p2">O <strong>corte seco</strong> (cut) e a transicao da estrutura: ele
+<p data-arckhe-block="m4-4-t5-p2">O <strong>corte seco</strong> (cut) e a transicao da estrutura: ele
               comeca o ritmo, liga um plano ao outro sem disfarce. O <strong>whip pan</strong> e a transicao do
               movimento: a camera gira rapido, cria borrao e <em>esconde</em> o corte — serve para conectar
               acoes rapidas e manter a energia. O <strong>smash cut</strong> e a transicao do contraste: uma
@@ -532,14 +534,14 @@
               inicia o ritmo, o whip pan constroi velocidade, o smash cut cria impacto e o match on action sustenta
               o movimento ate o alivio final.</p>
 <h3 class="sub">O limite incomodo: no Seedance, transicoes quebram</h3>
-<p data-inema-block="m4-4-t5-p3">E aqui vem a verdade que o curso nao esconde: no Seedance, transicoes
+<p data-arckhe-block="m4-4-t5-p3">E aqui vem a verdade que o curso nao esconde: no Seedance, transicoes
               <em>frequentemente quebram</em>. Mesmo com um prompt correto, o movimento pode derivar, o tempo pode
               falhar, os planos podem colapsar. <strong>Isso e normal.</strong> A IA nao <em>executa</em> —
               ela <em>aproxima</em>. Esperar que ela acerte a transicao de primeira e o erro de quem ainda pensa
               como usuario, nao como diretor. A resposta certa nao e frustracao: e <em>iteracao</em>. Gere,
               observe o ponto exato do corte, ajuste o bloco, gere de novo. O controle nasce da repeticao
               dirigida.</p>
-<p data-inema-block="m4-4-t5-p4">Feche a trilha com a frase que a resume: <em>uma boa sequencia flui —
+<p data-arckhe-block="m4-4-t5-p4">Feche a trilha com a frase que a resume: <em>uma boa sequencia flui —
               escala, velocidade, emocao, acao, alivio — e o objetivo nunca foi gerar, foi controlar.</em>
               Voce entrou nesta trilha sabendo operar ferramentas; sai dela falando a lingua que elas obedecem:
               os pilares, o movimento, os planos, a continuidade, a estrutura. A proxima trilha — VFX e Acao —
@@ -624,28 +626,28 @@
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:4-4">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:4-4">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 4</div>
-<div class="v" data-inema-meter="trilha:4">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:4">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -662,10 +664,10 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-4-4#topico-1"></aside>
+<aside data-arckhe-rail="modulo-4-4#topico-1"></aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fonte</div>
-          Lesson 13 — <i>Cinematic Video in Seedance 2</i> (Block 4). O principio central:
+          Lesson 13 — <i>Carckhetic Video in Seedance 2</i> (Block 4). O principio central:
           <i>“AI does not think — it parses structure. That's why we use YAML. It's not formatting — it's
           a control system.”</i>
 </aside>
@@ -675,7 +677,7 @@
           busca de blocos claros. Quanto mais estruturada a entrada, mais previsivel a saida.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-4-4#topico-2"></aside>
+<aside data-arckhe-rail="modulo-4-4#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Storyboard.</b> A sequencia de planos desenhada antes de gerar. Sem ele, o modelo improvisa e quebra
@@ -687,7 +689,7 @@
           (emocao), acao e wide final. A escala dos planos conta a historia tanto quanto o roteiro.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-4-4#topico-3"></aside>
+<aside data-arckhe-rail="modulo-4-4#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Trava de identidade.</b> <code>base: matching reference @image1 with strict identity lock</code> —
@@ -699,7 +701,7 @@
           acontece. Um YAML impecavel nao salva um personagem que virou outra pessoa no plano 4.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-4-4#topico-4"></aside>
+<aside data-arckhe-rail="modulo-4-4#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>YAML.</b> Instrucoes em blocos <code>chave: valor</code>. Regras: uma funcao por campo, movimento
@@ -711,7 +713,7 @@
           comprimem, o corpo se inclina, o cenario acelera”. O modelo entende movimento, nao impressao.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-4-4#topico-5"></aside>
+<aside data-arckhe-rail="modulo-4-4#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Match on action.</b> Transicao de continuidade: o movimento atravessa o corte, e o espectador nao
@@ -727,7 +729,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 4.4 — folio iv</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -737,8 +739,8 @@
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

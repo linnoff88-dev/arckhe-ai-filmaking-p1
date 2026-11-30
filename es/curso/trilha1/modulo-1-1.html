@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha1/modulo-1-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha1/modulo-1-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha1/modulo-1-1.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha1/modulo-1-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha1/modulo-1-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha1/modulo-1-1.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Saltar al contenido</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:1-1"><span data-inema-meter-frac=""><strong>0</strong> de 4</span></span> leídas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:1-1"><span data-arckhe-meter-frac=""><strong>0</strong> de 4</span></span> leídas</span>
 <div aria-label="Tema de lectura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Oscuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Oscuro</button>
 </div>
 <div aria-label="Fuente de lectura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — máxima legibilidad" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — máxima legibilidad" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamaño del texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Ancho de línea" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estrecho</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Ancho</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estrecho</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Ancho</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Módulo <b>1.1</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Sección 1 de 4</span>
+<span data-arckhe-section-counter="">Sección 1 de 4</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Mi recorrido <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Mi recorrido <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -210,7 +212,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Resumen del módulo" class="toc" data-inema-toc="">
+<nav aria-label="Resumen del módulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Resumen: cuatro movimientos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -221,26 +223,26 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="1-1" data-inema-topic="modulo-1-1#topico-1" data-inema-track="1" id="topico-1">
+<section data-arckhe-module="1-1" data-arckhe-topic="modulo-1-1#topico-1" data-arckhe-track="1" id="topico-1">
 <div class="section-mark">
 <span class="where">Sección 1 de 4</span><span>·</span><span>Percepción</span>
 </div>
 <h2 class="head"><span class="num">1.</span>El “wow” y el control de la percepción</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m1-1-t1-p1">Hoy, para crear escenas que antes costarían
+<p class="lede dropcap" data-arckhe-block="m1-1-t1-p1">Hoy, para crear escenas que antes costarían
               millones, necesitas una laptop y una comprensión clara de <span class="sidenote-ref">1</span>forma
               visual. Esto no es una exageración publicitaria: cada mes los generadores de imágenes y video se vuelven más
-              cinematográficos, más realistas, más listos para la producción. Lo que parecía un experimento hace un año
+              carckhetográficos, más realistas, más listos para la producción. Lo que parecía un experimento hace un año
               ya parece una producción de verdad. La barrera técnica cayó. La pregunta dejó de ser <em>cuánto puedes
               gastar</em> y pasó a ser <em>qué tan bien piensas la imagen</em>.</p>
-<p data-inema-block="m1-1-t1-p2">La mayoría de las personas se equivoca aquí. Cree que el impacto — el
+<p data-arckhe-block="m1-1-t1-p2">La mayoría de las personas se equivoca aquí. Cree que el impacto — el
               “wow” — viene del efecto: la explosión, la ola gigante, la nave que se estrella, la destrucción
               de ciencia ficción. Pero el “wow” <em>no</em> es el efecto. El «guau» es el
               control de la percepción. Si no entiendes este principio, la IA te entregará imágenes bonitas
-              — y nada más. Ni escenas, ni emoción, ni impacto cinematográfico, ni un anuncio que
+              — y nada más. Ni escenas, ni emoción, ni impacto carckhetográfico, ni un anuncio que
               convenza.</p>
 <h3 class="sub">El cerebro reacciona cuando no puede predecir</h3>
-<p data-inema-block="m1-1-t1-p3">Desde el punto de vista de la percepción, el «wow» ocurre en un
+<p data-arckhe-block="m1-1-t1-p3">Desde el punto de vista de la percepción, el «wow» ocurre en un
               instante muy específico: cuando el cerebro <em>pierde la capacidad de predecir lo que viene a
               continuación</em>. Se activa con una escala creciente, aceleración, inestabilidad, contraste entre luces y
               sombras, sensación de peligro, profundidad y altura. Eso es biología, no gusto. El cerebro humano
@@ -303,30 +305,30 @@
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="1-1" data-inema-topic="modulo-1-1#topico-2" data-inema-track="1" id="topico-2">
+<section data-arckhe-module="1-1" data-arckhe-topic="modulo-1-1#topico-2" data-arckhe-track="1" id="topico-2">
 <div class="section-mark">
 <span class="where">Sección 2 de 4</span><span>·</span><span>Tres niveles</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Los tres niveles de impacto visual</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-1-t2-p1">Toda escena potente —ya sea una película de dos horas o
+<p class="lede" data-arckhe-block="m1-1-t2-p1">Toda escena potente —ya sea una película de dos horas o
               un comercial de quince segundos— funciona con <em>tres niveles</em> al mismo tiempo. No son
               etapas: son capas que coexisten en cada cuadro. Cuando una falla, la escena se desmorona de una forma que
               el público siente, pero no siempre sabe nombrar. Conocerlas es lo que distingue a quien dirige de quien solo genera
               imágenes.</p>
 <h3 class="sub">Nivel 1 — lo sensorial: el nivel del cuerpo</h3>
-<p data-inema-block="m1-1-t2-p2">Viene <em>antes</em> de la lógica y antes de la historia. Está hecho de escala,
+<p data-arckhe-block="m1-1-t2-p2">Viene <em>antes</em> de la lógica y antes de la historia. Está hecho de escala,
               movimiento, velocidad, profundidad, luz y contraste. Si este nivel falla, la escena <em>parece
               barato</em> — no porque la idea sea mala, sino porque el cerebro no registra el peso, el peligro ni el significado. En un anuncio, esto es decisivo: si un producto no tiene peso visual, no parece premium; si la luz no modela la forma, no parece caro; si falta profundidad, el cuadro parece falso.<span class="sidenote-ref">3</span> La IA genera textura; solo quien entiende la forma crea
               <em>presencia física</em>.</p>
 <h3 class="sub">Nivel 2 — la estructura: donde reside el significado</h3>
-<p data-inema-block="m1-1-t2-p3">Aquí aparecen las preguntas que dan sentido al cuadro: ¿quién es el
+<p data-arckhe-block="m1-1-t2-p3">Aquí aparecen las preguntas que dan sentido al cuadro: ¿quién es el
               centro? ¿qué se desea? ¿qué está en juego? En la película, el centro es el personaje; en el anuncio, es el
               producto, la idea o la transformación; en el videoclip, son el ritmo y la escalada emocional. Incluso un
               anuncio de diez segundos necesita conflicto: antes y después, problema y solución, limitación y
               libertad, caos y control. <strong>Sin tensión, no hay impacto.</strong></p>
 <h3 class="sub">Nivel 3 — la forma: la capa profesional</h3>
-<p data-inema-block="m1-1-t2-p4">Es donde justificas cada elección. Por qué <em>este</em> ángulo? por
+<p data-arckhe-block="m1-1-t2-p4">Es donde justificas cada elección. Por qué <em>este</em> ángulo? por
               qué la cámara lenta <em>aquí</em>? ¿por qué el primer plano <em>ahora</em>? ¿por qué los colores fríos? La emoción
               no es accidental: se construye. Y este es el punto crítico de todo el curso: la IA no crea
               emoción, crea <em>material</em>. Creas la emoción con cada elección. Si una decisión de cámara, luz
@@ -357,7 +359,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m1-1-t2-p5">Fíjate en la pirámide invertida: el nivel sensorial es la base amplia;
+<p data-arckhe-block="m1-1-t2-p5">Fíjate en la pirámide invertida: el nivel sensorial es la base amplia;
               sin peso físico, nada de lo que está encima se sostiene. La estructura se apoya sobre ella, y la forma es la capa más
               delgada y consciente, la del director. Las escenas que fallan suelen tener una forma bonita y una base vacía: mucho
               encuadre elegante, nada de peso. El camino contrario —asegurar primero el cuerpo— es
@@ -379,25 +381,25 @@
 </details>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="1-1" data-inema-topic="modulo-1-1#topico-3" data-inema-track="1" id="topico-3">
+<section data-arckhe-module="1-1" data-arckhe-topic="modulo-1-1#topico-3" data-arckhe-track="1" id="topico-3">
 <div class="section-mark">
 <span class="where">Sección 3 de 4</span><span>·</span><span>El algoritmo</span>
 </div>
 <h2 class="head"><span class="num">3.</span>El algoritmo de toda escena potente</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-1-t3-p1">Casi todo momento cinematográfico poderoso sigue la
+<p class="lede" data-arckhe-block="m1-1-t3-p1">Casi todo momento carckhetográfico poderoso sigue la
               misma estructura temporal. No es una camisa de fuerza — es un patrón que se repite porque encaja
               con la forma en que el cerebro procesa la tensión: <strong>estabilidad → ruptura → escalada
               → aceleración → cámara lenta en el pico → impacto.</strong> Cada pieza prepara la
               siguiente, y quitar una de ellas suele vaciar la escena entera.</p>
-<p data-inema-block="m1-1-t3-p2">La lógica es simple cuando la lees en orden. <em>Sin estabilidad</em>,
+<p data-arckhe-block="m1-1-t3-p2">La lógica es simple cuando la lees en orden. <em>Sin estabilidad</em>,
               no hay nada que romper: la ruptura necesita un suelo tranquilo como contraste. <em>Sin
               escalada</em>, la tensión no crece y el clímax llega sin peso. Es la <strong>cámara lenta en el clímax</strong>
               no es un adorno: le dice al cerebro “<em>este</em> el momento importa”, alargando el instante
               en que se rompió la predicción. Pero atención — la cámara lenta <em>sin</em> la aceleración antes no
               funciona; solo impacta como contraste de lo que venía rápido.<span class="sidenote-ref">4</span></p>
 <h3 class="sub">El mismo esqueleto, géneros diferentes</h3>
-<p data-inema-block="m1-1-t3-p3">En una película, el punto culminante suele ser una cuestión de vida o muerte. En un anuncio, es el contacto
+<p data-arckhe-block="m1-1-t3-p3">En una película, el punto culminante suele ser una cuestión de vida o muerte. En un anuncio, es el contacto
               con el producto: el momento en que ocupa todo el encuadre. En un videoclip, es el clímax emocional.
               El contenido cambia; la estructura, no. Cuando una escena de acción, el lanzamiento de un producto o un estribillo
               te ponen la piel de gallina, casi siempre es este algoritmo el que opera por debajo, aunque nadie en la sala
@@ -426,7 +428,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m1-1-t3-p4">No necesitas un generador de video para ensayar esto. Cuando vayas a
+<p data-arckhe-block="m1-1-t3-p4">No necesitas un generador de video para ensayar esto. Cuando vayas a
               escribir el prompt de una escena o de una secuencia, describe los tiempos: el generador entiende
               instrucciones de progresión. El prompt de abajo es un ejemplo de <em>receta de dirección</em>: no pide
               un efecto, pide la <em>curva</em>.</p>
@@ -439,7 +441,7 @@
 <span class="k">Ritmo 4 (aceleración):</span> fast dolly-in as the gap closes, motion blur rises.
 <span class="k">Ritmo 5 (cámara lenta en el punto máximo):</span> hard slow-mo on the moment of impact, water frozen mid-air.
 <span class="k">Ritmo 6 (impacto):</span> return to real speed, hold on the aftermath.
-<span class="k">Estilo:</span> cinematic lighting, shallow depth, rain, high contrast.</div>
+<span class="k">Estilo:</span> carckhetic lighting, shallow depth, rain, high contrast.</div>
 </div>
 <div class="predict">
 <p class="lbl">Detente y predice</p>
@@ -455,22 +457,22 @@
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="1-1" data-inema-topic="modulo-1-1#topico-4" data-inema-track="1" id="topico-4">
+<section data-arckhe-module="1-1" data-arckhe-topic="modulo-1-1#topico-4" data-arckhe-track="1" id="topico-4">
 <div class="section-mark">
 <span class="where">Sección 4 de 4</span><span>·</span><span>Arquitectura</span>
 </div>
 <h2 class="head"><span class="num">4.</span>El cine como arquitectura de la atención</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m1-1-t4-p1">¿Por qué Hollywood parece caro? Las escenas de alto presupuesto
+<p class="lede" data-arckhe-block="m1-1-t4-p1">¿Por qué Hollywood parece caro? Las escenas de alto presupuesto
               comparten un conjunto de características: <em>geografía espacial clara</em>, composición legible, profundidad, escala de color coherente, luz controlada y ritmo administrado. Las escenas baratas son lo contrario: caos sin jerarquía. Y la regla que debes recordar es breve: <strong>escala sin claridad es ruido;
               claridad con escala es épica.</strong></p>
-<p data-inema-block="m1-1-t4-p2">De ahí la definición que reorganiza todo: el cine no es contar una historia, es
+<p data-arckhe-block="m1-1-t4-p2">De ahí la definición que reorganiza todo: el cine no es contar una historia, es
               <em>organizar la percepción</em>. Decides qué ve el espectador, cuándo lo ve, desde qué distancia y a
               qué ritmo. La historia dice <em>qué pasa</em>; la forma controla <em>cómo se siente</em>. Piensa en el
               encuadre como una <span class="dfn"><details class="dfn"><summary>arquitectura de la atención</summary><span class="body"><b>Arquitectura de la atención</b> es la idea de que cada cuadro está diseñado para guiar la mirada: un punto focal dominante, elementos de apoyo que lo sostienen y espacios vacíos que lo destacan — como un arquitecto guía el cuerpo por un espacio.</span></details></span>:
               cada elemento está ahí para guiar la mirada, no para adornar.</p>
 <h3 class="sub">Escena cara o barata: qué cambia en el cuadro</h3>
-<p data-inema-block="m1-1-t4-p3">En la práctica, algunos controles determinan la sensación de costo. <strong>Geografía
+<p data-arckhe-block="m1-1-t4-p3">En la práctica, algunos controles determinan la sensación de costo. <strong>Geografía
               espacial:</strong> se puede saber dónde está cada cosa en relación con las demás. <strong>Jerarquía:</strong> hay un
               centro de gravedad visual claro. <strong>Profundidad:</strong> primer plano, plano medio y fondo
               trabajando juntos. <strong>Luz:</strong> motivada, moldeando la forma y no solo iluminando. <strong>Ritmo:</strong>
@@ -478,7 +480,7 @@
               disciplina concreta: debes saber dónde mira el espectador durante los primeros 0,3 segundos, qué domina el encuadre,
               dónde está el punto focal, dónde ocurre el giro y dónde está el impacto final.<span class="sidenote-ref">5</span>
               Un buen anuncio no muestra un producto: construye un centro de gravedad visual.</p>
-<p data-inema-block="m1-1-t4-p4">Por eso empezamos por la teoría: la IA <em>amplía lo que ya existe</em>.
+<p data-arckhe-block="m1-1-t4-p4">Por eso empezamos por la teoría: la IA <em>amplía lo que ya existe</em>.
               Si hay estructura, la amplifica; si hay caos, lo amplifica. Ya no necesitas un presupuesto de un millón: necesitas
               mentalidad de director: construir tensión,
               crear escala, controlar la luz, crear profundidad, desarrollar el ritmo y entender la psicología de la
@@ -515,7 +517,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m1-1-t4-p5">Resume este módulo en una sola frase: <em>la herramienta ejecuta
+<p data-arckhe-block="m1-1-t4-p5">Resume este módulo en una sola frase: <em>la herramienta ejecuta
               la dirección — no la inventa; el impacto es el control de la percepción, y eso es un sistema que se
               aprende.</em> La pregunta con la que el instructor cierra sirve como provocación para el resto de la ruta: ¿estás
               listo para <strong>analizar</strong> las escenas, en vez de solo generarlas? La próxima lección da
@@ -556,28 +558,28 @@
 <section aria-label="Mi recorrido — progreso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Mi recorrido</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir cuaderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir cuaderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">En este módulo</div>
-<div class="v" data-inema-meter="modulo:1-1">
-<span data-inema-meter-frac=""><strong>0</strong> de 4</span> <span class="nm">secciones leídas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:1-1">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 4</span> <span class="nm">secciones leídas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">En la ruta 1</div>
-<div class="v" data-inema-meter="trilha:1">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">temas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:1">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">temas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">En el curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">recorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">recorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -586,7 +588,7 @@
 <div class="nextup">
 <div class="txt">
 <div class="k">Continuar</div>
-<div class="t">Módulo 1.2 — Control espacial cinematográfico</div>
+<div class="t">Módulo 1.2 — Control espacial carckhetográfico</div>
 </div>
 <a class="go" href="modulo-1-2.html">Siguiente →</a>
 </div>
@@ -594,7 +596,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margen: notas del autor, definiciones y tu panel de aprendizaje" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-1-1#topico-1"></aside>
+<aside data-arckhe-rail="modulo-1-1#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Forma visual.</b> La comprensión de cómo la escala, la luz, la profundidad y el movimiento crean peso y presencia.
@@ -611,7 +613,7 @@
           <i>las herramientas de IA no crean intención; ejecutan la dirección</i>.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-1-1#topico-2"></aside>
+<aside data-arckhe-rail="modulo-1-1#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Peso visual.</b> La sensación de masa y materialidad de un elemento en el encuadre, creada por la luz,
@@ -623,7 +625,7 @@
           toda escena débil tiene una forma elegante sobre una base vacía: corrígela de abajo hacia arriba.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-1-1#topico-3"></aside>
+<aside data-arckhe-rail="modulo-1-1#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Cámara lenta en el punto culminante.</b> Alargar el instante exacto en que se rompe la predicción. No es decoración:
@@ -632,10 +634,10 @@ le indica al cerebro que <i>ese</i> el momento importa. Solo funciona como contr
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fuente</div>
           El algoritmo — estabilidad, ruptura, escalada, aceleración, cámara lenta, impacto — se presenta
-          como la estructura común de “cada momento cinematográfico” en el Módulo 0.
+          como la estructura común de “cada momento carckhetográfico” en el Módulo 0.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-1-1#topico-4"></aside>
+<aside data-arckhe-rail="modulo-1-1#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Geografía espacial.</b> La claridad sobre dónde está cada elemento en relación con los demás y con el espectador.
@@ -651,7 +653,7 @@ le indica al cerebro que <i>ese</i> el momento importa. Solo funciona como contr
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Cuaderno del estudiante</span>
+<span>ARCKHé AI · Cuaderno del estudiante</span>
 <span class="pg">Módulo 1.1 — folio i</span>
 <span>Compuesto en Spectral &amp; Source Serif 4</span>
 </footer>
@@ -661,8 +663,8 @@ le indica al cerebro que <i>ese</i> el momento importa. Solo funciona como contr
        =================================================================== -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

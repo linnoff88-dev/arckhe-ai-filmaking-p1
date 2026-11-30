@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha5/modulo-5-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha5/modulo-5-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha5/modulo-5-2.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha5/modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha5/modulo-5-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha5/modulo-5-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha5/modulo-5-2.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha5/modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Skip to content</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:5-2"><span data-inema-meter-frac=""><strong>0</strong> of 5</span></span> read</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:5-2"><span data-arckhe-meter-frac=""><strong>0</strong> of 5</span></span> read</span>
 <div aria-label="Reading theme" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Role</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Dark</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Role</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Dark</button>
 </div>
 <div aria-label="Reading source" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible—maximum legibility" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible—maximum legibility" type="button">Aa↹</button>
 </div>
 <div aria-label="Text size" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Line width" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Narrow</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medium</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Wide</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Narrow</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medium</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Wide</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Module <b>5.2</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Section 1 of 5</span>
+<span data-arckhe-section-counter="">Section 1 of 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        My journey <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        My journey <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -212,7 +214,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Module summary" class="toc" data-inema-toc="">
+<nav aria-label="Module summary" class="toc" data-arckhe-toc="">
 <p class="toc-head">Summary — five movements</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -224,26 +226,26 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="5-2" data-inema-topic="modulo-5-2#topico-1" data-inema-track="5" id="topico-1">
+<section data-arckhe-module="5-2" data-arckhe-topic="modulo-5-2#topico-1" data-arckhe-track="5" id="topico-1">
 <div class="section-mark">
 <span class="where">Section 1 of 5</span><span>·</span><span>Time</span>
 </div>
 <h2 class="head"><span class="num">1.</span>What slow motion does to time</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m5-2-t1-p1">Technically, slow motion — slow-mo, or
+<p class="lede dropcap" data-arckhe-block="m5-2-t1-p1">Technically, slow motion — slow-mo, or
               <span class="dfn"><details class="dfn"><summary>overcranking</summary><span class="body"><b>Overcranking</b> is the on-set term for filming at a frame rate higher than the playback rate. The name comes from old hand-cranked cameras: turning the crank faster (over-cranking) recorded more frames per second. Played back at the normal rate, those extra frames “stretch” time.</span></details></span> —
               and simple to describe: you record at a high frame rate, such as <strong>120fps</strong> or
               <strong>240fps</strong>, and displays the <strong>24fps</strong>.<span class="sidenote-ref">1</span> Each
               captured second spreads across several seconds on screen. Movement that happened too quickly
               for the eye now fits within perception. That’s where the first reason for slow motion lies: it doesn’t
               just slow things down—it <em>reveals</em>.</p>
-<p data-inema-block="m5-2-t1-p2">At real speed, the human eye misses the micro-details: the gleam
+<p data-arckhe-block="m5-2-t1-p2">At real speed, the human eye misses the micro-details: the gleam
               traveling along the blade, the drop of water falling away, the expression crossing a face in a
               fraction of a second, the precise physics of an impact. Slow motion brings all of that back. What was a blur
-              becomes a sculpture. That’s why slow motion appears in moments when cinema wants you to <em>see for yourself</em>: the peak of an action, the dramatic entrance, the victory, the reveal. It’s the magnifying lens
+              becomes a sculpture. That’s why slow motion appears in moments when carckhe wants you to <em>see for yourself</em>: the peak of an action, the dramatic entrance, the victory, the reveal. It’s the magnifying lens
               of time.</p>
 <h3 class="sub">Where slow motion usually belongs</h3>
-<p data-inema-block="m5-2-t1-p3">The lesson lists the natural settings: action climaxes, emotional moments,
+<p data-arckhe-block="m5-2-t1-p3">The lesson lists the natural settings: action climaxes, emotional moments,
               explosions, victories, collisions, sports impacts. Notice what they have in common
               — they’re all <em>peaks</em>. No professional slow-motion shot lasts the entire scene; it lands on
               the most charged moment and stretches it. Try to remember a memorable slow-motion scene: chances are
@@ -296,29 +298,29 @@
 <p>The factor that determines the slowdown is just the division: capturing at 120fps and displaying at 24fps gives <strong>5x</strong> of
                 slow motion (120 / 24); 240fps gives you <strong>10x</strong>. That’s why the lesson always tells you to write the
                 relationship explicitly—“120fps → 24fps” and “5x slow motion”. For AI, these
-                numbers don’t activate a physical camera, of course; but they work as <em>intensity vocabulary</em> that the generator associates with real cinematic overcranking. Asking for “slow motion” is vague; asking for “120fps to 24fps, 5x slow motion” forces the model to simulate the
+                numbers don’t activate a physical camera, of course; but they work as <em>intensity vocabulary</em> that the generator associates with real carckhetic overcranking. Asking for “slow motion” is vague; asking for “120fps to 24fps, 5x slow motion” forces the model to simulate the
                 look of real slow motion, with the drag and smoothness it carries.</p>
 </div>
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="5-2" data-inema-topic="modulo-5-2#topico-2" data-inema-track="5" id="topico-2">
+<section data-arckhe-module="5-2" data-arckhe-topic="modulo-5-2#topico-2" data-arckhe-track="5" id="topico-2">
 <div class="section-mark">
 <span class="where">Section 2 of 5</span><span>·</span><span>Psychology</span>
 </div>
 <h2 class="head"><span class="num">2.</span>The psychology: “this matters”</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-2-t2-p1">Here’s the heart of the lesson, and why slow motion
+<p class="lede" data-arckhe-block="m5-2-t2-p1">Here’s the heart of the lesson, and why slow motion
               deserves an entire module. When time slows down on screen, the viewer <em>subconsciously</em>
               feels that the moment is emotionally significant — heroic, dangerous, beautiful, dreamlike, unforgettable.<span class="sidenote-ref">2</span> Slow motion doesn’t describe the emotion; it
               <strong>instructs</strong> the brain feel it. It’s a kind of gesture: by stretching the moment, the film
               says, without words, “look at this, this matters.”</p>
-<p data-inema-block="m5-2-t2-p2">This is the point that connects the lesson to the course thesis. In Track 1, we saw
+<p data-arckhe-block="m5-2-t2-p2">This is the point that connects the lesson to the course thesis. In Track 1, we saw
               that impact is <em>control of perception</em>, and the curve of every strong scene ends with slow motion at the peak, followed by the impact. Now we understand why that timing in the curve is there: slow motion is the mechanism that marks the peak <em>how</em> peak. It creates a stronger emotional memory because the
               brain registers more deeply what it perceives for longer. Stretching the moment means
               stretching the memory.</p>
 <h3 class="sub">The same line, different genres</h3>
-<p data-inema-block="m5-2-t2-p3">Because it’s a <em>sentence</em> — “this matters” —
+<p data-arckhe-block="m5-2-t2-p3">Because it’s a <em>sentence</em> — “this matters” —
               slow-mo works in any genre, as long as something truly matters. In an action movie, it
               marks the decisive blow. In sports, the winning point. In an ad, the moment the product touches
               a hand or the transformation is revealed — the moment the brand wants to imprint on memory. In a music video, the
@@ -365,20 +367,20 @@
 </details>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="5-2" data-inema-topic="modulo-5-2#topico-3" data-inema-track="5" id="topico-3">
+<section data-arckhe-module="5-2" data-arckhe-topic="modulo-5-2#topico-3" data-arckhe-track="5" id="topico-3">
 <div class="section-mark">
 <span class="where">Section 3 of 5</span><span>·</span><span>Contrast</span>
 </div>
 <h2 class="head"><span class="num">3.</span>The secret is contrast</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-2-t3-p1">If there’s one rule to tattoo in this lesson, it’s this:
+<p class="lede" data-arckhe-block="m5-2-t3-p1">If there’s one rule to tattoo in this lesson, it’s this:
               <strong>fast → slow → fast.</strong> The emotional power of slow motion doesn’t come from slowness
               itself — it comes from <em>interrupt</em> speed with a dramatic stretching of time. Without the
               fast movement before, there’s nothing to interrupt; without the fast movement afterward, there’s no return to restore energy. Slow motion
               is a break, and a break only exists against a pattern.</p>
-<p data-inema-block="m5-2-t3-p2">The consequence is harsh and counterintuitive: <em>if everything is slow, nothing feels cinematic.</em><span class="sidenote-ref">3</span> Beginners, enchanted by the effect, apply slow-mo to the entire scene and are disappointed by the lukewarm result. The brain adapts: what was meant to be extraordinary becomes the new normal, and normal doesn't move you. Slow motion is like silence in music—powerful because it's rare, diminished when constant. Notice that this is the same rule as Track 1: slow-mo without acceleration beforehand doesn't work; it only makes an impact in contrast with what was moving fast.</p>
+<p data-arckhe-block="m5-2-t3-p2">The consequence is harsh and counterintuitive: <em>if everything is slow, nothing feels carckhetic.</em><span class="sidenote-ref">3</span> Beginners, enchanted by the effect, apply slow-mo to the entire scene and are disappointed by the lukewarm result. The brain adapts: what was meant to be extraordinary becomes the new normal, and normal doesn't move you. Slow motion is like silence in music—powerful because it's rare, diminished when constant. Notice that this is the same rule as Track 1: slow-mo without acceleration beforehand doesn't work; it only makes an impact in contrast with what was moving fast.</p>
 <h3 class="sub">The curve, in three beats</h3>
-<p data-inema-block="m5-2-t3-p3">Think of the structure as a breath with three phases. The <strong>fast</strong>
+<p data-arckhe-block="m5-2-t3-p3">Think of the structure as a breath with three phases. The <strong>fast</strong>
               initial builds tension and kinetic energy — it's the race to the gate, the percussion rising. The
               <strong>slow</strong> lands at the exact peak, at the moment of expectation breaking, and stretches it so the
               viewer can feel it fully. The <strong>fast</strong> final — a hard cut, never a gradual slowdown back — restores the rhythm and makes the slow section feel even more powerful in retrospect. Removing any one of the three phases drains the other two.</p>
@@ -423,23 +425,23 @@
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="5-2" data-inema-topic="modulo-5-2#topico-4" data-inema-track="5" id="topico-4">
+<section data-arckhe-module="5-2" data-arckhe-topic="modulo-5-2#topico-4" data-arckhe-track="5" id="topico-4">
 <div class="section-mark">
 <span class="where">Section 4 of 5</span><span>·</span><span>Seedance</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Directing slow-mo in Seedance</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-2-t4-p1">Once you understand the rule, it’s time to put it into practice in the generator. For
-              cinematic slow motion in <strong>Seedance 2.0</strong>, the prompt needs to include a few instructions most people forget: clear shot changes, dynamic camera movement, emotional performance, lighting continuity, and cinematic sound design.<span class="sidenote-ref">4</span>
+<p class="lede" data-arckhe-block="m5-2-t4-p1">Once you understand the rule, it’s time to put it into practice in the generator. For
+              carckhetic slow motion in <strong>Seedance 2.0</strong>, the prompt needs to include a few instructions most people forget: clear shot changes, dynamic camera movement, emotional performance, lighting continuity, and carckhetic sound design.<span class="sidenote-ref">4</span>
               And, above all, specify the FPS explicitly — without it, the generator delivers generic slowness,
               without the drag of real overcranking.</p>
-<p data-inema-block="m5-2-t4-p2">Two prompting disciplines deserve special attention. The first: always
+<p data-arckhe-block="m5-2-t4-p2">Two prompting disciplines deserve special attention. The first: always
               specify the frame relationship— <em>120fps → 24fps</em>, <em>5x slow motion</em>. This
-              forces AI to simulate real cinematic overcranking. The second: <strong>change shots every
+              forces AI to simulate real carckhetic overcranking. The second: <strong>change shots every
 ~2 seconds</strong>. Varying between wide shots, medium shots, close-ups, handheld camera, and orbit creates
               editing rhythm and avoids the flat, static result typical of AI. The prompt below applies the curve
               fast → slow → fast with shot changes and explicit FPS.</p>
-<div class="codeblock"><span class="c"># Cinematic slow motion — Seedance 2.0</span>
+<div class="codeblock"><span class="c"># Carckhetic slow motion — Seedance 2.0</span>
 <span class="c"># FAST -&gt; SLOW -&gt; FAST curve, shot change every ~2s, explicit FPS</span>
 <span class="k">scene:</span> a lone rider racing toward collapsing gates at golden hour, then leaping.
 <span class="k">shot_1 (wide, fast):</span> normal speed — rider sprints in, dust and kinetic energy build, drums rising.
@@ -447,15 +449,15 @@
 <span class="k">slow_motion (close + orbit):</span> 120fps -&gt; 24fps, 5x slow motion — the leap; suspended dust, drifting particles, sun rays.
 <span class="k">shot_4 (wide, fast):</span> HARD CUT back to real-time on landing — energy and rhythm restored.
 <span class="k">lighting:</span> consistent golden-hour sun, same direction and color across all shots.
-<span class="k">sound:</span> fast percussion before, stretched cinematic sound design during slow-mo.
-<span class="k">style:</span> cinematic, shallow depth, high contrast, photoreal.</div>
+<span class="k">sound:</span> fast percussion before, stretched carckhetic sound design during slow-mo.
+<span class="k">style:</span> carckhetic, shallow depth, high contrast, photoreal.</div>
 <h3 class="sub">Why change shots every two seconds</h3>
-<p data-inema-block="m5-2-t4-p3">Frequent shot changes aren’t a mannerism — they solve a
+<p data-arckhe-block="m5-2-t4-p3">Frequent shot changes aren’t a mannerism — they solve a
               concrete AI problem. Generators tend to lose coherence and “flatten” movement
               when a shot runs too long; morphology starts to melt, and the composition loses focus. Cutting every
-              ~2 seconds and alternating shot sizes restores cinematic rhythm and hides the model’s fragility
+              ~2 seconds and alternating shot sizes restores carckhetic rhythm and hides the model’s fragility
               in long shots. It’s the same principle as particles, which we’ll see in the next lesson: use
-              <em>the language of cinema</em> to work around the tool’s limitations.</p>
+              <em>the language of carckhe</em> to work around the tool’s limitations.</p>
 </div>
 <!-- figura 4: troca de planos a cada 2s -->
 <figure class="figure">
@@ -488,35 +490,35 @@
 </figure>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="5-2" data-inema-topic="modulo-5-2#topico-5" data-inema-track="5" id="topico-5">
+<section data-arckhe-module="5-2" data-arckhe-topic="modulo-5-2#topico-5" data-arckhe-track="5" id="topico-5">
 <div class="section-mark">
 <span class="where">Section 5 of 5</span><span>·</span><span>Life</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Continuity and micro-performance</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m5-2-t5-p1">Two final requirements separate slow motion that looks
-              cinematic from slow motion that looks like an AI test, and both have to do with <em>life</em>. The first is
+<p class="lede" data-arckhe-block="m5-2-t5-p1">Two final requirements separate slow motion that looks
+              carckhetic from slow motion that looks like an AI test, and both have to do with <em>life</em>. The first is
               lighting continuity. Since slow motion often links several shots, each one needs to maintain the same
               sun direction, color temperature, atmosphere, and shadows.<span class="sidenote-ref">5</span>
               Without this, the shots seem to belong to different scenes — left unchecked, the AI changes the lighting with
               each generation, and the result falls apart into disconnected fragments.</p>
-<p data-inema-block="m5-2-t5-p2">The second is micro-performance. Slow motion magnifies everything, including the
+<p data-arckhe-block="m5-2-t5-p2">The second is micro-performance. Slow motion magnifies everything, including the
               lack of life in the face—and nothing gives away AI more than a <em>“dead face”</em>
               stretched over several seconds. The antidote is to describe the emotion’s micro-movements in the prompt: the
               blink, the breathing, the eye movement, the hint of a smile, the tension in the shoulder, the slight
               dilation of the pupil. These are tiny details, but they’re exactly what slow motion reveals — and what
               makes a character seem alive instead of like an inanimate sculpture.</p>
 <h3 class="sub">Why this matters more in slow motion</h3>
-<p data-inema-block="m5-2-t5-p3">At normal speed, a continuity error or an expressionless face
+<p data-arckhe-block="m5-2-t5-p3">At normal speed, a continuity error or an expressionless face
               goes unnoticed—no one has time to catch it. Slow motion removes that disguise. By stretching the
               moment, it makes every micro-detail a protagonist: mismatched lighting becomes obvious, a still face
               becomes unsettling, a shaky movement becomes impossible to ignore. That’s why slow motion is
               both the most powerful and the most unforgiving technique: it rewards care and punishes carelessness,
               both in slow motion.</p>
-<p data-inema-block="m5-2-t5-p4">Capture the module in this sentence: <em>slow motion isn’t about making things slow —
+<p data-arckhe-block="m5-2-t5-p4">Capture the module in this sentence: <em>slow motion isn’t about making things slow —
               it’s about saying “this matters,” and it only works as contrast.</em> The instructor’s assignment is the
               exact test—create a 5 to 10-second scene in Seedance 2.0 with dynamic action, three different shots,
-              a slow-mo moment (120fps → 24fps), cinematic lighting, and a fast →
+              a slow-mo moment (120fps → 24fps), carckhetic lighting, and a fast →
               slow → fast rhythm. The goal isn’t to generate slow footage; it’s to create emotion and impact. The next lesson
               covers the layer that gives these shots atmosphere—particle systems.</p>
 </div>
@@ -582,28 +584,28 @@
 <section aria-label="My journey — consolidated progress" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> My journey</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Open notebook →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Open notebook →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">In this module</div>
-<div class="v" data-inema-meter="modulo:5-2">
-<span data-inema-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">sections read</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:5-2">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 5</span> <span class="nm">sections read</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">In track 5</div>
-<div class="v" data-inema-meter="trilha:5">
-<span data-inema-meter-frac=""><strong>0</strong> of 19</span> <span class="nm">topics</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:5">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 19</span> <span class="nm">topics</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">In the course</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> of 138</span> <span class="nm">covered</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> of 138</span> <span class="nm">covered</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -620,7 +622,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margin: author notes, definitions, and your learning dashboard" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-5-2#topico-1"></aside>
+<aside data-arckhe-rail="modulo-5-2#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>120fps → 24fps.</b> Capturing 120 frames per second and displaying 24 gives you 5x slow motion (120/24).
@@ -633,13 +635,13 @@
           <div class="src-line">Block 5 · VFX &amp; Action</div>
 </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-5-2#topico-2"></aside>
+<aside data-arckhe-rail="modulo-5-2#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Emotional memory.</b> The brain records more deeply what it perceives for longer. Stretching the moment in slow motion stretches the memory too—and that’s why the peak becomes unforgettable.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-5-2#topico-3"></aside>
+<aside data-arckhe-rail="modulo-5-2#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Fast → slow → fast.</b> The slow-motion speed curve. The impact comes from interrupting
@@ -651,7 +653,7 @@
 escalation, acceleration, <i>slow motion at the peak</i>, impact). Without acceleration beforehand, it doesn’t work.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-5-2#topico-4"></aside>
+<aside data-arckhe-rail="modulo-5-2#topico-4"></aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Source</div>
           In Seedance 2.0, the prompt should include shot changes, camera movement, explicit FPS, emotional performance,
@@ -659,7 +661,7 @@ escalation, acceleration, <i>slow motion at the peak</i>, impact). Without accel
           <div class="src-line">seedance · v2.0</div>
 </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-5-2#topico-5"></aside>
+<aside data-arckhe-rail="modulo-5-2#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definition</div>
 <b>Micro-acting.</b> The small signs of life in the face—blinking, breathing, shifting the gaze,
@@ -674,7 +676,7 @@ escalation, acceleration, <i>slow motion at the peak</i>, impact). Without accel
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Student Notebook</span>
+<span>ARCKHé AI · Student Notebook</span>
 <span class="pg">Module 5.2 — folio ii</span>
 <span>Set in Spectral &amp; Source Serif 4</span>
 </footer>
@@ -684,8 +686,8 @@ escalation, acceleration, <i>slow motion at the peak</i>, impact). Without accel
        =================================================================== -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

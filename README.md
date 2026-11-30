@@ -1,11 +1,11 @@
-# AI Filmmaking — Parte 1 · Caderno de estudo (INEMA.CLUB)
+# AI Filmmaking — Parte 1 · Caderno de estudo (ARCKHé AI)
 
-Curso de leitura no formato editorial do INEMA.CLUB (formato-curso **v3**): página que
+Curso de leitura no formato editorial do ARCKHé AI (formato-curso **v3**): página que
 abre como *reader-mode* (papel quente, serif, uma coluna de leitura com notas na margem),
 progresso/notas/dúvidas só no seu navegador (`localStorage`), **zero gamificação**.
 
 Adaptação editorial em **PT-BR** do curso *AI Filmmaking — Part 1*: a base da linguagem
-cinematográfica aplicada a geradores de vídeo por IA (Seedance, Kling, Runway, Luma,
+carckhetográfica aplicada a geradores de vídeo por IA (Seedance, Kling, Runway, Luma,
 Freepik, Midjourney). Primeiro a mentalidade de diretor; depois as ferramentas.
 
 ## Como abrir
@@ -14,12 +14,12 @@ backend, sem cadastro.
 
 ## Estrutura — 7 trilhas, 29 módulos, 138 seções
 1. **Fundamentos (Luz)** — o framework do diretor, controle espacial, do roteiro à cena, do quadro ao movimento
-2. **Fundamentos Cinematográficos** — pensamento visual, composição, luz e atmosfera, profundidade
-3. **Workflow de Cinema com IA** — pipeline, Freepik, Seedance, Kling, Luma & Runway
-4. **Linguagem de Câmera** — cinematografia, movimento, planos e enquadramento, Seedance 2
+2. **Fundamentos Carckhetográficos** — pensamento visual, composição, luz e atmosfera, profundidade
+3. **Workflow de Carckhe com IA** — pipeline, Freepik, Seedance, Kling, Luma & Runway
+4. **Linguagem de Câmera** — carckhetografia, movimento, planos e enquadramento, Seedance 2
 5. **VFX e Ação** — efeitos visuais, câmera lenta, partículas, cenas de ação
 6. **Personagem e Atuação** — diálogo, performance com IA, close-ups, estrutura de cena
-7. **História e Estrutura Cinematográfica** — narrativa visual, propósito da cena, sequências, a arte da sequência
+7. **História e Estrutura Carckhetográfica** — narrativa visual, propósito da cena, sequências, a arte da sequência
 
 Cada aula traz explicação, ilustrações (SVG autoral), exemplos e **prompts prontos** para os geradores.
 

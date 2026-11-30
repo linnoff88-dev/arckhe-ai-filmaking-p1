@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha6/modulo-6-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha6/modulo-6-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha6/modulo-6-4.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-6-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha6/modulo-6-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha6/modulo-6-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha6/modulo-6-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha6/modulo-6-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha6/modulo-6-4.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-6-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha6/modulo-6-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha6/modulo-6-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:6-4"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:6-4"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Modulo <b>6.4</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 5</span>
+<span data-arckhe-section-counter="">Secao 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -210,7 +212,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — cinco pecas da cena</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -222,28 +224,28 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="6-4" data-inema-topic="modulo-6-4#topico-1" data-inema-track="6" id="topico-1">
+<section data-arckhe-module="6-4" data-arckhe-topic="modulo-6-4#topico-1" data-arckhe-track="6" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 5</span><span>·</span><span>Conflito</span>
 </div>
 <h2 class="head"><span class="num">1.</span>A negociacao emocional: conflito embutido</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m6-4-t1-p1">Dois personagens conversam. Um pergunta, o outro
+<p class="lede dropcap" data-arckhe-block="m6-4-t1-p1">Dois personagens conversam. Um pergunta, o outro
               responde. Tudo parece claro, tudo parece logico — e, ainda assim, a cena parece <em>morta</em>.<span class="sidenote-ref">1</span>
-              Por que? Porque o dialogo cinematografico nao se constroi com palavras sozinhas: ele se constroi com
+              Por que? Porque o dialogo carckhetografico nao se constroi com palavras sozinhas: ele se constroi com
               <strong>tensao emocional</strong>. Grandes cenas de dialogo raramente sao conversas — sao
               <span class="dfn"><details class="dfn"><summary>negociacoes emocionais</summary><span class="body"><b>Negociacao emocional</b>: uma cena em que cada personagem busca, em segredo, algo do outro — reconhecimento, honestidade, distancia — e a fala e apenas a superficie de uma disputa que corre por baixo.</span></details></span>.
               Alguem quer reconhecimento enquanto o outro evita a vulnerabilidade; um busca honestidade enquanto o
               outro protege em silencio a propria culpa. O publico nunca deveria sentir que apenas ouve pessoas
               falando — deveria sentir algo se movendo embaixo da conversa.</p>
-<p data-inema-block="m6-4-t1-p2">A primeira peca, entao, e o <strong>conflito dentro do dialogo</strong>.
+<p data-arckhe-block="m6-4-t1-p2">A primeira peca, entao, e o <strong>conflito dentro do dialogo</strong>.
               A maioria das cenas fracas falha por um motivo simples: nao ha resistencia. Um pergunta, o outro
               responde, e o problema emocional se resolve rapido demais. O dialogo forte funciona ao contrario:
               no instante em que dois objetivos emocionais colidem, a tensao comeca. Alguem quer aproximacao
               enquanto o outro cria distancia; alguem quer honestidade enquanto o outro evita a culpa.<span class="sidenote-ref">2</span>
               O atrito e o motor.</p>
 <h3 class="sub">O mesmo tema, dois resultados</h3>
-<p data-inema-block="m6-4-t1-p3">Compare. <em>Versao fraca</em> — “Por que voce nao
+<p data-arckhe-block="m6-4-t1-p3">Compare. <em>Versao fraca</em> — “Por que voce nao
               veio?” / “Tive medo de te decepcionar.” Tudo fica emocionalmente claro rapido
               demais; a cena resolve antes de criar pressao. <em>Versao forte</em> — “Por que voce
               nao veio?” / [pausa] / “Tive trabalho.” De repente a conversa nao e mais sobre
@@ -289,34 +291,34 @@
 </figure>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="6-4" data-inema-topic="modulo-6-4#topico-2" data-inema-track="6" id="topico-2">
+<section data-arckhe-module="6-4" data-arckhe-topic="modulo-6-4#topico-2" data-arckhe-track="6" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 5</span><span>·</span><span>Subtexto</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Subtexto sobre fala direta</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-4-t2-p1">A segunda peca: pessoas raramente dizem o que querem
+<p class="lede" data-arckhe-block="m6-4-t2-p1">A segunda peca: pessoas raramente dizem o que querem
               dizer. Uma das formas mais rapidas de fazer um dialogo soar artificial e fazer os personagens
               explicarem a emocao diretamente. “Eu ainda te amo.” “Eu me sinto abandonado.”
               Tecnicamente, o publico entende tudo; emocionalmente, a cena fica obvia. Pessoas reais raramente
               falam com honestidade completa nos momentos dolorosos — elas suavizam a verdade, evitam a
               vulnerabilidade, escondem a emocao dentro de uma linguagem comum. Isso e o subtexto: o dialogo diz
               uma coisa, a emocao diz outra.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m6-4-t2-p2">A regra pratica: dialogo fraco <em>explica</em> a emocao; dialogo
+<p data-arckhe-block="m6-4-t2-p2">A regra pratica: dialogo fraco <em>explica</em> a emocao; dialogo
               forte deixa o publico <em>descobri-la</em>. Compare. <em>Fraco</em> — “Eu ainda sinto
               sua falta.” <em>Forte</em> — “Voce ainda compra o mesmo cafe.” Nada
               emocional e dito diretamente, mas de repente a historia entre os dois se torna visivel, e o publico
               entende: ainda existe algo ali. O espectador sente a historia nao-dita antes que o dialogo comece a
               explica-la.</p>
-<p data-inema-block="m6-4-t2-p3">No nosso pipeline, ha uma divisao de trabalho util — e e a que
+<p data-arckhe-block="m6-4-t2-p3">No nosso pipeline, ha uma divisao de trabalho util — e e a que
               o instrutor recomenda como dever de casa: use o ChatGPT para construir a <em>fundacao visual</em>
-              (a tensao emocional, a atmosfera, o primeiro frame cinematografico em 16:9) e <strong>escreva o
+              (a tensao emocional, a atmosfera, o primeiro frame carckhetografico em 16:9) e <strong>escreva o
               dialogo voce mesmo</strong>. O primeiro quadro ja deve contar a verdade emocional da cena. Antes de
               escrever qualquer linha, faca a pergunta que organiza tudo: <em>o que estes personagens sao
               emocionalmente incapazes de dizer?</em></p>
 <div class="codeblock"><span class="c"># Frame de referencia da cena de dialogo — a imagem conta a verdade emocional</span>
 <span class="c"># (ChatGPT/gerador de imagem: gere o 1o frame; o dialogo voce escreve depois)</span>
-<span class="k">Format:</span> single cinematic 16:9 reference frame, photographic, shallow depth.
+<span class="k">Format:</span> single carckhetic 16:9 reference frame, photographic, shallow depth.
 <span class="k">Two characters:</span> across a small table, one leaning in, one turned slightly away.
 <span class="k">Emotional tension:</span> unspoken — what they cannot say is heavier than what they will.
 <span class="k">Body language:</span> a guarded posture, eyes that avoid contact, one hand near a coffee mug.
@@ -325,13 +327,13 @@
 </div>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="6-4" data-inema-topic="modulo-6-4#topico-3" data-inema-track="6" id="topico-3">
+<section data-arckhe-module="6-4" data-arckhe-topic="modulo-6-4#topico-3" data-arckhe-track="6" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 5</span><span>·</span><span>Silencio &amp; poder</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Silencio, ritmo e dinamica de poder</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-4-t3-p1">A terceira peca reune tres forcas que governam <em>como</em>
+<p class="lede" data-arckhe-block="m6-4-t3-p1">A terceira peca reune tres forcas que governam <em>como</em>
               as falas se sucedem. A primeira e o <strong>silencio</strong>: emocao precisa de tempo. Um dos
               maiores erros de iniciante e apressar a emocao — uma pergunta dificil aparece, a resposta vem
               na hora, a cena anda rapido demais. Pessoas reais hesitam, pausam, evitam o sentimento dificil. Cenas
@@ -339,7 +341,7 @@
               bem. Sobre o que e?” resolve depressa; ja “Precisamos conversar.” / [pausa] /
               “Aconteceu alguma coisa?” cria tensao antes mesmo de a conversa real comecar.<span class="sidenote-ref">4</span></p>
 <h3 class="sub">Ritmo: a troca instavel</h3>
-<p data-inema-block="m6-4-t3-p2">A segunda forca e o <strong>ritmo</strong>. Muitas cenas soam falsas
+<p data-arckhe-block="m6-4-t3-p2">A segunda forca e o <strong>ritmo</strong>. Muitas cenas soam falsas
               porque a cadencia nunca muda: todos respondem na hora, ninguem hesita, ninguem interrompe, ninguem
               desvia. O ritmo molda a tensao — uma pausa pode doer, uma resposta curta pode soar fria, um
               silencio pode constranger. Compare. <em>Fraco</em> — “Voce esta com raiva?” /
@@ -347,7 +349,7 @@
               com raiva?” / [pausa] / “Nao.” / [outra pausa] / “Voce esqueceu de novo.”
               De repente, a troca fica instavel e emocionalmente viva.</p>
 <h3 class="sub">Dinamica de poder: alguem controla a cena</h3>
-<p data-inema-block="m6-4-t3-p3">A terceira forca e a <span class="dfn"><details class="dfn"><summary>dinamica de poder</summary><span class="body"><b>Dinamica de poder</b>: o desequilibrio emocional em que um personagem controla, em silencio, o ritmo da cena — por confianca, informacao escondida ou simplesmente por manter a calma sob pressao.</span></details></span>.
+<p data-arckhe-block="m6-4-t3-p3">A terceira forca e a <span class="dfn"><details class="dfn"><summary>dinamica de poder</summary><span class="body"><b>Dinamica de poder</b>: o desequilibrio emocional em que um personagem controla, em silencio, o ritmo da cena — por confianca, informacao escondida ou simplesmente por manter a calma sob pressao.</span></details></span>.
               Em muitas cenas, alguem detem mais poder — e ele nem sempre vem do status. Vem de confianca,
               controle emocional, informacao escondida, ou de ficar calmo sob pressao. O dialogo forte cria tensao
               pelo desequilibrio: um empurra enquanto o outro reage, um controla o ritmo enquanto o outro tenta se
@@ -394,26 +396,26 @@
 </div>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="6-4" data-inema-topic="modulo-6-4#topico-4" data-inema-track="6" id="topico-4">
+<section data-arckhe-module="6-4" data-arckhe-topic="modulo-6-4#topico-4" data-arckhe-track="6" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 5</span><span>·</span><span>Virada</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Objetivo de cena e virada emocional</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-4-t4-p1">A quarta peca da estrutura: toda cena de dialogo deveria
+<p class="lede" data-arckhe-block="m6-4-t4-p1">A quarta peca da estrutura: toda cena de dialogo deveria
               <em>mudar</em> alguma coisa. Cenas fortes criam movimento — distancia vira proximidade,
               confianca vira vulnerabilidade, raiva vira tristeza. Uma cena de dialogo nunca deveria terminar
               emocionalmente onde comecou; algo precisa virar.<span class="sidenote-ref">6</span> A isso chamamos
               <span class="dfn"><details class="dfn"><summary>virada emocional</summary><span class="body"><b>Virada emocional</b>: a mudanca de estado que a cena produz do inicio ao fim — quem entra de um jeito sai de outro. Sem virada, a cena nao tem objetivo; e troca de informacao, nao drama.</span></details></span>:
               a diferenca entre o estado emocional no comeco e no fim.</p>
-<p data-inema-block="m6-4-t4-p2">Um exemplo: dois irmaos discutem depois de um casamento. A cena
+<p data-arckhe-block="m6-4-t4-p2">Um exemplo: dois irmaos discutem depois de um casamento. A cena
               <em>comeca</em> no ressentimento; no meio, um admite, com desespero, algo que vinha escondendo; e a
               dinamica emocional <em>vira</em>. O publico sente, mesmo sem nomear, esse movimento chegando —
               e e ele que da a sensacao de que a cena “foi a algum lugar”. Defina, antes de escrever, o
               ponto de partida e o ponto de chegada emocionais; o dialogo e so o caminho entre os dois.</p>
 <h3 class="sub">A pergunta que organiza a escrita</h3>
-<p data-inema-block="m6-4-t4-p3">Juntando as quatro pecas ja vistas — conflito, subtexto,
-              silencio/ritmo/poder, virada — o dialogo cinematografico forte raramente e sobre palavras. O
+<p data-arckhe-block="m6-4-t4-p3">Juntando as quatro pecas ja vistas — conflito, subtexto,
+              silencio/ritmo/poder, virada — o dialogo carckhetografico forte raramente e sobre palavras. O
               conflito cria pressao, o subtexto cria profundidade, o silencio cria peso, a dinamica de poder cria
               tensao, o ritmo molda a emocao, a virada cria movimento. Em cenas otimas, a coisa mais importante
               costuma ser <em>a que ninguem diz</em>. Por isso a pergunta de partida e sempre a mesma: <em>o que
@@ -442,7 +444,7 @@
 <summary><span class="chev">▸</span> Indo mais fundo: a virada num anuncio ou videoclipe, nao so no drama
               <span class="opt">opcional</span></summary>
 <div class="inner">
-<p>O caminho-feliz acima ja basta. Esta camada estende a ideia para fora do cinema narrativo —
+<p>O caminho-feliz acima ja basta. Esta camada estende a ideia para fora do carckhe narrativo —
                 e pode ser pulada.</p>
 <p>A virada emocional nao e exclusiva de cenas de drama. Num <strong>anuncio</strong>, a cena
                 “de dialogo” muitas vezes e a fala de uma pessoa para a camera — e ela tambem
@@ -457,13 +459,13 @@
 </details>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="6-4" data-inema-topic="modulo-6-4#topico-5" data-inema-track="6" id="topico-5">
+<section data-arckhe-module="6-4" data-arckhe-topic="modulo-6-4#topico-5" data-arckhe-track="6" id="topico-5">
 <div class="section-mark">
 <span class="where">Secao 5 de 5</span><span>·</span><span>Plano/contraplano</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Plano, contraplano e o eixo</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m6-4-t5-p1">A quinta peca e a camera. O mesmo dialogo parece
+<p class="lede" data-arckhe-block="m6-4-t5-p1">A quinta peca e a camera. O mesmo dialogo parece
               completamente diferente conforme e filmado — um plano amplo cria distancia, um close cria
               vulnerabilidade, um angulo sobre o ombro cria tensao. A distancia da camera molda a emocao em
               silencio. Um casal sentado em silencio depois de uma briga: num plano amplo, a distancia emocional
@@ -471,14 +473,14 @@
               mesmo; a experiencia muda. O enquadramento comeca a contar a historia emocional antes de a fala
               chegar.</p>
 <h3 class="sub">A gramatica da troca: plano e contraplano</h3>
-<p data-inema-block="m6-4-t5-p2">A forma mais comum de filmar dialogo e a alternancia entre
+<p data-arckhe-block="m6-4-t5-p2">A forma mais comum de filmar dialogo e a alternancia entre
               <strong>plano</strong> (quem fala) e <strong>contraplano</strong> (quem ouve) — em geral,
               dois planos sobre o ombro espelhados. Mas, como vimos na aula anterior, o ouvinte costuma ser mais
               importante que o falante: a estrutura ganha vida quando voce demora no <em>contraplano</em>, deixando
               a reacao respirar, em vez de cortar sempre para quem tem a fala. O ritmo da montagem — planos
               mais longos para a tensao, cortes mais secos para o atrito — e parte do dialogo tanto quanto
               as palavras.</p>
-<p data-inema-block="m6-4-t5-p3">Para que essa alternancia faca sentido, ela precisa respeitar o
+<p data-arckhe-block="m6-4-t5-p3">Para que essa alternancia faca sentido, ela precisa respeitar o
               <span class="dfn"><details class="dfn"><summary>eixo</summary><span class="body"><b>Eixo</b> (linha dos 180°): a linha imaginaria entre os dois personagens. Mantendo a camera de um mesmo lado dela, cada um guarda seu lado da tela e seu <i>eyeline</i>; cruza-la inverte as posicoes e desorienta o publico.</span></details></span>:
               a linha imaginaria entre os dois personagens. Filmando sempre do mesmo lado dessa linha, cada um
               mantem seu lado da tela e a direcao do olhar (o <em>eyeline</em>) bate de um plano para o outro
@@ -525,11 +527,11 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m6-4-t5-p4">Guarde a trilha inteira como uma frase: <em>numa cena de dialogo, o
+<p data-arckhe-block="m6-4-t5-p4">Guarde a trilha inteira como uma frase: <em>numa cena de dialogo, o
               mais importante e quase sempre o que ninguem diz — e seu trabalho e construir, na escrita, na
               atuacao e na camera, o espaco para o publico sentir isso.</em> Conflito, subtexto, silencio, ritmo,
               poder, virada e a gramatica de plano e contraplano sobre o eixo: sao essas pecas que transformam uma
-              conversa em cinema. A proxima trilha sobe um nivel — da cena para a <em>historia</em>: como
+              conversa em carckhe. A proxima trilha sobe um nivel — da cena para a <em>historia</em>: como
               cada cena serve a um proposito e como elas se encadeiam em sequencias que contam algo maior.</p>
 </div>
 </section>
@@ -567,28 +569,28 @@
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:6-4">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:6-4">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 6</div>
-<div class="v" data-inema-meter="trilha:6">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:6">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -605,7 +607,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-6-4#topico-1"></aside>
+<aside data-arckhe-rail="modulo-6-4#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Negociacao emocional.</b> A cena em que cada um busca em segredo algo do outro — reconhecimento,
@@ -617,7 +619,7 @@
           <i>a emocao por baixo das palavras e o que falta nas cenas mortas</i>.
         </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-6-4#topico-2"></aside>
+<aside data-arckhe-rail="modulo-6-4#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Subtexto.</b> O dialogo diz uma coisa, a emocao diz outra. Fraco <i>explica</i> a emocao; forte deixa
@@ -630,7 +632,7 @@
           <div class="src-line">chat.openai.com</div>
 </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-6-4#topico-3"></aside>
+<aside data-arckhe-rail="modulo-6-4#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Dinamica de poder.</b> O desequilibrio em que um controla, calado, o ritmo da cena — por
@@ -642,14 +644,14 @@
           regular soa morta; troca instavel, com pausas, fica viva.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-6-4#topico-4"></aside>
+<aside data-arckhe-rail="modulo-6-4#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Virada emocional.</b> A mudanca de estado que a cena produz — quem entra de um jeito sai de
           outro. Sem virada, e troca de informacao, nao drama. A cena nunca acaba onde comecou.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-6-4#topico-5"></aside>
+<aside data-arckhe-rail="modulo-6-4#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Eixo (linha de 180°).</b> A linha imaginaria entre os dois. Filme do mesmo lado: cada um guarda
@@ -665,7 +667,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 6.4 — folio iv</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -675,8 +677,8 @@
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

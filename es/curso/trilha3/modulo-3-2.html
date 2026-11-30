@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Saltar al contenido</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:3-2"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> leídas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:3-2"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> leídas</span>
 <div aria-label="Tema de lectura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Oscuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Oscuro</button>
 </div>
 <div aria-label="Fuente de lectura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — máxima legibilidad" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — máxima legibilidad" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamaño del texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Ancho de línea" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estrecho</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Ancho</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estrecho</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Ancho</button>
 </div>
 </div>
 </div>
@@ -176,10 +178,10 @@
 <span class="sep">·</span>
 <span>Módulo <b>3.2</b> / 5</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Sección 1 de 5</span>
+<span data-arckhe-section-counter="">Sección 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Mi recorrido <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Mi recorrido <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -193,7 +195,7 @@
 <h1 class="module">Construcción de escenas en <em>Freepik</em></h1>
 <p class="deck">El taller de preproducción en nodos. Aquí no se generan imágenes sueltas — se construye una
           secuencia visual controlada, donde cada plano tiene un propósito, lógica narrativa y ritmo. Guion,
-          personaje, storyboard en boceto y render cinematográfico, conectados por referencias.</p>
+          personaje, storyboard en boceto y render carckhetográfico, conectados por referencias.</p>
 <p class="read-meta">
 <span class="here">Leyendo ahora</span>
 <span>~18 min · módulo completo</span>
@@ -204,49 +206,49 @@
 <h2>Lo que vas a entender</h2>
 <ul>
 <li>Por qué Freepik Spaces es un <b>flujo de trabajo de nodos</b> — y por qué esto es preproducción real, no generación aleatoria.</li>
-<li>El flujo de cuatro pasos: <b>guion → personaje → storyboard en boceto → render cinematográfico</b>.</li>
+<li>El flujo de cuatro pasos: <b>guion → personaje → storyboard en boceto → render carckhetográfico</b>.</li>
 <li>Cómo usar <b>referencias <span class="code-inline">@</span></b> para conectar el guion, el personaje y los resultados anteriores entre los nodos.</li>
 <li>A <b>lógica de dirección</b> detrás de una secuencia de seis planos: espacio → personaje → acción → movimiento → desenlace.</li>
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Resumen del módulo" class="toc" data-inema-toc="">
+<nav aria-label="Resumen del módulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Resumen: cinco movimientos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
 <a href="#topico-1"><span class="t">Secuencia controlada, no una imagen aleatoria</span></a></li>
 <li><span class="n">2</span><a href="#topico-2"><span class="t">Guion y personaje: los dos primeros nodos</span></a><span class="leader"></span></li>
 <li><span class="n">3</span><a href="#topico-3"><span class="t">El storyboard en boceto</span></a><span class="leader"></span></li>
-<li><span class="n">4</span><a href="#topico-4"><span class="t">El render cinematográfico</span></a><span class="leader"></span></li>
+<li><span class="n">4</span><a href="#topico-4"><span class="t">El render carckhetográfico</span></a><span class="leader"></span></li>
 <li><span class="n">5</span><a href="#topico-5"><span class="t">La lógica de dirección de la secuencia</span></a><span class="leader"></span></li>
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="3-2" data-inema-topic="modulo-3-2#topico-1" data-inema-track="3" id="topico-1">
+<section data-arckhe-module="3-2" data-arckhe-topic="modulo-3-2#topico-1" data-arckhe-track="3" id="topico-1">
 <div class="section-mark">
 <span class="where">Sección 1 de 5</span><span>·</span><span>El flujo de trabajo</span>
 </div>
 <h2 class="head"><span class="num">1.</span>Secuencia controlada, no una imagen aleatoria</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m3-2-t1-p1">Qué hace esta etapa <em>no</em> es: generar imágenes
+<p class="lede dropcap" data-arckhe-block="m3-2-t1-p1">Qué hace esta etapa <em>no</em> es: generar imágenes
               aleatorias y esperar que combinen. Lo que es: construir una <strong>secuencia visual
               controlada</strong>, en la que cada plano tiene un propósito, una lógica narrativa y un ritmo emocional.<span class="sidenote-ref">1</span>
               Así es como se usa la IA en la preproducción y el desarrollo visual de verdad — no como una
               máquina de imágenes bonitas, sino como una mesa de planificación donde se piensa la película antes de
               que exista. El <a href="https://www.freepik.com/pikaso/spaces">Freepik Spaces</a> y el entorno donde esto
               ocurre, mediante un workflow basado en nodos.</p>
-<p data-inema-block="m3-2-t1-p2">Un workflow de <em>en los</em> es una cadena visual: cada caja realiza una
+<p data-arckhe-block="m3-2-t1-p2">Un workflow de <em>en los</em> es una cadena visual: cada caja realiza una
               tarea (escribir el guion, crear al personaje, esbozar el storyboard, renderizar) y pasa su
               resultado a la siguiente. En vez de un único prompt que intenta encargarse de todo, divides el trabajo en
               etapas conectadas y puedes revisar, cambiar o regenerar cada etapa sin rehacer el resto.
               Esa estructura es lo que transforma “pedir una imagen” en “dirigir una escena”.</p>
 <h3 class="sub">Los cuatro pasos del flujo</h3>
-<p data-inema-block="m3-2-t1-p3">El pipeline de la lección tiene cuatro pasos, y cada uno es un nodo (o un par de
+<p data-arckhe-block="m3-2-t1-p3">El pipeline de la lección tiene cuatro pasos, y cada uno es un nodo (o un par de
               nodos). <strong>Paso 1 — Guion:</strong> dividir la historia en planos y definir la secuencia.
               <strong>Paso 2 — Personaje:</strong> crear la identidad visual del protagonista en el generador de
               imágenes. <strong>Paso 3 — Storyboard en boceto</strong> (en el asistente): generar bocetos rudimentarios
               de composición — centrarse en el encuadre, el blocking y el ritmo, no en los detalles. <strong>Paso 4 —
-              Renderizado cinematográfico</strong> (segundo asistente): traducir los bocetos en cuadros realistas y
+              Renderizado carckhetográfico</strong> (segundo asistente): traducir los bocetos en cuadros realistas y
               coloridos, como una etapa de previsualización. Tres advertencias honestas atraviesan todo: la calidad
               depende de prompts claros y precisos; conectas los nodos con referencias <span class="code-inline">@</span>;
               y el primer resultado no sale perfecto: iterar es normal.<span class="sidenote-ref">2</span></p>
@@ -254,7 +256,7 @@
 <!-- figura 1: o grafo de nos -->
 <figure class="figure">
 <figcaption><span class="fig-n">Fig. 1</span> · El flujo de trabajo de <b>en los</b> — cada etapa entrega su resultado a la siguiente</figcaption>
-<svg aria-label="Diagrama de nodos: el guion y el personaje alimentan el nodo del storyboard en boceto, que alimenta el nodo del render cinematográfico, con referencias @ que enlazan las etapas." class="diagram" role="img" viewbox="0 0 720 196">
+<svg aria-label="Diagrama de nodos: el guion y el personaje alimentan el nodo del storyboard en boceto, que alimenta el nodo del render carckhetográfico, con referencias @ que enlazan las etapas." class="diagram" role="img" viewbox="0 0 720 196">
 <defs>
 <pattern height="6" id="hatch-3-2" patterntransform="rotate(45)" patternunits="userSpaceOnUse" width="6">
 <line class="accent-stroke" opacity="0.16" stroke-width="2.4" x1="0" x2="0" y1="0" y2="6"></line>
@@ -270,7 +272,7 @@
 <text class="ink" x="355" y="110">(boceto)</text>
 <rect class="accent-stroke" fill="url(#hatch-3-2)" height="48" rx="3" stroke-width="1.3" width="140" x="560" y="74"></rect>
 <text class="ink" x="630" y="94">render</text>
-<text class="ink" x="630" y="110">cinematográfico</text>
+<text class="ink" x="630" y="110">carckhetográfico</text>
 </g>
 <g class="accent-stroke" fill="none" stroke-width="1.6">
 <path d="M140 51 C 210 51, 220 92, 278 96"></path>
@@ -287,7 +289,7 @@
               <span class="opt">opcional</span></summary>
 <div class="inner">
 <p>Capa opcional. El instructor pone a disposición todo el Space, con todos los nodos y prompts configurados.</p>
-<p>El proyecto fuente incluye el workflow nodo por nodo utilizado para construir el storyboard cinematográfico
+<p>El proyecto fuente incluye el workflow nodo por nodo utilizado para construir el storyboard carckhetográfico
                 estructurado en Freepik — vale la pena abrirlo y explorar la conexión entre los nodos mientras lees esta lección:
                 <a href="https://www.freepik.com/pikaso/spaces/a1969068-bec9-4506-a4d7-ea1daa300519/invite?payload=eyJpdiI6IkplUEU1bmgvRlBCNXdsUXl0S0h4M3c9PSIsInZhbHVlIjoiU2F3Si84S01NM1EzWU10dW0yNDF5bjRnRDFWdmplYXBHbTNtWFlpL3p1YmdTRkx0QW1wZEpiQlo3YU0wc1pRUTE2WEsyTlJSUkQzUmh5QzcycFNFTzhTTlV5dThWbjVtMTZ2VEgrazYrQmpYTzR1K0liN0ZwWDlwQ3NkK21CblgiLCJtYWMiOiI1NjZlYTQ4MzlkZTc1ZmMzNjE0OWExNjk4YzA1MzY3MmIxOTQ0YzcwMGM2M2IxZDY5ZWM2YzY2OTNlNGVmZDkwIiwidGFnIjoiIn0%3D">Freepik Scene Building (Freepik Space)</a>.
                 La lógica sirve para cualquier escena; Space es solo el entorno donde se montó. Freepik es de pago,
@@ -296,14 +298,14 @@
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="3-2" data-inema-topic="modulo-3-2#topico-2" data-inema-track="3" id="topico-2">
+<section data-arckhe-module="3-2" data-arckhe-topic="modulo-3-2#topico-2" data-arckhe-track="3" id="topico-2">
 <div class="section-mark">
 <span class="where">Sección 2 de 5</span><span>·</span><span>Guion y personaje</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Guion y personaje: los dos primeros nodos</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-2-t2-p1">Todo comienza por el <em>guion</em>, y el guion, aquí, consiste en desglosar: tomar la historia y dividirla en planos, definiendo la secuencia. No es prosa literaria, sino una lista de planos con un propósito (SHOT 1, SHOT 2, ...). Este nodo es la columna que todos los demás van a consultar; si la secuencia está clara aquí, el storyboard y el render heredan esa claridad. Si es vaga, la vaguedad se propaga.</p>
-<p data-inema-block="m3-2-t2-p2">El segundo nudo es el <em>personaje</em>: crear la identidad visual del
+<p class="lede" data-arckhe-block="m3-2-t2-p1">Todo comienza por el <em>guion</em>, y el guion, aquí, consiste en desglosar: tomar la historia y dividirla en planos, definiendo la secuencia. No es prosa literaria, sino una lista de planos con un propósito (SHOT 1, SHOT 2, ...). Este nodo es la columna que todos los demás van a consultar; si la secuencia está clara aquí, el storyboard y el render heredan esa claridad. Si es vaga, la vaguedad se propaga.</p>
+<p data-arckhe-block="m3-2-t2-p2">El segundo nudo es el <em>personaje</em>: crear la identidad visual del
               protagonista en el generador de imágenes. Como vimos en el pipeline de preproducción, esto se hace en condiciones
               controladas — un personaje consistente, con rostro y vestuario estables, que pueda reaparecer en
               todos los planos sin deriva.<span class="sidenote-ref">3</span> Una advertencia ética que la fuente deja
@@ -311,7 +313,7 @@
 </div>
 <!-- prompt pronto: roteiro como shot list -->
 <div class="prose">
-<p data-inema-block="m3-2-t2-p3">El nodo de guion — una lista de planos clara, lista para que los
+<p data-arckhe-block="m3-2-t2-p3">El nodo de guion — una lista de planos clara, lista para que los
               nodos siguientes la consulten:</p>
 <div class="codeblock"><span class="c"># N.º 1 — guion como shot list (define la secuencia, plano por plano)</span>
 <span class="k">Historia:</span> a lone driver crosses an empty desert highway at dawn, searching.
@@ -366,30 +368,30 @@
 </div>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="3-2" data-inema-topic="modulo-3-2#topico-3" data-inema-track="3" id="topico-3">
+<section data-arckhe-module="3-2" data-arckhe-topic="modulo-3-2#topico-3" data-arckhe-track="3" id="topico-3">
 <div class="section-mark">
 <span class="where">Sección 3 de 5</span><span>·</span><span>Storyboard</span>
 </div>
 <h2 class="head"><span class="num">3.</span>El storyboard en boceto</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-2-t3-p1">El tercero no usa un <em>asistente</em> para generar
+<p class="lede" data-arckhe-block="m3-2-t3-p1">El tercero no usa un <em>asistente</em> para generar
               bocetos rudimentarios de composición: el foco está en el encuadre, el blocking y el ritmo, <strong>no
               detalle</strong>. Este es el lugar para resolver la progresión de la escena cuando todavía es barato: un boceto
               en blanco y negro, a lápiz, que muestra la silueta legible de cada plano sin perderse en microdetalles
               de acabado. El instructor pide explícitamente una estructura rígida: seis cuadros en una cuadrícula de 2x3,
-              cada uno con proporción cinematográfica horizontal (16:9, con letterbox), sin inventar planos nuevos ni
+              cada uno con proporción carckhetográfica horizontal (16:9, con letterbox), sin inventar planos nuevos ni
               cambiar el orden.<span class="sidenote-ref">4</span></p>
-<p data-inema-block="m3-2-t3-p2">La precisión del prompt importa porque, si lo dejas libre, el generador tiende a
+<p data-arckhe-block="m3-2-t3-p2">La precisión del prompt importa porque, si lo dejas libre, el generador tiende a
               crear encuadres cuadrados, más o menos seis, o a fusionar planos. Por eso las reglas son
               <em>enfáticas y priorizadas</em>: una sola imagen, cuadrícula limpia, exactamente seis paneles, contenido
               panorámico dentro de cada panel. Cuanto más explícita sea la regla de diseño, menos improvisará el generador.</p>
 </div>
 <!-- prompt pronto: storyboard em esboço (2x3) -->
 <div class="prose">
-<p data-inema-block="m3-2-t3-p3">El prompt del storyboard en boceto, con las reglas de diseño que mantienen
+<p data-arckhe-block="m3-2-t3-p3">El prompt del storyboard en boceto, con las reglas de diseño que mantienen
               la cuadrícula bajo control — listo para pegar en el asistente:</p>
 <div class="codeblock"><span class="c"># N.º 3 — storyboard en boceto (cuadrícula 2x3, boceto a lápiz, sin color)</span>
-<span class="k">Meta:</span> one single cinematic storyboard image, exactly 6 frames in a strict 2x3 grid.
+<span class="k">Meta:</span> one single carckhetic storyboard image, exactly 6 frames in a strict 2x3 grid.
 <span class="k">Diseño:</span> top row SHOT 1-2-3, bottom row SHOT 4-5-6 — no more, no less.
 <span class="k">Critical rule:</span> each panel holds a TRUE 16:9 widescreen frame (letterboxed),
 horizontal — never square, never 1:1.
@@ -397,7 +399,7 @@ horizontal — never square, never 1:1.
 imágenes separadas; NO combinar tomas; NO cambiar el orden.
 <span class="k">Fuente:</span> use the provided script exactly (SHOT 1-6); do NOT invent shots.
 <span class="k">Estilo:</span> black-and-white pencil sketch, rough storyboard lines, high contrast,
-cinematic composition, NO color.
+carckhetic composition, NO color.
 <span class="k">Personaje:</span> keep @character consistent across frames; keep it generic —
 do NOT replicate any real identifiable person.
 <span class="k">Output:</span> clear readable silhouettes, no text, no captions, no logos, no watermarks.</div>
@@ -443,37 +445,37 @@ do NOT replicate any real identifiable person.
 </details>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="3-2" data-inema-topic="modulo-3-2#topico-4" data-inema-track="3" id="topico-4">
+<section data-arckhe-module="3-2" data-arckhe-topic="modulo-3-2#topico-4" data-arckhe-track="3" id="topico-4">
 <div class="section-mark">
 <span class="where">Sección 4 de 5</span><span>·</span><span>Renderizado</span>
 </div>
-<h2 class="head"><span class="num">4.</span>El render cinematográfico</h2>
+<h2 class="head"><span class="num">4.</span>El render carckhetográfico</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-2-t4-p1">El cuarto en el — un <em>segundo</em> asistente —
+<p class="lede" data-arckhe-block="m3-2-t4-p1">El cuarto en el — un <em>segundo</em> asistente —
               traduce los bocetos en encuadres realistas, coloridos y renderizados, como una etapa de previsualización.
               Aquí el objetivo cambia: el resultado debe parecer <strong>film still de live-action auténtico</strong>
               — no es una ilustración, ni concept art, ni un render estilizado. Es el punto en que la composición aprobada en el boceto adquiere luz, color y materialidad.<span class="sidenote-ref">5</span></p>
-<p data-inema-block="m3-2-t4-p2">La clave está en la <em>referencia doble</em>: el render usa
+<p data-arckhe-block="m3-2-t4-p2">La clave está en la <em>referencia doble</em>: el render usa
               <span class="code-inline">@sketch</span> como referencia de composición y
               <span class="code-inline">@character</span> como referencia del personaje. El objetivo crítico es
               <strong>recrear el storyboard del boceto con la mayor fidelidad posible</strong> — preservando
               la composición, los ángulos de cámara y las relaciones espaciales — mientras renderiza todo con calidad
-              cinematográfica realista. Se generan exactamente seis imágenes, una por plano, cada una un encuadre
+              carckhetográfica realista. Se generan exactamente seis imágenes, una por plano, cada una un encuadre
               horizontal panorámico (~16:9), sin cuadrícula, sin hoja de contactos, sin varios paneles en una sola imagen.</p>
 </div>
-<!-- prompt pronto: render cinematográfico -->
+<!-- prompt pronto: render carckhetográfico -->
 <div class="prose">
-<p data-inema-block="m3-2-t4-p3">El prompt del render, con la referencia doble <span class="code-inline">@sketch</span>
+<p data-arckhe-block="m3-2-t4-p3">El prompt del render, con la referencia doble <span class="code-inline">@sketch</span>
               + <span class="code-inline">@character</span> — listo para el segundo asistente:</p>
-<div class="codeblock"><span class="c"># N.º 4 — render cinematográfico (del boceto a un fotograma realista)</span>
+<div class="codeblock"><span class="c"># N.º 4 — render carckhetográfico (del boceto a un fotograma realista)</span>
 <span class="k">References:</span> use @sketch as composition reference and @character as character reference.
 <span class="k">Estética:</span> must look like real live-action film stills — NOT illustration, NOT concept
 art, NOT stylized rendering.
 <span class="k">Critical goal:</span> recreate the storyboard from @sketch as accurately as possible —
-preserve composition, camera angles and spatial relationships — in realistic cinematic quality.
+preserve composition, camera angles and spatial relationships — in realistic carckhetic quality.
 <span class="k">Estructura:</span> generate exactly 6 images, one image = one shot. Do NOT combine
 into a grid, a contact sheet, or multiple panels in one image; do NOT exceed 6 images.
-<span class="k">Format (strict):</span> all widescreen cinematic frames — horizontal composition,
+<span class="k">Format (strict):</span> all widescreen carckhetic frames — horizontal composition,
 aspect ratio ~16:9.
 <span class="k">Consistency:</span> same @character identity across all 6; keep it generic.</div>
 </div>
@@ -505,35 +507,35 @@ aspect ratio ~16:9.
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m3-2-t4-p4">Conviene repetir la advertencia de la fuente, porque es lo que separa las expectativas de
+<p data-arckhe-block="m3-2-t4-p4">Conviene repetir la advertencia de la fuente, porque es lo que separa las expectativas de
               la frustración: el primer resultado <em>no</em> sale perfecto. El asistente puede equivocarse en la composición,
               cambiar un detalle del personaje o ignorar una regla de composición. <strong>Iterar es parte del oficio</strong>
               — vuelve a generar, ajusta la referencia y guarda los encuadres que realmente coincidan con el boceto.</p>
 </div>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="3-2" data-inema-topic="modulo-3-2#topico-5" data-inema-track="3" id="topico-5">
+<section data-arckhe-module="3-2" data-arckhe-topic="modulo-3-2#topico-5" data-arckhe-track="3" id="topico-5">
 <div class="section-mark">
 <span class="where">Sección 5 de 5</span><span>·</span><span>La dirección</span>
 </div>
 <h2 class="head"><span class="num">5.</span>La lógica de dirección de la secuencia</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m3-2-t5-p1">Por qué <em>está</em> ¿funciona una secuencia de seis planos?
+<p class="lede" data-arckhe-block="m3-2-t5-p1">Por qué <em>está</em> ¿funciona una secuencia de seis planos?
               Porque cada plano tiene un trabajo dramático y el orden de ellos forma un arco. <strong>Plano 1
               (general):</strong> establece espacio, aislamiento, escala. <strong>Plano 2 (personaje):</strong> cambia
               a la emoción humana, crea conexión. <strong>Plano 3 (primer plano de la acción):</strong> genera tensión con el gesto.
               <strong>Plano 4 (dentro del auto):</strong> cambia la perspectiva, construye inmersión. <strong>Plano 5
               (movimiento):</strong> la acción se convierte en movimiento, la energía aumenta. <strong>Plano 6 (general de nuevo):</strong>
               vuelve a la escala, crea cierre y continuación.</p>
-<p data-inema-block="m3-2-t5-p2">El arco narrativo, en una línea, es: <strong>espacio → personaje
+<p data-arckhe-block="m3-2-t5-p2">El arco narrativo, en una línea, es: <strong>espacio → personaje
               → acción → movimiento → desenlace.</strong> Tres principios sustentan la secuencia: cada
               plano tiene un propósito definido; la variación de la escala del plano crea ritmo; la composición guía la
               atención. Juntos, hacen que la escena exprese — en el ejemplo — soledad, determinación y
               movimiento hacia adelante. Observa que el <em>plano amplio de vuelta</em> al final no es una repetición: es lo que
               cierra el ciclo y, al mismo tiempo, deja la puerta abierta a la siguiente escena.</p>
 <h3 class="sub">Lo que tienes al final — y adónde vas</h3>
-<p data-inema-block="m3-2-t5-p3">Al final del flujo tienes un guion en planos, un personaje
-              coherente, un storyboard en boceto y seis cuadros cinematográficos renderizados — un
+<p data-arckhe-block="m3-2-t5-p3">Al final del flujo tienes un guion en planos, un personaje
+              coherente, un storyboard en boceto y seis cuadros carckhetográficos renderizados — un
               <strong>paquete de previsualización</strong> de la escena. Estos cuadros no son el destino: son la
               materia prima de la próxima lección. En el Módulo 3.3, cobran movimiento en Seedance. Resume el módulo en
               una frase: <em>en Freepik no generas imágenes: construyes una secuencia, plano a plano,
@@ -603,28 +605,28 @@ aspect ratio ~16:9.
 <section aria-label="Mi recorrido — progreso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Mi recorrido</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir cuaderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir cuaderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">En este módulo</div>
-<div class="v" data-inema-meter="modulo:3-2">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secciones leídas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:3-2">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secciones leídas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">En la ruta 3</div>
-<div class="v" data-inema-meter="trilha:3">
-<span data-inema-meter-frac=""><strong>0</strong> de 24</span> <span class="nm">temas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:3">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 24</span> <span class="nm">temas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">En el curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">recorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">recorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -641,7 +643,7 @@ aspect ratio ~16:9.
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margen: notas del autor, definiciones y tu panel de aprendizaje" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-3-2#topico-1"></aside>
+<aside data-arckhe-rail="modulo-3-2#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Flujo de trabajo de nodos.</b> Una cadena visual de cajas, cada una con una tarea, que pasa el resultado
@@ -649,12 +651,12 @@ aspect ratio ~16:9.
         </aside>
 <aside class="sidenote" data-kind="fonte">
 <div class="tag">Fuente</div>
-          Lección 7 del bloque AI Cinema Workflow — “Freepik Scene Building”. El Space completo (nodos,
+          Lección 7 del bloque AI Carckhe Workflow — “Freepik Scene Building”. El Space completo (nodos,
           prompts, workflow) está enlazado en el bloque “Para profundizar” de esta sección.
           <div class="src-line">freepik.com · pikaso/spaces</div>
 </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-3-2#topico-2"></aside>
+<aside data-arckhe-rail="modulo-3-2#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Guion como lista de planos.</b> No es prosa, sino la historia dividida en planos numerados (SHOT 1–6).
@@ -665,7 +667,7 @@ aspect ratio ~16:9.
           Mantén al personaje <i>genérico</i> — no reproduzcas a una persona real identificable. La consistencia viene de una referencia limpia, reutilizada plano a plano.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-3-2#topico-3"></aside>
+<aside data-arckhe-rail="modulo-3-2#topico-3"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Letterbox.</b> Los márgenes horizontales que enmarcan un cuadro 16:9 dentro de un panel. Es lo que hace que el
@@ -677,7 +679,7 @@ aspect ratio ~16:9.
           composición, que es lo que debe estar bien antes del render.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-3-2#topico-4"></aside>
+<aside data-arckhe-rail="modulo-3-2#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Referencia doble.</b> En el render, <span class="code-inline">@sketch</span> entrega la composición y
@@ -689,7 +691,7 @@ aspect ratio ~16:9.
           El render debe parecer <i>live-action</i>, no ilustración ni concept art. Es una previsualización: composición aprobada en el boceto, ahora con luz, color y materialidad.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-3-2#topico-5"></aside>
+<aside data-arckhe-rail="modulo-3-2#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definición</div>
 <b>Arco de la secuencia.</b> Espacio → personaje → acción → movimiento → desenlace. Cada
@@ -705,7 +707,7 @@ plano tiene un propósito; variar la escala crea ritmo; volver al plano amplio c
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Cuaderno del estudiante</span>
+<span>ARCKHé AI · Cuaderno del estudiante</span>
 <span class="pg">Módulo 3.2 — folio x</span>
 <span>Compuesto en Spectral &amp; Source Serif 4</span>
 </footer>
@@ -715,8 +717,8 @@ plano tiene un propósito; variar la escala crea ritmo; volver al plano amplio c
        =================================================================== -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>

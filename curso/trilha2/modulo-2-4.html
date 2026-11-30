@@ -2,14 +2,16 @@
 
 <html data-theme="papel" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- ===================================================================
-       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>, ANTES das fontes
-          e do learn.css. Le inema.prefs (global, cross-curso) e aplica
+       1) ANTI-FOUC — script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES das fontes
+          e do learn.css. Le arckhe.prefs (global, cross-curso) e aplica
           data-theme + color-scheme + --measure/--leading/--fontscale +
           data-font/--font-disp/--font-body ANTES do primeiro paint.
-          try/catch total => default papel no erro (preserva a marca INEMA).
+          try/catch total => default papel no erro (preserva a marca ARCKHé AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
 <script>
@@ -20,7 +22,7 @@
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -76,24 +78,24 @@
   })();
   </script>
 <!-- 2) Identidade do curso + manifesto (courseId estavel + estrutura completa) -->
-<meta content="ai-filmaking-p1" name="inema-course"/>
-<script data-inema-manifest="" type="application/json">
+<meta content="ai-filmaking-p1" name="arckhe-course"/>
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "ai-filmaking-p1",
     "tracks": [
       { "n": "1", "title": "Fundamentos (Luz)", "modules": [
         { "id": "1-1", "title": "O Framework do Diretor", "topics": 4, "href": "curso/trilha1/modulo-1-1.html" },
-        { "id": "1-2", "title": "Controle Espacial Cinematografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
+        { "id": "1-2", "title": "Controle Espacial Carckhetografico", "topics": 5, "href": "curso/trilha1/modulo-1-2.html" },
         { "id": "1-3", "title": "Do Roteiro a Cena", "topics": 5, "href": "curso/trilha1/modulo-1-3.html" },
         { "id": "1-4", "title": "Do Quadro ao Movimento", "topics": 5, "href": "curso/trilha1/modulo-1-4.html" }
       ] },
-      { "n": "2", "title": "Fundamentos Cinematograficos", "modules": [
+      { "n": "2", "title": "Fundamentos Carckhetograficos", "modules": [
         { "id": "2-1", "title": "Pensamento Visual", "topics": 4, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "title": "Composicao para Cinema", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
+        { "id": "2-2", "title": "Composicao para Carckhe", "topics": 5, "href": "curso/trilha2/modulo-2-2.html" },
         { "id": "2-3", "title": "Luz e Atmosfera", "topics": 5, "href": "curso/trilha2/modulo-2-3.html" },
         { "id": "2-4", "title": "Profundidade e Estrutura Espacial", "topics": 5, "href": "curso/trilha2/modulo-2-4.html" }
       ] },
-      { "n": "3", "title": "Workflow de Cinema com IA", "modules": [
+      { "n": "3", "title": "Workflow de Carckhe com IA", "modules": [
         { "id": "3-1", "title": "Pipeline de Ferramentas de IA", "topics": 4, "href": "curso/trilha3/modulo-3-1.html" },
         { "id": "3-2", "title": "Construcao de Cena no Freepik", "topics": 5, "href": "curso/trilha3/modulo-3-2.html" },
         { "id": "3-3", "title": "Geracao de Movimento no Seedance", "topics": 5, "href": "curso/trilha3/modulo-3-3.html" },
@@ -101,15 +103,15 @@
         { "id": "3-5", "title": "Integracao Luma e Runway", "topics": 5, "href": "curso/trilha3/modulo-3-5.html" }
       ] },
       { "n": "4", "title": "Linguagem de Camera", "modules": [
-        { "id": "4-1", "title": "Cinematografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
+        { "id": "4-1", "title": "Carckhetografia", "topics": 4, "href": "curso/trilha4/modulo-4-1.html" },
         { "id": "4-2", "title": "Movimento de Camera", "topics": 5, "href": "curso/trilha4/modulo-4-2.html" },
         { "id": "4-3", "title": "Planos e Enquadramento", "topics": 5, "href": "curso/trilha4/modulo-4-3.html" },
-        { "id": "4-4", "title": "Video Cinematografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
+        { "id": "4-4", "title": "Video Carckhetografico no Seedance 2", "topics": 5, "href": "curso/trilha4/modulo-4-4.html" }
       ] },
       { "n": "5", "title": "VFX e Acao", "modules": [
         { "id": "5-1", "title": "Efeitos Visuais", "topics": 4, "href": "curso/trilha5/modulo-5-1.html" },
         { "id": "5-2", "title": "Camera Lenta", "topics": 5, "href": "curso/trilha5/modulo-5-2.html" },
-        { "id": "5-3", "title": "Sistemas de Particulas no Cinema", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
+        { "id": "5-3", "title": "Sistemas de Particulas no Carckhe", "topics": 5, "href": "curso/trilha5/modulo-5-3.html" },
         { "id": "5-4", "title": "Cenas de Acao", "topics": 5, "href": "curso/trilha5/modulo-5-4.html" }
       ] },
       { "n": "6", "title": "Personagem e Atuacao", "modules": [
@@ -118,11 +120,11 @@
         { "id": "6-3", "title": "Close-ups e Planos Emocionais", "topics": 5, "href": "curso/trilha6/modulo-6-3.html" },
         { "id": "6-4", "title": "Estrutura de Cena de Dialogo", "topics": 5, "href": "curso/trilha6/modulo-6-4.html" }
       ] },
-      { "n": "7", "title": "Historia e Estrutura Cinematografica", "modules": [
+      { "n": "7", "title": "Historia e Estrutura Carckhetografica", "modules": [
         { "id": "7-1", "title": "Narrativa Visual", "topics": 4, "href": "curso/trilha7/modulo-7-1.html" },
         { "id": "7-2", "title": "Proposito da Cena", "topics": 5, "href": "curso/trilha7/modulo-7-2.html" },
-        { "id": "7-3", "title": "Construindo Sequencias Cinematograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
-        { "id": "7-4", "title": "A Arte da Sequencia Cinematografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
+        { "id": "7-3", "title": "Construindo Sequencias Carckhetograficas", "topics": 5, "href": "curso/trilha7/modulo-7-3.html" },
+        { "id": "7-4", "title": "A Arte da Sequencia Carckhetografica", "topics": 5, "href": "curso/trilha7/modulo-7-4.html" }
       ] }
     ]
   }
@@ -134,35 +136,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
 <!-- 4) Folha de estilos da camada de aprendizagem v3 (caminho RELATIVO) -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/ai-filmaking-p1/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/ai-filmaking-p1/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- SKIP LINK (primeiro focavel) -->
 <a class="skip" href="#reading">Pular para o conteudo</a>
 <!-- ===================== READER BAR — controles minimos ===================== -->
 <div class="reader-bar">
 <div class="reader-inner">
-<a class="wordmark" href="../../index.html">INEMA<span class="dot">.</span><span class="club">CLUB</span></a>
-<div class="reader-controls" data-inema-appearance="">
-<span class="rc-read"><span data-inema-meter="modulo:2-4"><span data-inema-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
+<a class="wordmark" href="../../index.html">ARCKHé AI<span class="dot">.</span><span class="club">CLUB</span></a>
+<div class="reader-controls" data-arckhe-appearance="">
+<span class="rc-read"><span data-arckhe-meter="modulo:2-4"><span data-arckhe-meter-frac=""><strong>0</strong> de 5</span></span> lidas</span>
 <div aria-label="Tema de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-theme="papel" type="button">Papel</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="sepia" type="button">Sepia</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-theme="escuro" type="button">Escuro</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-theme="papel" type="button">Papel</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="sepia" type="button">Sepia</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-theme="escuro" type="button">Escuro</button>
 </div>
 <div aria-label="Fonte de leitura" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-font="serif" type="button">Serif</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="sans" type="button">Sans</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-font="serif" type="button">Serif</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="sans" type="button">Sans</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade maxima" type="button">Aa↹</button>
 </div>
 <div aria-label="Tamanho do texto" class="rc-group" role="group">
-<button aria-pressed="true" class="rc-btn" data-inema-set-fontscale="100" type="button">A</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="112" type="button">A+</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-fontscale="125" type="button">A++</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-fontscale="100" type="button">A</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="112" type="button">A+</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-fontscale="125" type="button">A++</button>
 </div>
 <div aria-label="Largura da linha" class="rc-group" role="group">
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="62" type="button">Estreito</button>
-<button aria-pressed="true" class="rc-btn" data-inema-set-linewidth="66" type="button">Medio</button>
-<button aria-pressed="false" class="rc-btn" data-inema-set-linewidth="70" type="button">Largo</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="62" type="button">Estreito</button>
+<button aria-pressed="true" class="rc-btn" data-arckhe-set-linewidth="66" type="button">Medio</button>
+<button aria-pressed="false" class="rc-btn" data-arckhe-set-linewidth="70" type="button">Largo</button>
 </div>
 </div>
 </div>
@@ -172,14 +174,14 @@
 <nav aria-label="Onde voce esta" class="wayfind">
 <span><a href="../../index.html" style="text-decoration:none">AI Filmmaking</a></span>
 <span class="sep">·</span>
-<span>Trilha <b>2</b> Fundamentos Cinematograficos</span>
+<span>Trilha <b>2</b> Fundamentos Carckhetograficos</span>
 <span class="sep">·</span>
 <span>Modulo <b>2.4</b> / 4</span>
 <span class="sep">·</span>
-<span data-inema-section-counter="">Secao 1 de 5</span>
+<span data-arckhe-section-counter="">Secao 1 de 5</span>
 <span class="sep">·</span>
-<button data-inema-journey-open="" type="button">
-        Minha jornada <span class="inema-journey-badge" data-count="0" data-inema-journey-badge="">0</span>
+<button data-arckhe-journey-open="" type="button">
+        Minha jornada <span class="arckhe-journey-badge" data-count="0" data-arckhe-journey-badge="">0</span>
 </button>
 </nav>
 </header>
@@ -189,7 +191,7 @@
 <!-- ============================= COLUNA DE LEITURA ============================= -->
 <article class="reading" id="reading">
 <!-- abertura do modulo -->
-<p class="kicker">Modulo 2.4 · Trilha 2 · Fundamentos Cinematograficos</p>
+<p class="kicker">Modulo 2.4 · Trilha 2 · Fundamentos Carckhetograficos</p>
 <h1 class="module">Profundidade e Estrutura <em>Espacial</em></h1>
 <p class="deck">Profundidade e a ilusao de tres dimensoes — e ela se constroi organizando o quadro em
           camadas: primeiro plano onde o espectador esta, meio onde vive o sujeito, fundo onde mora o contexto. Sem
@@ -214,7 +216,7 @@
 </ul>
 </section>
 <!-- SUMARIO -->
-<nav aria-label="Sumario do modulo" class="toc" data-inema-toc="">
+<nav aria-label="Sumario do modulo" class="toc" data-arckhe-toc="">
 <p class="toc-head">Sumario — cinco movimentos</p>
 <ol>
 <li class="current"><span class="dot-now"></span><span class="n">1</span>
@@ -226,13 +228,13 @@
 </ol>
 </nav>
 <!-- ============================= SECAO 1 ============================= -->
-<section data-inema-module="2-4" data-inema-topic="modulo-2-4#topico-1" data-inema-track="2" id="topico-1">
+<section data-arckhe-module="2-4" data-arckhe-topic="modulo-2-4#topico-1" data-arckhe-track="2" id="topico-1">
 <div class="section-mark">
 <span class="where">Secao 1 de 5</span><span>·</span><span>Tres camadas</span>
 </div>
 <h2 class="head"><span class="num">1.</span>A regra das tres camadas</h2>
 <div class="prose">
-<p class="lede dropcap" data-inema-block="m2-4-t1-p1">A tela e plana. O mundo nao e. Toda a arte deste
+<p class="lede dropcap" data-arckhe-block="m2-4-t1-p1">A tela e plana. O mundo nao e. Toda a arte deste
               modulo esta em criar, numa superficie bidimensional, a <strong>ilusao de espaco tridimensional</strong>
               — e essa ilusao tem uma regra de ouro tao simples que cabe numa linha: todo quadro precisa de
               <em>primeiro plano</em>, <em>meio</em> e <em>fundo</em>. Sao tres camadas com papeis distintos. O
@@ -240,7 +242,7 @@
               camera, a moldura por onde olhamos. O meio e onde o sujeito vive — o centro da acao. O fundo e
               onde mora o contexto — o mundo que explica a cena. Falte uma dessas camadas, e a imagem perde a
               terceira dimensao.</p>
-<p data-inema-block="m2-4-t1-p2">Por que isso funciona? Porque o cerebro reconstroi profundidade pelas
+<p data-arckhe-block="m2-4-t1-p2">Por que isso funciona? Porque o cerebro reconstroi profundidade pelas
               <em>relacoes entre objetos a distancias diferentes</em>. Quando ha algo perto, algo no meio e algo
               longe, o olho compara seus tamanhos, suas posicoes, suas sobreposicoes — e deduz espaco. Um
               quadro com tudo na mesma distancia nao da ao cerebro nada para comparar, e ele le a cena como
@@ -248,7 +250,7 @@
               nao falta resolucao, falta <strong>profundidade</strong>. A regra das tres camadas e o antidoto mais
               direto, e tambem o mais barato — basta colocar algo no primeiro plano.</p>
 <h3 class="sub">O primeiro plano e o que mais falta</h3>
-<p data-inema-block="m2-4-t1-p3">Na pratica, a maioria das imagens fracas tem meio e fundo, mas
+<p data-arckhe-block="m2-4-t1-p3">Na pratica, a maioria das imagens fracas tem meio e fundo, mas
               <em>esquece</em> o primeiro plano. O resultado e um sujeito sobre um cenario, sem nada entre ele e a
               camera — e e justamente esse vazio na frente que achata. Adicionar uma camada de primeiro plano
               — galhos fora de foco, a beira de uma mesa, a silhueta de um ombro, uma moldura de porta —
@@ -321,13 +323,13 @@
 </details>
 </section>
 <!-- ============================= SECAO 2 ============================= -->
-<section data-inema-module="2-4" data-inema-topic="modulo-2-4#topico-2" data-inema-track="2" id="topico-2">
+<section data-arckhe-module="2-4" data-arckhe-topic="modulo-2-4#topico-2" data-arckhe-track="2" id="topico-2">
 <div class="section-mark">
 <span class="where">Secao 2 de 5</span><span>·</span><span>Separacao</span>
 </div>
 <h2 class="head"><span class="num">2.</span>Separacao e profundidade de campo</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-4-t2-p1">Ter tres camadas nao basta — elas precisam estar
+<p class="lede" data-arckhe-block="m2-4-t2-p1">Ter tres camadas nao basta — elas precisam estar
               <strong>visualmente separadas</strong>. Se primeiro plano, meio e fundo tem a mesma cor, o mesmo brilho
               e a mesma nitidez, eles se fundem numa mancha so e a profundidade some, mesmo que os objetos estejam a
               distancias diferentes. A aula nomeia tres ferramentas de separacao: <em>foco</em>, <em>luz</em> e
@@ -335,14 +337,14 @@
               a outra escura, ou uma quente e a outra fria. Cada diferenca empurra uma camada para frente e a outra
               para tras. Separacao e o que faz as tres camadas <em>lerem</em> como tres distancias.</p>
 <h3 class="sub">A luz que separa: contraluz e contraste</h3>
-<p data-inema-block="m2-4-t2-p2">A luz e a ferramenta de separacao mais cinematografica — e aqui o
+<p data-arckhe-block="m2-4-t2-p2">A luz e a ferramenta de separacao mais carckhetografica — e aqui o
               Modulo 2.3 se conecta diretamente a este. Um <em>contraluz</em> (backlight) que recorta o contorno do
               sujeito o destaca do fundo: aquele fio de rim light cria uma fronteira luminosa entre a camada do meio e
               a do fundo. Da mesma forma, um sujeito claro sobre um fundo escuro — ou o inverso — usa o
               <em>contraste</em> para separar planos. A bruma da Licao 5 tambem reaparece: ela clareia
               progressivamente as camadas mais distantes, separando-as por densidade. Luz nao so revela; ela
               <strong>organiza o espaco em camadas</strong>.<span class="sidenote-ref">3</span></p>
-<p data-inema-block="m2-4-t2-p3">A ferramenta mais poderosa de separacao, porem, e a <strong>profundidade
+<p data-arckhe-block="m2-4-t2-p3">A ferramenta mais poderosa de separacao, porem, e a <strong>profundidade
               de campo</strong>: o controle sobre o que esta nitido. Com profundidade de campo rasa (shallow depth of
               field), apenas uma faixa estreita do espaco fica em foco — o sujeito no meio fica cristalino,
               enquanto primeiro plano e fundo derretem num desfoque suave. Isso faz duas coisas ao mesmo tempo:
@@ -374,7 +376,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m2-4-t2-p4">No prompt, voce nomeia as tres camadas <em>e</em> a separacao entre
+<p data-arckhe-block="m2-4-t2-p4">No prompt, voce nomeia as tres camadas <em>e</em> a separacao entre
               elas — e o gerador responde bem a isso. O exemplo abaixo e uma <em>receita de profundidade</em>:
               primeiro plano, meio e fundo declarados, separados por foco, luz e cor. Repare como cada camada recebe
               um papel e uma diferenca explicita.</p>
@@ -388,13 +390,13 @@
 </div>
 </section>
 <!-- ============================= SECAO 3 ============================= -->
-<section data-inema-module="2-4" data-inema-topic="modulo-2-4#topico-3" data-inema-track="2" id="topico-3">
+<section data-arckhe-module="2-4" data-arckhe-topic="modulo-2-4#topico-3" data-arckhe-track="2" id="topico-3">
 <div class="section-mark">
 <span class="where">Secao 3 de 5</span><span>·</span><span>Atmosfera e lente</span>
 </div>
 <h2 class="head"><span class="num">3.</span>Atmosfera e escolha de lente</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-4-t3-p1">Duas ferramentas controlam a <em>escala</em> do espaco: a
+<p class="lede" data-arckhe-block="m2-4-t3-p1">Duas ferramentas controlam a <em>escala</em> do espaco: a
               atmosfera e a lente. A <strong>atmosfera</strong> — bruma, neblina, fumaca, ate neve —
               empurra elementos para a distancia. Ela funciona porque imita o que o ar realmente faz: quanto mais
               longe um objeto, mais ar existe entre ele e o olho, e esse ar o deixa progressivamente mais claro, mais
@@ -403,14 +405,14 @@
               montanha esmaecida pela bruma parece a quilometros. Voce controla a profundidade percebida apenas
               dosando a atmosfera entre as camadas.<span class="sidenote-ref">4</span></p>
 <h3 class="sub">A lente decide se o espaco se abre ou se comprime</h3>
-<p data-inema-block="m2-4-t3-p2">A escolha de <strong>lente</strong> muda a distancia percebida de forma
+<p data-arckhe-block="m2-4-t3-p2">A escolha de <strong>lente</strong> muda a distancia percebida de forma
               dramatica. Uma lente <em>ampla</em> (grande-angular) <strong>expande o espaco</strong>: ela exagera a
               distancia entre as camadas, faz o primeiro plano saltar e o fundo recuar, e da aquela sensacao de
               vastidao, de mundo grande em torno de um sujeito pequeno. Uma lente <em>teleobjetiva</em>, ao contrario,
               <strong>comprime o espaco</strong>: ela achata as camadas umas contra as outras, fazendo o fundo
               parecer colado nas costas do sujeito — util para isolar, para criar densidade, para a sensacao de
               que nao ha para onde fugir. Mesma cena, lentes diferentes, espacos emocionalmente opostos.</p>
-<p data-inema-block="m2-4-t3-p3">A ligacao entre lente e emocao e direta, e a aula a explicita: a lente
+<p data-arckhe-block="m2-4-t3-p3">A ligacao entre lente e emocao e direta, e a aula a explicita: a lente
               ampla <em>exagera</em> a separacao — fisica e emocional — enquanto a tele a <em>colapsa</em>.
               Quer mostrar um personagem isolado, perdido na imensidao? Grande-angular, primeiro plano forte, fundo
               distante. Quer dois personagens presos numa tensao sufocante, sem escapatoria? Teleobjetiva, planos
@@ -474,13 +476,13 @@
 </details>
 </section>
 <!-- ============================= SECAO 4 ============================= -->
-<section data-inema-module="2-4" data-inema-topic="modulo-2-4#topico-4" data-inema-track="2" id="topico-4">
+<section data-arckhe-module="2-4" data-arckhe-topic="modulo-2-4#topico-4" data-arckhe-track="2" id="topico-4">
 <div class="section-mark">
 <span class="where">Secao 4 de 5</span><span>·</span><span>Movimento</span>
 </div>
 <h2 class="head"><span class="num">4.</span>Movimento, parallax e escala</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-4-t4-p1">Ate agora, construimos profundidade num quadro parado.
+<p class="lede" data-arckhe-block="m2-4-t4-p1">Ate agora, construimos profundidade num quadro parado.
               Quando a camera se move, surge a pista mais poderosa de todas: o <strong>parallax</strong>. A regra e
               simples e o olho a conhece desde sempre — quando voce se desloca, as <em>camadas se movem em
               velocidades diferentes</em>. O que esta perto cruza o quadro depressa; o que esta longe quase nao se
@@ -489,7 +491,7 @@
               e sem erro, como <em>profundidade real</em>. Por isso um simples movimento de camera — um dolly,
               um tracking lateral — faz uma cena ganhar tridimensionalidade que nenhuma imagem parada
               alcanca.<span class="sidenote-ref">5</span></p>
-<p data-inema-block="m2-4-t4-p2">O parallax e a razao pela qual a aula insiste que <em>movimento revela
+<p data-arckhe-block="m2-4-t4-p2">O parallax e a razao pela qual a aula insiste que <em>movimento revela
               profundidade</em>. Um dolly-in atravessando um primeiro plano (passar a camera por tras de uma coluna,
               por entre folhagens) ativa o parallax de forma explicita: a camada da frente varre o quadro enquanto o
               fundo permanece, e o espaco se torna inegavel. Esse e tambem o motivo de o primeiro plano (a Secao 1)
@@ -497,7 +499,7 @@
               multiplica a profundidade. Camera em movimento sem nada no primeiro plano desperdica a pista mais forte
               que voce tem.</p>
 <h3 class="sub">Movimento tambem separa personagens — fisica e emocionalmente</h3>
-<p data-inema-block="m2-4-t4-p3">Ha uma camada extra na ideia de movimento que a aula faz questao de
+<p data-arckhe-block="m2-4-t4-p3">Ha uma camada extra na ideia de movimento que a aula faz questao de
               marcar: o deslocamento <strong>separa personagens</strong>, e nao so no espaco. Quando a camera se move
               e revela que dois personagens estao em camadas diferentes — um perto, um longe —, ela conta
               a relacao entre eles sem uma palavra. A distancia que se abre ou se fecha pelo movimento <em>e</em> a
@@ -532,7 +534,7 @@
 </svg>
 </figure>
 <div class="prose">
-<p data-inema-block="m2-4-t4-p4">No prompt de video, voce pede o parallax descrevendo um movimento de
+<p data-arckhe-block="m2-4-t4-p4">No prompt de video, voce pede o parallax descrevendo um movimento de
               camera <em>atraves</em> de camadas. O exemplo abaixo e uma <em>receita de parallax</em>: um movimento
               lateral com primeiro plano forte, que faz o espaco se revelar. Note que e o primeiro plano + o
               movimento que produzem o efeito — nenhum dos dois sozinho.</p>
@@ -546,13 +548,13 @@
 </div>
 </section>
 <!-- ============================= SECAO 5 ============================= -->
-<section data-inema-module="2-4" data-inema-topic="modulo-2-4#topico-5" data-inema-track="2" id="topico-5">
+<section data-arckhe-module="2-4" data-arckhe-topic="modulo-2-4#topico-5" data-arckhe-track="2" id="topico-5">
 <div class="section-mark">
 <span class="where">Secao 5 de 5</span><span>·</span><span>Emocao e sistema</span>
 </div>
 <h2 class="head"><span class="num">5.</span>Profundidade e emocao: tudo como sistema</h2>
 <div class="prose">
-<p class="lede" data-inema-block="m2-4-t5-p1">Chegamos ao coracao do modulo, e ele e uma so frase:
+<p class="lede" data-arckhe-block="m2-4-t5-p1">Chegamos ao coracao do modulo, e ele e uma so frase:
               <strong>profundidade nao e so visual — e emocional</strong>. As camadas que voce construiu nao
               servem apenas para a imagem parecer tridimensional; elas <em>significam</em>. Distancia curta entre a
               camera e o sujeito cria <em>intimidade</em>. Distancia longa cria <em>isolamento</em>. O
@@ -560,7 +562,7 @@
               fixa significa tensao, espera. Profundidade e, no fundo, um vocabulario de <em>distancia
               emocional</em>: onde voce coloca alguem no eixo perto–longe diz o que aquela pessoa sente, ou o
               que voce sente por ela.<span class="sidenote-ref">6</span></p>
-<p data-inema-block="m2-4-t5-p2">A consequencia pratica e poderosa: ao posicionar personagens em
+<p data-arckhe-block="m2-4-t5-p2">A consequencia pratica e poderosa: ao posicionar personagens em
               <em>camadas diferentes</em>, voce conta a relacao entre eles <strong>sem dialogo</strong>. Um
               personagem no primeiro plano, grande e dominante, e outro pequeno e desfocado ao fundo — isso e
               poder, vigilancia, ameaca, dependendo do contexto. Dois personagens lado a lado na mesma camada —
@@ -569,15 +571,15 @@
               o drama. E exatamente isso que a tarefa do modulo pede — tres cenas, dois personagens em camadas
               diferentes, emocao apenas pela posicao e pelo olhar, sem dialogo e sem acao.</p>
 <h3 class="sub">Tudo trabalha como um sistema</h3>
-<p data-inema-block="m2-4-t5-p3">A aula fecha o Bloco 2 com a sintese que costura os quatro modulos: um
-              plano verdadeiramente cinematografico nao e composicao <em>ou</em> luz <em>ou</em> profundidade —
+<p data-arckhe-block="m2-4-t5-p3">A aula fecha o Bloco 2 com a sintese que costura os quatro modulos: um
+              plano verdadeiramente carckhetografico nao e composicao <em>ou</em> luz <em>ou</em> profundidade —
               e <strong>tudo ao mesmo tempo, funcionando como um sistema</strong>. Composicao decide onde o olho vai;
               luz decide o que se revela e o que se esconde; lente e profundidade decidem como o espaco se organiza em
               camadas; movimento e posicionamento de personagem decidem a relacao e a emocao. Nenhum desses elementos
               salva sozinho uma cena fraca, e nenhum, isolado, faz a cena. E a <em>combinacao deliberada</em> —
               cada peca escolhida para reforcar as outras — que produz aquela densidade que reconhecemos como
-              cinema.</p>
-<p data-inema-block="m2-4-t5-p4">E esse o salto que encerra a Trilha 2: voce sai de <em>criar imagens</em>
+              carckhe.</p>
+<p data-arckhe-block="m2-4-t5-p4">E esse o salto que encerra a Trilha 2: voce sai de <em>criar imagens</em>
               para <em>dirigir cenas</em> — moldando o espaco, controlando a atencao, contando historia atraves
               da profundidade. Os quatro fundamentos — pensamento visual, composicao, luz e profundidade —
               agora formam um unico vocabulario com que voce le e constroi qualquer quadro. As proximas trilhas
@@ -588,8 +590,8 @@
 </div>
 <!-- figura 5: profundidade como emocao + sistema -->
 <figure class="figure">
-<figcaption><span class="fig-n">Fig. 5</span> · <b>Distancia e emocao</b> — e o plano cinematografico e a soma de todos os fundamentos</figcaption>
-<svg aria-label="Diagrama em duas partes: a esquerda um eixo perto-longe associando intimidade ao perto e isolamento ao longe, com dois personagens em camadas; a direita quatro engrenagens rotuladas composicao, luz, profundidade e movimento convergindo num plano cinematografico." class="diagram" role="img" viewbox="0 0 720 220">
+<figcaption><span class="fig-n">Fig. 5</span> · <b>Distancia e emocao</b> — e o plano carckhetografico e a soma de todos os fundamentos</figcaption>
+<svg aria-label="Diagrama em duas partes: a esquerda um eixo perto-longe associando intimidade ao perto e isolamento ao longe, com dois personagens em camadas; a direita quatro engrenagens rotuladas composicao, luz, profundidade e movimento convergindo num plano carckhetografico." class="diagram" role="img" viewbox="0 0 720 220">
 <!-- esquerda: eixo emocional -->
 <text class="faint" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="1.1" text-anchor="middle" x="180" y="28">DISTANCIA = EMOCAO</text>
 <line class="rule-stroke" stroke-width="1.2" x1="60" x2="320" y1="150" y2="150"></line>
@@ -670,28 +672,28 @@
 <section aria-label="Minha jornada — progresso consolidado" class="journey">
 <div class="journey-top">
 <h2><span class="ico">❧</span> Minha jornada</h2>
-<button class="journey-cta" data-inema-journey-open="" type="button">Abrir caderno →</button>
+<button class="journey-cta" data-arckhe-journey-open="" type="button">Abrir caderno →</button>
 </div>
 <div class="journey-body">
 <div class="jstat">
 <div class="k">Neste modulo</div>
-<div class="v" data-inema-meter="modulo:2-4">
-<span data-inema-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="modulo:2-4">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 5</span> <span class="nm">secoes lidas</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">Na trilha 2</div>
-<div class="v" data-inema-meter="trilha:2">
-<span data-inema-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="trilha:2">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 19</span> <span class="nm">topicos</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 <div class="jstat">
 <div class="k">No curso</div>
-<div class="v" data-inema-meter="curso">
-<span data-inema-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
-<div class="progress-line"><span class="progress-line__fill" data-inema-meter-fill=""></span></div>
+<div class="v" data-arckhe-meter="curso">
+<span data-arckhe-meter-frac=""><strong>0</strong> de 138</span> <span class="nm">percorrido</span>
+<div class="progress-line"><span class="progress-line__fill" data-arckhe-meter-fill=""></span></div>
 </div>
 </div>
 </div>
@@ -708,7 +710,7 @@
 <!-- ============================= TRILHO DE MARGEM ============================= -->
 <aside aria-label="Margem: notas de autor, definicoes e seu painel de aprendizado" class="margin-rail">
 <!-- ---- SECAO 1 ---- -->
-<aside data-inema-rail="modulo-2-4#topico-1"></aside>
+<aside data-arckhe-rail="modulo-2-4#topico-1"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Regra das tres camadas.</b> Todo quadro precisa de primeiro plano (onde voce esta), meio (o sujeito) e
@@ -720,7 +722,7 @@
           <div class="src-line">Bloco 2 · Licao 6 — Depth and Spatial Structure</div>
 </aside>
 <!-- ---- SECAO 2 ---- -->
-<aside data-inema-rail="modulo-2-4#topico-2"></aside>
+<aside data-arckhe-rail="modulo-2-4#topico-2"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Separacao.</b> Distinguir as camadas por foco, luz ou cor para que leiam como tres distancias. Camadas
@@ -732,7 +734,7 @@
           o sujeito e dirige o olho. Ao mesmo tempo ferramenta de espaco e de hierarquia.
         </aside>
 <!-- ---- SECAO 3 ---- -->
-<aside data-inema-rail="modulo-2-4#topico-3"></aside>
+<aside data-arckhe-rail="modulo-2-4#topico-3"></aside>
 <aside class="sidenote" data-kind="fundo">
 <div class="tag">Indo mais fundo</div>
           Perspectiva atmosferica: quanto mais ar entre o olho e o objeto, mais claro, azulado e difuso ele fica. A
@@ -744,14 +746,14 @@
           (fundo colado, sem saida, tensao). A lente esculpe a relacao entre sujeito e espaco.
         </aside>
 <!-- ---- SECAO 4 ---- -->
-<aside data-inema-rail="modulo-2-4#topico-4"></aside>
+<aside data-arckhe-rail="modulo-2-4#topico-4"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Parallax.</b> Ao mover a camera, camadas proximas cruzam o quadro depressa e as distantes quase nao se
           movem. O cerebro le essa diferenca como 3D real — profundidade que a imagem parada nao tem.
         </aside>
 <!-- ---- SECAO 5 ---- -->
-<aside data-inema-rail="modulo-2-4#topico-5"></aside>
+<aside data-arckhe-rail="modulo-2-4#topico-5"></aside>
 <aside class="sidenote" data-kind="definicao">
 <div class="tag">Definicao</div>
 <b>Distancia emocional.</b> Perto = intimidade, longe = isolamento, movimento = mudanca. Posicionar
@@ -767,7 +769,7 @@
 </main>
 <!-- COLOFAO -->
 <footer class="colophon">
-<span>INEMA.CLUB · Caderno do aluno</span>
+<span>ARCKHé AI · Caderno do aluno</span>
 <span class="pg">Modulo 2.4 — folio viii</span>
 <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>
@@ -777,8 +779,8 @@
        =================================================================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') {
+      window.ARCKHé AI.init();
     }
   </script>
 </body>
