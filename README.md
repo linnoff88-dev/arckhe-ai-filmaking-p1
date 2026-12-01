@@ -1,6 +1,8 @@
-# AI Filmmaking — Parte 1 · Caderno de estudo (ARCKHé AI)
+[![arckhe-ai-filmaking-p1 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ai-filmaking-p1/)
 
-Curso de leitura no formato editorial do ARCKHé AI (formato-curso **v3**): página que
+# AI Filmmaking — Parte 1 · Caderno de estudo (ARCKHÉ AI)
+
+Curso de leitura no formato editorial do ARCKHÉ AI (formato-curso **v3**): página que
 abre como *reader-mode* (papel quente, serif, uma coluna de leitura com notas na margem),
 progresso/notas/dúvidas só no seu navegador (`localStorage`), **zero gamificação**.
 
